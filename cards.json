@@ -1,0 +1,3843 @@
+[
+  {
+    "num": 1,
+    "no": "001/078",
+    "en_name": "Bellsprout",
+    "jp_name": "マダツボミ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29815",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050856_P_MADATSUBOMI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/1.jpg?class=hd",
+    "file": "M7_001.jpg",
+    "hp": "60",
+    "jp_id": "50856",
+    "kr_name": "모다피",
+    "stage": "기본",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀]",
+        "name": "친구 찾기",
+        "dmg": "",
+        "text": "자신의 덱에서 포켓몬을 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 2,
+    "no": "002/078",
+    "en_name": "Weepinbell",
+    "jp_name": "ウツドン",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29816",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050857_P_UTSUDON.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/2.jpg?class=hd",
+    "file": "M7_002.jpg",
+    "hp": "90",
+    "jp_id": "50857",
+    "kr_name": "우츠동",
+    "stage": "1진화",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀][풀]",
+        "name": "잎날가르기",
+        "dmg": "60",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 3,
+    "no": "003/078",
+    "en_name": "Victreebel",
+    "jp_name": "ウツボット",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29817",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050858_P_UTSUBOTTO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/3.jpg?class=hd",
+    "file": "M7_003.jpg",
+    "hp": "150",
+    "jp_id": "50858",
+    "kr_name": "우츠보트",
+    "stage": "2진화",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [
+      {
+        "name": "애시드 트랩",
+        "text": "필드에 자신의 스타디움이 나와 있다면 자신의 차례에 1번 사용할 수 있다. 상대의 배틀 포켓몬을 독과 화상으로 만든다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[풀][풀][무색]",
+        "name": "리프 드레인",
+        "dmg": "120",
+        "text": "이 포켓몬의 HP를 「30」 회복한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 4,
+    "no": "004/078",
+    "en_name": "Yanma",
+    "jp_name": "ヤンヤンマ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29818",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050859_P_YANYANMA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/4.jpg?class=hd",
+    "file": "M7_004.jpg",
+    "hp": "60",
+    "jp_id": "50859",
+    "kr_name": "왕자리",
+    "stage": "기본",
+    "type_kr": "풀",
+    "weak": "[번개]×2",
+    "resist": "[격투]－30",
+    "retreat": "0",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀]",
+        "name": "부딪치기",
+        "dmg": "10",
+        "text": ""
+      },
+      {
+        "cost": "[풀][무색][무색]",
+        "name": "바람일으키기",
+        "dmg": "40",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 5,
+    "no": "005/078",
+    "en_name": "Yanmega",
+    "jp_name": "メガヤンマ",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29819",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050860_P_MYANMA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/5.jpg?class=hd",
+    "file": "M7_005.jpg",
+    "hp": "130",
+    "jp_id": "50860",
+    "kr_name": "메가자리",
+    "stage": "1진화",
+    "type_kr": "풀",
+    "weak": "[번개]×2",
+    "resist": "[격투]－30",
+    "retreat": "0",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀]",
+        "name": "데미지 비트",
+        "dmg": "20×",
+        "text": "상대의 배틀 포켓몬에게 올려져 있는 데미지 카운터의 수 × 20 데미지를 준다."
+      },
+      {
+        "cost": "[풀][무색][무색][무색]",
+        "name": "벌레의야단법석",
+        "dmg": "140",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 6,
+    "no": "006/078",
+    "en_name": "Treecko",
+    "jp_name": "キモリ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29820",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050861_P_KIMORI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/6.jpg?class=hd",
+    "file": "M7_006.jpg",
+    "hp": "70",
+    "jp_id": "50861",
+    "kr_name": "나무지기",
+    "stage": "기본",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀]",
+        "name": "숨기",
+        "dmg": "",
+        "text": "동전을 1번 던져서 앞면이 나오면 다음 상대의 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다."
+      },
+      {
+        "cost": "[풀]",
+        "name": "풀베기",
+        "dmg": "10",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 7,
+    "no": "007/078",
+    "en_name": "Grovyle",
+    "jp_name": "ジュプトル",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29821",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050862_P_JIXYUPUTORU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/7.jpg?class=hd",
+    "file": "M7_007.jpg",
+    "hp": "90",
+    "jp_id": "50862",
+    "kr_name": "나무돌이",
+    "stage": "1진화",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀]",
+        "name": "솔라 커터",
+        "dmg": "40",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 8,
+    "no": "008/078",
+    "en_name": "Sceptile ex",
+    "jp_name": "ジュカインex",
+    "rarity": "RR",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29822",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050863_P_JIXYUKAINIEKKUSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/8.jpg?class=hd",
+    "file": "M7_008.jpg",
+    "hp": "310",
+    "jp_id": "50863",
+    "kr_name": "나무킹 ex",
+    "stage": "2진화",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀]",
+        "name": "독의 발톱",
+        "dmg": "40",
+        "text": "상대의 배틀 포켓몬을 독으로 만든다."
+      },
+      {
+        "cost": "[풀][풀]",
+        "name": "어쌔신 블레이드",
+        "dmg": "160+",
+        "text": "상대의 배틀 포켓몬이 받고 있는 특수 상태의 수 × 50 데미지를 추가한다."
+      }
+    ],
+    "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 9,
+    "no": "009/078",
+    "en_name": "Karrablast",
+    "jp_name": "カブルモ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29823",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050864_P_KABURUMO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/9.jpg?class=hd",
+    "file": "M7_009.jpg",
+    "hp": "70",
+    "jp_id": "50864",
+    "kr_name": "딱정곤",
+    "stage": "기본",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색][무색]",
+        "name": "물어뜯기",
+        "dmg": "20",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 10,
+    "no": "010/078",
+    "en_name": "Shelmet",
+    "jp_name": "チョボマキ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29824",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050865_P_CHIXYOBOMAKI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/10.jpg?class=hd",
+    "file": "M7_010.jpg",
+    "hp": "70",
+    "jp_id": "50865",
+    "kr_name": "쪼마리",
+    "stage": "기본",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색]",
+        "name": "기습",
+        "dmg": "30",
+        "text": "동전을 1번 던져서 뒷면이 나오면 이 기술은 실패한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 11,
+    "no": "011/078",
+    "en_name": "Accelgor",
+    "jp_name": "アギルダー",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29825",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050866_P_AGIRUDA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/11.jpg?class=hd",
+    "file": "M7_011.jpg",
+    "hp": "100",
+    "jp_id": "50866",
+    "kr_name": "어지리더",
+    "stage": "1진화",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색][무색]",
+        "name": "은밀 베기",
+        "dmg": "50×",
+        "text": "상대의 필드의 진화 포켓몬의 수 × 50 데미지를 준다."
+      },
+      {
+        "cost": "[풀][풀]",
+        "name": "파고들기",
+        "dmg": "70",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 12,
+    "no": "012/078",
+    "en_name": "Vulpix",
+    "jp_name": "ロコン",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "fire",
+    "pcx_id": "29826",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050867_P_ROKON.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/12.jpg?class=hd",
+    "file": "M7_012.jpg",
+    "hp": "70",
+    "jp_id": "50867",
+    "kr_name": "식스테일",
+    "stage": "기본",
+    "type_kr": "불꽃",
+    "weak": "[물]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[불꽃]",
+        "name": "연속 스텝",
+        "dmg": "20×",
+        "text": "뒷면이 나올 때까지 동전을 던져서 앞면이 나온 수 × 20 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 13,
+    "no": "013/078",
+    "en_name": "Ninetales",
+    "jp_name": "キュウコン",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "fire",
+    "pcx_id": "29827",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050868_P_KIXYUUKON.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/13.jpg?class=hd",
+    "file": "M7_013.jpg",
+    "hp": "110",
+    "jp_id": "50868",
+    "kr_name": "나인테일",
+    "stage": "1진화",
+    "type_kr": "불꽃",
+    "weak": "[물]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "현혹",
+        "text": "자신의 패가 5장이라면 이 포켓몬이 기절해도 상대는 프라이즈를 가져갈 수 없다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[불꽃]",
+        "name": "태워버리기",
+        "dmg": "40",
+        "text": "상대의 배틀 포켓몬을 화상으로 만든다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 14,
+    "no": "014/078",
+    "en_name": "Squirtle",
+    "jp_name": "ゼニガメ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29828",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050869_P_ZENIGAME.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/14.jpg?class=hd",
+    "file": "M7_014.jpg",
+    "hp": "80",
+    "jp_id": "50869",
+    "kr_name": "꼬부기",
+    "stage": "기본",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물]",
+        "name": "물 튀기기",
+        "dmg": "",
+        "text": "상대의 포켓몬 1마리에게 10 데미지를 준다. [벤치는 약점·저항력을 계산하지 않는다.]"
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 15,
+    "no": "015/078",
+    "en_name": "Wartortle",
+    "jp_name": "カメール",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29829",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050870_P_KAMERU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/15.jpg?class=hd",
+    "file": "M7_015.jpg",
+    "hp": "110",
+    "jp_id": "50870",
+    "kr_name": "어니부기",
+    "stage": "1진화",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물][물]",
+        "name": "거품광선",
+        "dmg": "50",
+        "text": "동전을 1번 던져서 앞면이 나오면 상대의 배틀 포켓몬을 마비로 만든다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 16,
+    "no": "016/078",
+    "en_name": "Blastoise",
+    "jp_name": "カメックス",
+    "rarity": "R",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29830",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050871_P_KAMEKKUSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/16.jpg?class=hd",
+    "file": "M7_016.jpg",
+    "hp": "170",
+    "jp_id": "50871",
+    "kr_name": "거북왕",
+    "stage": "2진화",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [
+      {
+        "name": "증수 펌프",
+        "text": "이 포켓몬이 있는 한 자신의 [물] 포켓몬이 사용하는 기술이 상대의 벤치 포켓몬에게 주는 데미지는 「+30」 된다. 이 특성의 효과는 중복되지 않는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[물][물][물]",
+        "name": "헤비 스플래시",
+        "dmg": "140",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 17,
+    "no": "017/078",
+    "en_name": "Wooper",
+    "jp_name": "ウパー",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29831",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050872_P_UPA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/17.jpg?class=hd",
+    "file": "M7_017.jpg",
+    "hp": "70",
+    "jp_id": "50872",
+    "kr_name": "우파",
+    "stage": "기본",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물]",
+        "name": "박치기",
+        "dmg": "20",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 18,
+    "no": "018/078",
+    "en_name": "Quagsire",
+    "jp_name": "ヌオー",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29832",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050873_P_NUO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/18.jpg?class=hd",
+    "file": "M7_018.jpg",
+    "hp": "130",
+    "jp_id": "50873",
+    "kr_name": "누오",
+    "stage": "1진화",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물]",
+        "name": "열혈 헤드",
+        "dmg": "20+",
+        "text": "원한다면 자신의 패에서 「맥실러의 열혈」을 1장 선택해서 상대에게 보여준다. 그 경우 120 데미지를 추가한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 19,
+    "no": "019/078",
+    "en_name": "Buizel",
+    "jp_name": "ブイゼル",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29833",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050874_P_BUIZERU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/19.jpg?class=hd",
+    "file": "M7_019.jpg",
+    "hp": "70",
+    "jp_id": "50874",
+    "kr_name": "브이젤",
+    "stage": "기본",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색]",
+        "name": "이끌기",
+        "dmg": "",
+        "text": "자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."
+      },
+      {
+        "cost": "[물]",
+        "name": "물기",
+        "dmg": "10",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 20,
+    "no": "020/078",
+    "en_name": "Floatzel ex",
+    "jp_name": "フローゼルex",
+    "rarity": "RR",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29834",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050875_P_FUROZERUIEKKUSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/20.jpg?class=hd",
+    "file": "M7_020.jpg",
+    "hp": "260",
+    "jp_id": "50875",
+    "kr_name": "플로젤 ex",
+    "stage": "1진화",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물][무색]",
+        "name": "허슬 스크류",
+        "dmg": "40+",
+        "text": "자신의 패에서 「맥실러의 열혈」을 원하는 만큼 상대에게 보여주고 그 장수 × 100 데미지를 추가한다. 그 후 보여준 「맥실러의 열혈」을 덱으로 되돌리고 섞는다."
+      },
+      {
+        "cost": "[물][무색][무색]",
+        "name": "폭포오르기",
+        "dmg": "150",
+        "text": ""
+      }
+    ],
+    "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 21,
+    "no": "021/078",
+    "en_name": "Cryogonal",
+    "jp_name": "フリージオ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29835",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050876_P_FURIJIO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/21.jpg?class=hd",
+    "file": "M7_021.jpg",
+    "hp": "90",
+    "jp_id": "50876",
+    "kr_name": "프리지오",
+    "stage": "기본",
+    "type_kr": "물",
+    "weak": "[강철]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물][물]",
+        "name": "싸라기눈",
+        "dmg": "",
+        "text": "상대의 포켓몬 전원에게 각각 20 데미지를 준다. [벤치는 약점·저항력을 계산하지 않는다.]"
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 22,
+    "no": "022/078",
+    "en_name": "Oricorio",
+    "jp_name": "オドリドリ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "electric",
+    "pcx_id": "29836",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050877_P_ODORIDORI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/22.jpg?class=hd",
+    "file": "M7_022.jpg",
+    "hp": "90",
+    "jp_id": "50877",
+    "kr_name": "춤추새",
+    "stage": "기본",
+    "type_kr": "번개",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색]",
+        "name": "환영 댄스",
+        "dmg": "",
+        "text": "상대의 패를 보고 그 중에서 기본 포켓몬을 3장까지 선택해서 상대의 벤치로 내보낸다."
+      },
+      {
+        "cost": "[번개]",
+        "name": "찌릿찌릿",
+        "dmg": "30",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 23,
+    "no": "023/078",
+    "en_name": "Pawmi",
+    "jp_name": "パモ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "electric",
+    "pcx_id": "29837",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050878_P_PAMO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/23.jpg?class=hd",
+    "file": "M7_023.jpg",
+    "hp": "50",
+    "jp_id": "50878",
+    "kr_name": "빠모",
+    "stage": "기본",
+    "type_kr": "번개",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[번개][번개]",
+        "name": "퀵 드로우",
+        "dmg": "30",
+        "text": "자신의 덱을 1장 뽑는다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 24,
+    "no": "024/078",
+    "en_name": "Pawmo",
+    "jp_name": "パモット",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "electric",
+    "pcx_id": "29838",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050879_P_PAMOTTO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/24.jpg?class=hd",
+    "file": "M7_024.jpg",
+    "hp": "90",
+    "jp_id": "50879",
+    "kr_name": "빠모트",
+    "stage": "1진화",
+    "type_kr": "번개",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[번개][번개]",
+        "name": "어설트 볼트",
+        "dmg": "50+",
+        "text": "상대의 배틀 포켓몬에게 「포켓몬의 도구」가 붙어 있다면 80 데미지를 추가한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 25,
+    "no": "025/078",
+    "en_name": "Pawmot",
+    "jp_name": "パーモット",
+    "rarity": "R",
+    "category": "포켓몬",
+    "type": "electric",
+    "pcx_id": "29839",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050880_P_PAMOTTO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/25.jpg?class=hd",
+    "file": "M7_025.jpg",
+    "hp": "130",
+    "jp_id": "50880",
+    "kr_name": "빠르모트",
+    "stage": "2진화",
+    "type_kr": "번개",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "이연격",
+        "text": "이 포켓몬은 기술을 2번 연속해서 사용할 수 있다. (1번째 기술로 상대의 배틀 포켓몬이 기절했다면 다음 배틀 포켓몬이 나온 뒤 2번째 기술을 사용한다.)"
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[번개][번개]",
+        "name": "마하 볼트",
+        "dmg": "100",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 26,
+    "no": "026/078",
+    "en_name": "Natu",
+    "jp_name": "ネイティ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29840",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050881_P_NEITEI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/26.jpg?class=hd",
+    "file": "M7_026.jpg",
+    "hp": "50",
+    "jp_id": "50881",
+    "kr_name": "네이티",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초]",
+        "name": "무서운 시선",
+        "dmg": "",
+        "text": "다음 상대의 차례에 이 기술을 받은 포켓몬이 사용하는 기술의 데미지는 「-30」 된다."
+      },
+      {
+        "cost": "[초]",
+        "name": "날갯짓",
+        "dmg": "10",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 27,
+    "no": "027/078",
+    "en_name": "Xatu",
+    "jp_name": "ネイティオ",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29841",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050882_P_NEITEIO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/27.jpg?class=hd",
+    "file": "M7_027.jpg",
+    "hp": "100",
+    "jp_id": "50882",
+    "kr_name": "네이티오",
+    "stage": "1진화",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "에너지 리프",
+        "text": "자신의 차례에 이 카드를 패에서 꺼내 진화시켰을 때 1번 사용할 수 있다. 상대의 패를 보고 그 중에서 에너지를 1장 선택해서 상대의 포켓몬에게 붙인다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[초][무색]",
+        "name": "사이코키네시스",
+        "dmg": "20+",
+        "text": "상대의 배틀 포켓몬에게 붙어 있는 에너지의 수 × 40 데미지를 추가한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 28,
+    "no": "028/078",
+    "en_name": "Meditite",
+    "jp_name": "アサナン",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29842",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050883_P_ASANAN.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/28.jpg?class=hd",
+    "file": "M7_028.jpg",
+    "hp": "70",
+    "jp_id": "50883",
+    "kr_name": "요가랑",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초]",
+        "name": "촙",
+        "dmg": "20",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 29,
+    "no": "029/078",
+    "en_name": "Medicham",
+    "jp_name": "チャーレム",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29843",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050884_P_CHIXYAREMU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/29.jpg?class=hd",
+    "file": "M7_029.jpg",
+    "hp": "120",
+    "jp_id": "50884",
+    "kr_name": "요가램",
+    "stage": "1진화",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초]",
+        "name": "요가 파워",
+        "dmg": "",
+        "text": "데미지 카운터 3개를 상대의 포켓몬에게 원하는 대로 올린다."
+      },
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "근성 파이트",
+        "dmg": "140",
+        "text": "이 포켓몬에게도 20 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 30,
+    "no": "030/078",
+    "en_name": "Mega Absol Z ex",
+    "jp_name": "メガアブソルZex",
+    "rarity": "RR",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29844",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050885_P_MABUSORUZETTOIEKKUSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/30.jpg?class=hd",
+    "file": "M7_030.jpg",
+    "hp": "270",
+    "jp_id": "50885",
+    "kr_name": "메가앱솔Z ex",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초][초][무색]",
+        "name": "블러디 피어",
+        "dmg": "160",
+        "text": "다음 상대의 차례에 상대는 패에서 특수 에너지를 꺼내 붙일 수 없으며 스타디움도 낼 수 없다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 31,
+    "no": "031/078",
+    "en_name": "Sigilyph ex",
+    "jp_name": "シンボラーex",
+    "rarity": "RR",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29845",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050886_P_SHINBORAIEKKUSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/31.jpg?class=hd",
+    "file": "M7_031.jpg",
+    "hp": "210",
+    "jp_id": "50886",
+    "kr_name": "심보러 ex",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "메가 프로텍터",
+        "text": "이 포켓몬은 상대의 「메가진화 ex」로부터 기술의 데미지를 받지 않는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "파워 사이클론",
+        "dmg": "140",
+        "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 벤치 포켓몬에게 옮겨 붙인다."
+      }
+    ],
+    "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 32,
+    "no": "032/078",
+    "en_name": "Meloetta",
+    "jp_name": "メロエッタ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29846",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050887_P_MEROETTA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/32.jpg?class=hd",
+    "file": "M7_032.jpg",
+    "hp": "90",
+    "jp_id": "50887",
+    "kr_name": "메로엣타",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색]",
+        "name": "환영 송",
+        "dmg": "",
+        "text": "자신의 덱에서 기본 포켓몬을 3장까지 선택해서 벤치로 내보낸다. 그리고 덱을 섞는다."
+      },
+      {
+        "cost": "[초][무색]",
+        "name": "현혹하기",
+        "dmg": "30",
+        "text": "상대의 배틀 포켓몬을 혼란으로 만든다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 33,
+    "no": "033/078",
+    "en_name": "Oranguru",
+    "jp_name": "ヤレユータン",
+    "rarity": "R",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29847",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050888_P_YAREYUTAN.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/33.jpg?class=hd",
+    "file": "M7_033.jpg",
+    "hp": "120",
+    "jp_id": "50888",
+    "kr_name": "하랑우탄",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초]",
+        "name": "때려눕히기",
+        "dmg": "20",
+        "text": ""
+      },
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "현자의 지령",
+        "dmg": "60×",
+        "text": "자신의 벤치의 「메가진화 ex」의 수 × 60 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 34,
+    "no": "034/078",
+    "en_name": "Hatenna",
+    "jp_name": "ミブリム",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29848",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050889_P_MIBURIMU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/34.jpg?class=hd",
+    "file": "M7_034.jpg",
+    "hp": "60",
+    "jp_id": "50889",
+    "kr_name": "몸지브림",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초]",
+        "name": "미래예지",
+        "dmg": "",
+        "text": "자신 또는 상대의 덱을 위에서부터 3장 보고 원하는 순서대로 바꾸어 덱 위로 되돌린다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 35,
+    "no": "035/078",
+    "en_name": "Hattrem",
+    "jp_name": "テブリム",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29849",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050890_P_TEBURIMU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/35.jpg?class=hd",
+    "file": "M7_035.jpg",
+    "hp": "90",
+    "jp_id": "50890",
+    "kr_name": "손지브림",
+    "stage": "1진화",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초]",
+        "name": "연속 뺨치기",
+        "dmg": "30×",
+        "text": "동전을 2번 던져서 앞면이 나온 수 × 30 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 36,
+    "no": "036/078",
+    "en_name": "Hatterene",
+    "jp_name": "ブリムオン",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29850",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050891_P_BURIMUON.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/36.jpg?class=hd",
+    "file": "M7_036.jpg",
+    "hp": "150",
+    "jp_id": "50891",
+    "kr_name": "브리무음",
+    "stage": "2진화",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초]",
+        "name": "환상빔",
+        "dmg": "40",
+        "text": "상대의 배틀 포켓몬을 혼란으로 만든다."
+      },
+      {
+        "cost": "[초][초]",
+        "name": "매직 텐터클",
+        "dmg": "100+",
+        "text": "서로의 덱을 위에서부터 1장씩 트래시하고 그 안에 있는 트레이너스의 장수 × 100 데미지를 추가한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 37,
+    "no": "037/078",
+    "en_name": "Machop",
+    "jp_name": "ワンリキー",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29851",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050892_P_WANRIKI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/37.jpg?class=hd",
+    "file": "M7_037.jpg",
+    "hp": "80",
+    "jp_id": "50892",
+    "kr_name": "알통몬",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투]",
+        "name": "때리기",
+        "dmg": "10",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 38,
+    "no": "038/078",
+    "en_name": "Machoke",
+    "jp_name": "ゴーリキー",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29852",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050893_P_GORIKI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/38.jpg?class=hd",
+    "file": "M7_038.jpg",
+    "hp": "110",
+    "jp_id": "50893",
+    "kr_name": "근육몬",
+    "stage": "1진화",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투]",
+        "name": "주먹질",
+        "dmg": "30",
+        "text": ""
+      },
+      {
+        "cost": "[격투][무색][무색]",
+        "name": "들이받기",
+        "dmg": "80",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 39,
+    "no": "039/078",
+    "en_name": "Machamp",
+    "jp_name": "カイリキー",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29853",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050894_P_KAIRIKI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/39.jpg?class=hd",
+    "file": "M7_039.jpg",
+    "hp": "180",
+    "jp_id": "50894",
+    "kr_name": "괴력몬",
+    "stage": "2진화",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [
+      {
+        "name": "단련된 팔",
+        "text": "이 포켓몬이 사용하는 기술의 데미지는 저항력과 상대의 배틀 포켓몬에게 걸려 있는 효과를 계산하지 않는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[격투][무색][무색][무색]",
+        "name": "근성 파이트",
+        "dmg": "250",
+        "text": "이 포켓몬에게도 20 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 40,
+    "no": "040/078",
+    "en_name": "Hitmontop",
+    "jp_name": "カポエラー",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29854",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050895_P_KAPOERA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/40.jpg?class=hd",
+    "file": "M7_040.jpg",
+    "hp": "100",
+    "jp_id": "50895",
+    "kr_name": "카포에라",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투]",
+        "name": "연속 차기",
+        "dmg": "10×",
+        "text": "동전을 3번 던져서 앞면이 나온 수 × 10 데미지를 준다."
+      },
+      {
+        "cost": "[무색][무색]",
+        "name": "근성 파이트",
+        "dmg": "60",
+        "text": "이 포켓몬에게도 20 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 41,
+    "no": "041/078",
+    "en_name": "Trapinch",
+    "jp_name": "ナックラー",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29855",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050896_P_NAKKURA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/41.jpg?class=hd",
+    "file": "M7_041.jpg",
+    "hp": "70",
+    "jp_id": "50896",
+    "kr_name": "톱치",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[풀]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투][무색]",
+        "name": "산 갉아먹기",
+        "dmg": "20",
+        "text": "상대의 덱을 위에서부터 1장 트래시한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 42,
+    "no": "042/078",
+    "en_name": "Barboach",
+    "jp_name": "ドジョッチ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29856",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050897_P_DOJIXYOTCHI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/42.jpg?class=hd",
+    "file": "M7_042.jpg",
+    "hp": "60",
+    "jp_id": "50897",
+    "kr_name": "미꾸리",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[풀]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투]",
+        "name": "튀어오르기",
+        "dmg": "20",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 43,
+    "no": "043/078",
+    "en_name": "Whiscash",
+    "jp_name": "ナマズン",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29857",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050898_P_NAMAZUN.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/43.jpg?class=hd",
+    "file": "M7_043.jpg",
+    "hp": "130",
+    "jp_id": "50898",
+    "kr_name": "메깅",
+    "stage": "1진화",
+    "type_kr": "격투",
+    "weak": "[풀]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투][무색]",
+        "name": "대지 흔들기",
+        "dmg": "180",
+        "text": "필드에 나와 있는 스타디움을 트래시한다. 트래시할 수 없다면 이 기술은 실패한다."
+      },
+      {
+        "cost": "[격투][무색][무색]",
+        "name": "머드숏",
+        "dmg": "100",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 44,
+    "no": "044/078",
+    "en_name": "Riolu",
+    "jp_name": "リオル",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29858",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050899_P_RIORU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/44.jpg?class=hd",
+    "file": "M7_044.jpg",
+    "hp": "80",
+    "jp_id": "50899",
+    "kr_name": "리오르",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색][무색]",
+        "name": "뒷발차기",
+        "dmg": "30",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 45,
+    "no": "045/078",
+    "en_name": "Throh",
+    "jp_name": "ナゲキ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29859",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050900_P_NAGEKI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/45.jpg?class=hd",
+    "file": "M7_045.jpg",
+    "hp": "130",
+    "jp_id": "50900",
+    "kr_name": "던지미",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투]",
+        "name": "배대뒤치기",
+        "dmg": "20",
+        "text": "상대의 배틀 포켓몬을 벤치 포켓몬과 교체한다. [배틀필드로 내보낼 포켓몬은 상대가 선택한다.]"
+      },
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "근성 파이트",
+        "dmg": "110",
+        "text": "이 포켓몬에게도 20 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 46,
+    "no": "046/078",
+    "en_name": "Hawlucha",
+    "jp_name": "ルチャブル",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29860",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050901_P_RUCHIXYABURU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/46.jpg?class=hd",
+    "file": "M7_046.jpg",
+    "hp": "80",
+    "jp_id": "50901",
+    "kr_name": "루차불",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "넘치는 응원",
+        "text": "이 포켓몬이 있는 한 자신의 포켓몬은 기술 「근성 파이트」를 사용하기 위한 에너지가 [무색] 에너지 1개만큼 적어진다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[격투][무색]",
+        "name": "밀치기",
+        "dmg": "40",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 47,
+    "no": "047/078",
+    "en_name": "Falinks",
+    "jp_name": "タイレーツ",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29861",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050902_P_TAIRETSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/47.jpg?class=hd",
+    "file": "M7_047.jpg",
+    "hp": "90",
+    "jp_id": "50902",
+    "kr_name": "대여르",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "단결의 진",
+        "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 이름에 「대여르」가 붙은 자신의 벤치 포켓몬 전원에게 덱에서 「기본 [격투] 에너지」를 1장씩 붙인다. 그리고 덱을 섞는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[격투][격투][격투]",
+        "name": "스트롱 어택",
+        "dmg": "120",
+        "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 트래시한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 48,
+    "no": "048/078",
+    "en_name": "Kubfu",
+    "jp_name": "ダクマ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29862",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050903_P_DAKUMA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/48.jpg?class=hd",
+    "file": "M7_048.jpg",
+    "hp": "80",
+    "jp_id": "50903",
+    "kr_name": "치고마",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투][무색]",
+        "name": "잽",
+        "dmg": "50",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 49,
+    "no": "049/078",
+    "en_name": "Single Strike Urshifu",
+    "jp_name": "いちげきウーラオス",
+    "rarity": "R",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29863",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050904_P_ICHIGEKIURAOSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/49.jpg?class=hd",
+    "file": "M7_049.jpg",
+    "hp": "140",
+    "jp_id": "50904",
+    "kr_name": "일격 우라오스",
+    "stage": "1진화",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투][격투][무색]",
+        "name": "암흑강타",
+        "dmg": "120+",
+        "text": "원한다면 이 포켓몬에게 붙어 있는 [악] 에너지를 1개 선택해서 트래시한다. 그 경우 140 데미지를 추가한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 50,
+    "no": "050/078",
+    "en_name": "Rapid Strike Urshifu",
+    "jp_name": "れんげきウーラオス",
+    "rarity": "R",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29864",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050905_P_RENGEKIURAOSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/50.jpg?class=hd",
+    "file": "M7_050.jpg",
+    "hp": "140",
+    "jp_id": "50905",
+    "kr_name": "연격 우라오스",
+    "stage": "1진화",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투][격투][무색]",
+        "name": "수류연타",
+        "dmg": "120",
+        "text": "원한다면 이 포켓몬에게 붙어 있는 [물] 에너지를 1개 선택해서 트래시한다. 그 경우 상대의 벤치 포켓몬 전원에게도 각각 40 데미지를 준다. [벤치는 약점·저항력을 계산하지 않는다.]"
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 51,
+    "no": "051/078",
+    "en_name": "Inkay",
+    "jp_name": "マーイーカ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "dark",
+    "pcx_id": "29865",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050906_P_MAIKA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/51.jpg?class=hd",
+    "file": "M7_051.jpg",
+    "hp": "60",
+    "jp_id": "50906",
+    "kr_name": "오케이징",
+    "stage": "기본",
+    "type_kr": "악",
+    "weak": "[풀]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색]",
+        "name": "쪼기",
+        "dmg": "10",
+        "text": ""
+      },
+      {
+        "cost": "[무색][무색]",
+        "name": "몸통박치기",
+        "dmg": "20",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 52,
+    "no": "052/078",
+    "en_name": "Malamar",
+    "jp_name": "カラマネロ",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "dark",
+    "pcx_id": "29866",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050907_P_KARAMANERO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/52.jpg?class=hd",
+    "file": "M7_052.jpg",
+    "hp": "110",
+    "jp_id": "50907",
+    "kr_name": "칼라마네로",
+    "stage": "1진화",
+    "type_kr": "악",
+    "weak": "[풀]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색]",
+        "name": "스킬 컨트롤",
+        "dmg": "",
+        "text": "상대의 배틀필드의 「메가진화 ex」가 가진 기술을 1개 선택해서 이 기술로서 사용한다."
+      },
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "후려치기",
+        "dmg": "80",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 53,
+    "no": "053/078",
+    "en_name": "Glimmet",
+    "jp_name": "キラーメ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "dark",
+    "pcx_id": "29867",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050908_P_KIRAME.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/53.jpg?class=hd",
+    "file": "M7_053.jpg",
+    "hp": "70",
+    "jp_id": "50908",
+    "kr_name": "초롱순",
+    "stage": "기본",
+    "type_kr": "악",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[악]",
+        "name": "독 날리기",
+        "dmg": "10",
+        "text": "상대의 배틀 포켓몬을 독으로 만든다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 54,
+    "no": "054/078",
+    "en_name": "Mega Glimmora ex",
+    "jp_name": "メガキラフロルex",
+    "rarity": "RR",
+    "category": "포켓몬",
+    "type": "dark",
+    "pcx_id": "29868",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050909_P_MKIRAFURORUIEKKUSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/54.jpg?class=hd",
+    "file": "M7_054.jpg",
+    "hp": "320",
+    "jp_id": "50909",
+    "kr_name": "메가킬라플로르 ex",
+    "stage": "1진화",
+    "type_kr": "악",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[악][악]",
+        "name": "톡식 젬",
+        "dmg": "",
+        "text": "상대의 포켓몬 2마리에게 각각 남은 HP가 「60」이 되도록 데미지 카운터를 올린다."
+      },
+      {
+        "cost": "[악][악][무색]",
+        "name": "대회전",
+        "dmg": "250",
+        "text": "다음 자신의 차례에 이 포켓몬은 기술을 사용할 수 없다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 55,
+    "no": "055/078",
+    "en_name": "Ting-Lu",
+    "jp_name": "ディンルー",
+    "rarity": "R",
+    "category": "포켓몬",
+    "type": "dark",
+    "pcx_id": "29869",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050910_P_DEINRU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/55.jpg?class=hd",
+    "file": "M7_055.jpg",
+    "hp": "140",
+    "jp_id": "50910",
+    "kr_name": "딩루",
+    "stage": "기본",
+    "type_kr": "악",
+    "weak": "[풀]×2",
+    "resist": "--",
+    "retreat": "4",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[악][악][무색]",
+        "name": "짓누르기",
+        "dmg": "80",
+        "text": ""
+      },
+      {
+        "cost": "[악][악][악][무색]",
+        "name": "헤비봄버",
+        "dmg": "250-",
+        "text": "상대의 배틀 포켓몬의 후퇴에 필요한 에너지의 수 × 50 데미지만큼 이 기술의 데미지는 작아진다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 56,
+    "no": "056/078",
+    "en_name": "Mawile",
+    "jp_name": "クチート",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29870",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050911_P_KUCHITO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/56.jpg?class=hd",
+    "file": "M7_056.jpg",
+    "hp": "90",
+    "jp_id": "50911",
+    "kr_name": "입치트",
+    "stage": "기본",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[강철][강철][강철]",
+        "name": "커다란 턱",
+        "dmg": "30×",
+        "text": "상대의 패의 장수 × 30 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 57,
+    "no": "057/078",
+    "en_name": "Mega Lucario Z ex",
+    "jp_name": "メガルカリオZex",
+    "rarity": "RR",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29871",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050912_P_MRUKARIOZETTOIEKKUSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/57.jpg?class=hd",
+    "file": "M7_057.jpg",
+    "hp": "330",
+    "jp_id": "50912",
+    "kr_name": "메가루카리오Z ex",
+    "stage": "1진화",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "2",
+    "ability": [
+      {
+        "name": "파동 시커",
+        "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[강철][강철]",
+        "name": "댄싱 피스트",
+        "dmg": "120+",
+        "text": "상대의 배틀 포켓몬이 「포켓몬 ex」라면 120 데미지를 추가한다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 58,
+    "no": "058/078",
+    "en_name": "Escavalier",
+    "jp_name": "シュバルゴ",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29872",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050913_P_SHIXYUBARUGO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/58.jpg?class=hd",
+    "file": "M7_058.jpg",
+    "hp": "120",
+    "jp_id": "50913",
+    "kr_name": "슈바르고",
+    "stage": "1진화",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색][무색]",
+        "name": "기병 찌르기",
+        "dmg": "50×",
+        "text": "상대의 필드의 기본 포켓몬의 수 × 50 데미지를 준다."
+      },
+      {
+        "cost": "[강철][강철][무색]",
+        "name": "아이언 랜스",
+        "dmg": "120",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 59,
+    "no": "059/078",
+    "en_name": "Togedemaru ex",
+    "jp_name": "トゲデマルex",
+    "rarity": "RR",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29873",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050914_P_TOGEDEMARUIEKKUSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/59.jpg?class=hd",
+    "file": "M7_059.jpg",
+    "hp": "170",
+    "jp_id": "50914",
+    "kr_name": "토게데마루 ex",
+    "stage": "기본",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "더블 타입",
+        "text": "이 포켓몬은 필드에 있는 한 [번개]와 [강철]의 2가지 타입이 된다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[강철][강철][무색]",
+        "name": "전력 니들",
+        "dmg": "180",
+        "text": "다음 자신의 차례에 이 포켓몬의 「전력 니들」의 데미지는 「60」이 된다."
+      }
+    ],
+    "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 60,
+    "no": "060/078",
+    "en_name": "Varoom",
+    "jp_name": "ブロロン",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29874",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050915_P_BURORON.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/60.jpg?class=hd",
+    "file": "M7_060.jpg",
+    "hp": "80",
+    "jp_id": "50915",
+    "kr_name": "부르롱",
+    "stage": "기본",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[강철]",
+        "name": "밟기",
+        "dmg": "20",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 61,
+    "no": "061/078",
+    "en_name": "Revavroom",
+    "jp_name": "ブロロローム",
+    "rarity": "R",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29875",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050916_P_BUROROROMU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/61.jpg?class=hd",
+    "file": "M7_061.jpg",
+    "hp": "140",
+    "jp_id": "50916",
+    "kr_name": "부르르룸",
+    "stage": "1진화",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[강철]",
+        "name": "가스로 감싸기",
+        "dmg": "30",
+        "text": ""
+      },
+      {
+        "cost": "[강철][강철][강철]",
+        "name": "롱 드라이브",
+        "dmg": "100",
+        "text": "이 포켓몬에게 붙어 있는 에너지를 모두 트래시하고 상대의 벤치 포켓몬 1마리에게도 100 데미지를 준다. [벤치는 약점·저항력을 계산하지 않는다.]"
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 62,
+    "no": "062/078",
+    "en_name": "Orthworm",
+    "jp_name": "ミミズズ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29876",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050917_P_MIMIZUZU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/62.jpg?class=hd",
+    "file": "M7_062.jpg",
+    "hp": "150",
+    "jp_id": "50917",
+    "kr_name": "꿈트렁",
+    "stage": "기본",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "4",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[강철]",
+        "name": "파고들어 보급",
+        "dmg": "",
+        "text": "이 포켓몬을 벤치 포켓몬과 교체한다. 그 후 자신의 트래시에서 「기본 [강철] 에너지」를 1장 선택해서 이 포켓몬에게 붙인다."
+      },
+      {
+        "cost": "[강철][강철][강철]",
+        "name": "스매시 헤드",
+        "dmg": "130",
+        "text": "이 포켓몬에게 붙어 있는 에너지를 2개 선택해서 트래시한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 63,
+    "no": "063/078",
+    "en_name": "Vibrava",
+    "jp_name": "ビブラーバ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "dragon",
+    "pcx_id": "29877",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050918_P_BIBURABA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/63.jpg?class=hd",
+    "file": "M7_063.jpg",
+    "hp": "90",
+    "jp_id": "50918",
+    "kr_name": "비브라바",
+    "stage": "1진화",
+    "type_kr": "드래곤",
+    "weak": "--",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "떨리는 날개",
+        "text": "이 카드가 패에 있다면 자신의 차례에 1번 사용할 수 있으며, 사용했다면 이 카드를 트래시한다. 자신의 덱을 위에서부터 1장 보고 원래대로 되돌린다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[풀][격투]",
+        "name": "모래 튀기기",
+        "dmg": "60",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 64,
+    "no": "064/078",
+    "en_name": "Flygon",
+    "jp_name": "フライゴン",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "dragon",
+    "pcx_id": "29878",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050919_P_FURAIGON.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/64.jpg?class=hd",
+    "file": "M7_064.jpg",
+    "hp": "150",
+    "jp_id": "50919",
+    "kr_name": "플라이곤",
+    "stage": "2진화",
+    "type_kr": "드래곤",
+    "weak": "--",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀][격투]",
+        "name": "데저트 윈드",
+        "dmg": "90",
+        "text": "원한다면 상대의 배틀 포켓몬에게 붙어 있는 에너지를 2개 선택해서 상대의 덱으로 되돌리고 섞는다."
+      },
+      {
+        "cost": "[풀][격투][무색]",
+        "name": "스피드 비행",
+        "dmg": "150",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 65,
+    "no": "065/078",
+    "en_name": "Gible",
+    "jp_name": "フカマル",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "dragon",
+    "pcx_id": "29879",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050920_P_FUKAMARU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/65.jpg?class=hd",
+    "file": "M7_065.jpg",
+    "hp": "70",
+    "jp_id": "50920",
+    "kr_name": "딥상어동",
+    "stage": "기본",
+    "type_kr": "드래곤",
+    "weak": "--",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물][격투]",
+        "name": "용의파동",
+        "dmg": "40",
+        "text": "자신의 덱을 위에서부터 1장 트래시한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 66,
+    "no": "066/078",
+    "en_name": "Gabite",
+    "jp_name": "ガバイト",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "dragon",
+    "pcx_id": "29880",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050921_P_GABAITO.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/66.jpg?class=hd",
+    "file": "M7_066.jpg",
+    "hp": "100",
+    "jp_id": "50921",
+    "kr_name": "한바이트",
+    "stage": "1진화",
+    "type_kr": "드래곤",
+    "weak": "--",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물][격투]",
+        "name": "용의파동",
+        "dmg": "90",
+        "text": "자신의 덱을 위에서부터 2장 트래시한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 67,
+    "no": "067/078",
+    "en_name": "Mega Garchomp Z ex",
+    "jp_name": "メガガブリアスZex",
+    "rarity": "RR",
+    "category": "포켓몬",
+    "type": "dragon",
+    "pcx_id": "29881",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050922_P_MGABURIASUZETTOIEKKUSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/67.jpg?class=hd",
+    "file": "M7_067.jpg",
+    "hp": "360",
+    "jp_id": "50922",
+    "kr_name": "메가한카리아스Z ex",
+    "stage": "2진화",
+    "type_kr": "드래곤",
+    "weak": "--",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물][격투]",
+        "name": "드래곤 어벤저",
+        "dmg": "30×",
+        "text": "자신의 트래시에 있는 [드래곤] 포켓몬의 장수 × 30 데미지를 준다."
+      },
+      {
+        "cost": "[물][격투][무색]",
+        "name": "소닉 에지",
+        "dmg": "240",
+        "text": "이 기술의 데미지는 상대의 배틀 포켓몬에게 걸려 있는 효과를 계산하지 않는다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 68,
+    "no": "068/078",
+    "en_name": "Drampa",
+    "jp_name": "ジジーロン",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "dragon",
+    "pcx_id": "29882",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050923_P_JIJIRON.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/68.jpg?class=hd",
+    "file": "M7_068.jpg",
+    "hp": "130",
+    "jp_id": "50923",
+    "kr_name": "할비롱",
+    "stage": "기본",
+    "type_kr": "드래곤",
+    "weak": "--",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[격투]",
+        "name": "힘의 숨결",
+        "dmg": "30",
+        "text": "자신의 덱에서 기본 에너지를 1장 선택해서 자신의 [드래곤] 포켓몬에게 붙인다. 그리고 덱을 섞는다."
+      },
+      {
+        "cost": "[물][격투][무색]",
+        "name": "저력",
+        "dmg": "150",
+        "text": "다음 자신의 차례에 이 포켓몬은 기술을 사용할 수 없다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 69,
+    "no": "069/078",
+    "en_name": "Meowth",
+    "jp_name": "ニャース",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "none",
+    "pcx_id": "29883",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050924_P_NIXYASU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/69.jpg?class=hd",
+    "file": "M7_069.jpg",
+    "hp": "80",
+    "jp_id": "50924",
+    "kr_name": "나옹",
+    "stage": "기본",
+    "type_kr": "무색",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색]",
+        "name": "고양이돈받기",
+        "dmg": "10",
+        "text": "자신의 덱을 1장 뽑는다."
+      },
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "할퀴기",
+        "dmg": "40",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 70,
+    "no": "070/078",
+    "en_name": "Persian",
+    "jp_name": "ペルシアン",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "none",
+    "pcx_id": "29884",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050925_P_PERUSHIAN.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/70.jpg?class=hd",
+    "file": "M7_070.jpg",
+    "hp": "100",
+    "jp_id": "50925",
+    "kr_name": "페르시온",
+    "stage": "1진화",
+    "type_kr": "무색",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "큰돈 작은돈",
+        "text": "자신의 필드에 기술 「고양이돈받기」를 가진 포켓몬이 2마리 이상 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱을 2장 뽑는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "욕심쟁이 슬래시",
+        "dmg": "20×",
+        "text": "자신의 패의 장수 × 20 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 71,
+    "no": "071/078",
+    "en_name": "Kecleon",
+    "jp_name": "カクレオン",
+    "rarity": "U",
+    "category": "포켓몬",
+    "type": "none",
+    "pcx_id": "29885",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050926_P_KAKUREON.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/71.jpg?class=hd",
+    "file": "M7_071.jpg",
+    "hp": "80",
+    "jp_id": "50926",
+    "kr_name": "켈리몬",
+    "stage": "기본",
+    "type_kr": "무색",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "싱크로 보디",
+        "text": "이 포켓몬은 필드에 있는 한 원래 타입에 더해 자신의 벤치 포켓몬 전원과 같은 타입도 가진다. (2종류 이상의 타입의 포켓몬이 있다면 각각의 타입도 가진다.)"
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "덮치기",
+        "dmg": "60+",
+        "text": "동전을 1번 던져서 앞면이 나오면 60 데미지를 추가한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 72,
+    "no": "072/078",
+    "en_name": "Munchlax",
+    "jp_name": "ゴンベ",
+    "rarity": "C",
+    "category": "포켓몬",
+    "type": "none",
+    "pcx_id": "29886",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050927_P_GONBE.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/72.jpg?class=hd",
+    "file": "M7_072.jpg",
+    "hp": "60",
+    "jp_id": "50927",
+    "kr_name": "먹고자",
+    "stage": "기본",
+    "type_kr": "무색",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[0코스트]",
+        "name": "쿵쿵 행진",
+        "dmg": "",
+        "text": "자신의 덱에서 후퇴에 필요한 에너지가 4개인 포켓몬을 3장까지 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 73,
+    "no": "073/078",
+    "en_name": "Regigigas",
+    "jp_name": "レジギガス",
+    "rarity": "R",
+    "category": "포켓몬",
+    "type": "none",
+    "pcx_id": "29887",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050928_P_REJIGIGASU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/73.jpg?class=hd",
+    "file": "M7_073.jpg",
+    "hp": "160",
+    "jp_id": "50928",
+    "kr_name": "레지기가스",
+    "stage": "기본",
+    "type_kr": "무색",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "4",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "파괴의 철퇴",
+        "dmg": "120+",
+        "text": "원한다면 자신의 덱을 위에서부터 10장까지 트래시하고 그 장수 × 10 데미지를 추가한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 74,
+    "no": "074/078",
+    "en_name": "Bonding Sash",
+    "jp_name": "きずなのタスキ",
+    "rarity": "U",
+    "category": "포켓몬의 도구",
+    "type": "",
+    "pcx_id": "29888",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050929_T_KIZUNANOTASUKI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/74.jpg?class=hd",
+    "file": "M7_074.jpg",
+    "hp": "",
+    "jp_id": "50929",
+    "kr_name": "유대의 띠",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "이 카드를 붙이고 있는 「메가진화 ex」가 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 덱에서 원하는 카드를 1장 선택해서 패로 가져온다. 그리고 덱을 섞는다."
+  },
+  {
+    "num": 75,
+    "no": "075/078",
+    "en_name": "Korrina's Seriousness",
+    "jp_name": "コルニの本気",
+    "rarity": "U",
+    "category": "서포트",
+    "type": "",
+    "pcx_id": "29889",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050930_T_KORUNINOHONKI.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/75.jpg?class=hd",
+    "file": "M7_075.jpg",
+    "hp": "",
+    "jp_id": "50930",
+    "kr_name": "코르니의 진심",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다."
+  },
+  {
+    "num": 76,
+    "no": "076/078",
+    "en_name": "Crasher Wake's Fervor",
+    "jp_name": "マキシの熱血",
+    "rarity": "U",
+    "category": "서포트",
+    "type": "",
+    "pcx_id": "29890",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050931_T_MAKISHINONEKKETSU.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/76.jpg?class=hd",
+    "file": "M7_076.jpg",
+    "hp": "",
+    "jp_id": "50931",
+    "kr_name": "맥실러의 열혈",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다."
+  },
+  {
+    "num": 77,
+    "no": "077/078",
+    "en_name": "Reporter",
+    "jp_name": "レポーター",
+    "rarity": "U",
+    "category": "서포트",
+    "type": "",
+    "pcx_id": "29891",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050932_T_REPOTA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/77.jpg?class=hd",
+    "file": "M7_077.jpg",
+    "hp": "",
+    "jp_id": "50932",
+    "kr_name": "리포터",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "자신의 덱을 2장 뽑는다. 상대의 패를 본다. 상대의 덱을 위에서부터 1장 보고 원래대로 되돌린다."
+  },
+  {
+    "num": 78,
+    "no": "078/078",
+    "en_name": "Fighting Arena",
+    "jp_name": "ファイトアリーナ",
+    "rarity": "U",
+    "category": "스타디움",
+    "type": "",
+    "pcx_id": "29892",
+    "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050933_T_FUAITOARINA.jpg",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/78.jpg?class=hd",
+    "file": "M7_078.jpg",
+    "hp": "",
+    "jp_id": "50933",
+    "kr_name": "파이팅 아레나",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "서로의 플레이어는 자신의 차례마다 1번, 자신의 포켓몬(「룰을 가진 포켓몬」 제외) 전원의 HP를 각각 「20」 회복해도 좋다."
+  },
+  {
+    "num": 79,
+    "no": "079/078",
+    "en_name": "Bellsprout",
+    "jp_name": "マダツボミ",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29893",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/79.jpg?class=hd",
+    "file": "M7_079.jpg",
+    "kr_name": "모다피",
+    "hp": "60",
+    "stage": "기본",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀]",
+        "name": "친구 찾기",
+        "dmg": "",
+        "text": "자신의 덱에서 포켓몬을 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 80,
+    "no": "080/078",
+    "en_name": "Ninetales",
+    "jp_name": "キュウコン",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "fire",
+    "pcx_id": "29894",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/80.jpg?class=hd",
+    "file": "M7_080.jpg",
+    "kr_name": "나인테일",
+    "hp": "110",
+    "stage": "1진화",
+    "type_kr": "불꽃",
+    "weak": "[물]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "현혹",
+        "text": "자신의 패가 5장이라면 이 포켓몬이 기절해도 상대는 프라이즈를 가져갈 수 없다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[불꽃]",
+        "name": "태워버리기",
+        "dmg": "40",
+        "text": "상대의 배틀 포켓몬을 화상으로 만든다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 81,
+    "no": "081/078",
+    "en_name": "Blastoise",
+    "jp_name": "カメックス",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29895",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/81.jpg?class=hd",
+    "file": "M7_081.jpg",
+    "kr_name": "거북왕",
+    "hp": "170",
+    "stage": "2진화",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [
+      {
+        "name": "증수 펌프",
+        "text": "이 포켓몬이 있는 한 자신의 [물] 포켓몬이 사용하는 기술이 상대의 벤치 포켓몬에게 주는 데미지는 「+30」 된다. 이 특성의 효과는 중복되지 않는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[물][물][물]",
+        "name": "헤비 스플래시",
+        "dmg": "140",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 82,
+    "no": "082/078",
+    "en_name": "Buizel",
+    "jp_name": "ブイゼル",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29896",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/82.jpg?class=hd",
+    "file": "M7_082.jpg",
+    "kr_name": "브이젤",
+    "hp": "70",
+    "stage": "기본",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색]",
+        "name": "이끌기",
+        "dmg": "",
+        "text": "자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."
+      },
+      {
+        "cost": "[물]",
+        "name": "물기",
+        "dmg": "10",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 83,
+    "no": "083/078",
+    "en_name": "Oranguru",
+    "jp_name": "ヤレユータン",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29897",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/83.jpg?class=hd",
+    "file": "M7_083.jpg",
+    "kr_name": "하랑우탄",
+    "hp": "120",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초]",
+        "name": "때려눕히기",
+        "dmg": "20",
+        "text": ""
+      },
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "현자의 지령",
+        "dmg": "60×",
+        "text": "자신의 벤치의 「메가진화 ex」의 수 × 60 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 84,
+    "no": "084/078",
+    "en_name": "Hatterene",
+    "jp_name": "ブリムオン",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29898",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/84.jpg?class=hd",
+    "file": "M7_084.jpg",
+    "kr_name": "브리무음",
+    "hp": "150",
+    "stage": "2진화",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초]",
+        "name": "환상빔",
+        "dmg": "40",
+        "text": "상대의 배틀 포켓몬을 혼란으로 만든다."
+      },
+      {
+        "cost": "[초][초]",
+        "name": "매직 텐터클",
+        "dmg": "100+",
+        "text": "서로의 덱을 위에서부터 1장씩 트래시하고 그 안에 있는 트레이너스의 장수 × 100 데미지를 추가한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 85,
+    "no": "085/078",
+    "en_name": "Riolu",
+    "jp_name": "リオル",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29899",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/85.jpg?class=hd",
+    "file": "M7_085.jpg",
+    "kr_name": "리오르",
+    "hp": "80",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색][무색]",
+        "name": "뒷발차기",
+        "dmg": "30",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 86,
+    "no": "086/078",
+    "en_name": "Hawlucha",
+    "jp_name": "ルチャブル",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29900",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/86.jpg?class=hd",
+    "file": "M7_086.jpg",
+    "kr_name": "루차불",
+    "hp": "80",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "넘치는 응원",
+        "text": "이 포켓몬이 있는 한 자신의 포켓몬은 기술 「근성 파이트」를 사용하기 위한 에너지가 [무색] 에너지 1개만큼 적어진다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[격투][무색]",
+        "name": "밀치기",
+        "dmg": "40",
+        "text": ""
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 87,
+    "no": "087/078",
+    "en_name": "Falinks",
+    "jp_name": "タイレーツ",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "fighting",
+    "pcx_id": "29901",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/87.jpg?class=hd",
+    "file": "M7_087.jpg",
+    "kr_name": "대여르",
+    "hp": "90",
+    "stage": "기본",
+    "type_kr": "격투",
+    "weak": "[초]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "단결의 진",
+        "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 이름에 「대여르」가 붙은 자신의 벤치 포켓몬 전원에게 덱에서 「기본 [격투] 에너지」를 1장씩 붙인다. 그리고 덱을 섞는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[격투][격투][격투]",
+        "name": "스트롱 어택",
+        "dmg": "120",
+        "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 트래시한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 88,
+    "no": "088/078",
+    "en_name": "Glimmet",
+    "jp_name": "キラーメ",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "dark",
+    "pcx_id": "29902",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/88.jpg?class=hd",
+    "file": "M7_088.jpg",
+    "kr_name": "초롱순",
+    "hp": "70",
+    "stage": "기본",
+    "type_kr": "악",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "2",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[악]",
+        "name": "독 날리기",
+        "dmg": "10",
+        "text": "상대의 배틀 포켓몬을 독으로 만든다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 89,
+    "no": "089/078",
+    "en_name": "Persian",
+    "jp_name": "ペルシアン",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "none",
+    "pcx_id": "29903",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/89.jpg?class=hd",
+    "file": "M7_089.jpg",
+    "kr_name": "페르시온",
+    "hp": "100",
+    "stage": "1진화",
+    "type_kr": "무색",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "큰돈 작은돈",
+        "text": "자신의 필드에 기술 「고양이돈받기」를 가진 포켓몬이 2마리 이상 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱을 2장 뽑는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "욕심쟁이 슬래시",
+        "dmg": "20×",
+        "text": "자신의 패의 장수 × 20 데미지를 준다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 90,
+    "no": "090/078",
+    "en_name": "Regigigas",
+    "jp_name": "レジギガス",
+    "rarity": "AR",
+    "category": "포켓몬",
+    "type": "none",
+    "pcx_id": "29904",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/90.jpg?class=hd",
+    "file": "M7_090.jpg",
+    "kr_name": "레지기가스",
+    "hp": "160",
+    "stage": "기본",
+    "type_kr": "무색",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "4",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "파괴의 철퇴",
+        "dmg": "120+",
+        "text": "원한다면 자신의 덱을 위에서부터 10장까지 트래시하고 그 장수 × 10 데미지를 추가한다."
+      }
+    ],
+    "rule": "",
+    "trainer_text": ""
+  },
+  {
+    "num": 91,
+    "no": "091/078",
+    "en_name": "Sceptile ex",
+    "jp_name": "ジュカインex",
+    "rarity": "SR",
+    "category": "포켓몬",
+    "type": "grass",
+    "pcx_id": "29905",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/91.jpg?class=hd",
+    "file": "M7_091.jpg",
+    "kr_name": "나무킹 ex",
+    "hp": "310",
+    "stage": "2진화",
+    "type_kr": "풀",
+    "weak": "[불꽃]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[풀]",
+        "name": "독의 발톱",
+        "dmg": "40",
+        "text": "상대의 배틀 포켓몬을 독으로 만든다."
+      },
+      {
+        "cost": "[풀][풀]",
+        "name": "어쌔신 블레이드",
+        "dmg": "160+",
+        "text": "상대의 배틀 포켓몬이 받고 있는 특수 상태의 수 × 50 데미지를 추가한다."
+      }
+    ],
+    "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 92,
+    "no": "092/078",
+    "en_name": "Floatzel ex",
+    "jp_name": "フローゼルex",
+    "rarity": "SR",
+    "category": "포켓몬",
+    "type": "water",
+    "pcx_id": "29906",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/92.jpg?class=hd",
+    "file": "M7_092.jpg",
+    "kr_name": "플로젤 ex",
+    "hp": "260",
+    "stage": "1진화",
+    "type_kr": "물",
+    "weak": "[번개]×2",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물][무색]",
+        "name": "허슬 스크류",
+        "dmg": "40+",
+        "text": "자신의 패에서 「맥실러의 열혈」을 원하는 만큼 상대에게 보여주고 그 장수 × 100 데미지를 추가한다. 그 후 보여준 「맥실러의 열혈」을 덱으로 되돌리고 섞는다."
+      },
+      {
+        "cost": "[물][무색][무색]",
+        "name": "폭포오르기",
+        "dmg": "150",
+        "text": ""
+      }
+    ],
+    "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 93,
+    "no": "093/078",
+    "en_name": "Mega Absol Z ex",
+    "jp_name": "メガアブソルZex",
+    "rarity": "SR",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29907",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/93.jpg?class=hd",
+    "file": "M7_093.jpg",
+    "kr_name": "메가앱솔Z ex",
+    "hp": "270",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초][초][무색]",
+        "name": "블러디 피어",
+        "dmg": "160",
+        "text": "다음 상대의 차례에 상대는 패에서 특수 에너지를 꺼내 붙일 수 없으며 스타디움도 낼 수 없다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 94,
+    "no": "094/078",
+    "en_name": "Sigilyph ex",
+    "jp_name": "シンボラーex",
+    "rarity": "SR",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29908",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/94.jpg?class=hd",
+    "file": "M7_094.jpg",
+    "kr_name": "심보러 ex",
+    "hp": "210",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "메가 프로텍터",
+        "text": "이 포켓몬은 상대의 「메가진화 ex」로부터 기술의 데미지를 받지 않는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "파워 사이클론",
+        "dmg": "140",
+        "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 벤치 포켓몬에게 옮겨 붙인다."
+      }
+    ],
+    "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 95,
+    "no": "095/078",
+    "en_name": "Mega Glimmora ex",
+    "jp_name": "メガキラフロルex",
+    "rarity": "SR",
+    "category": "포켓몬",
+    "type": "dark",
+    "pcx_id": "29909",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/95.jpg?class=hd",
+    "file": "M7_095.jpg",
+    "kr_name": "메가킬라플로르 ex",
+    "hp": "320",
+    "stage": "1진화",
+    "type_kr": "악",
+    "weak": "[격투]×2",
+    "resist": "--",
+    "retreat": "3",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[악][악]",
+        "name": "톡식 젬",
+        "dmg": "",
+        "text": "상대의 포켓몬 2마리에게 각각 남은 HP가 「60」이 되도록 데미지 카운터를 올린다."
+      },
+      {
+        "cost": "[악][악][무색]",
+        "name": "대회전",
+        "dmg": "250",
+        "text": "다음 자신의 차례에 이 포켓몬은 기술을 사용할 수 없다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 96,
+    "no": "096/078",
+    "en_name": "Mega Lucario Z ex",
+    "jp_name": "メガルカリオZex",
+    "rarity": "SR",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29910",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/96.jpg?class=hd",
+    "file": "M7_096.jpg",
+    "kr_name": "메가루카리오Z ex",
+    "hp": "330",
+    "stage": "1진화",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "2",
+    "ability": [
+      {
+        "name": "파동 시커",
+        "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[강철][강철]",
+        "name": "댄싱 피스트",
+        "dmg": "120+",
+        "text": "상대의 배틀 포켓몬이 「포켓몬 ex」라면 120 데미지를 추가한다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 97,
+    "no": "097/078",
+    "en_name": "Togedemaru ex",
+    "jp_name": "トゲデマルex",
+    "rarity": "SR",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29911",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/97.jpg?class=hd",
+    "file": "M7_097.jpg",
+    "kr_name": "토게데마루 ex",
+    "hp": "170",
+    "stage": "기본",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "더블 타입",
+        "text": "이 포켓몬은 필드에 있는 한 [번개]와 [강철]의 2가지 타입이 된다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[강철][강철][무색]",
+        "name": "전력 니들",
+        "dmg": "180",
+        "text": "다음 자신의 차례에 이 포켓몬의 「전력 니들」의 데미지는 「60」이 된다."
+      }
+    ],
+    "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 98,
+    "no": "098/078",
+    "en_name": "Mega Garchomp Z ex",
+    "jp_name": "メガガブリアスZex",
+    "rarity": "SR",
+    "category": "포켓몬",
+    "type": "dragon",
+    "pcx_id": "29912",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/98.jpg?class=hd",
+    "file": "M7_098.jpg",
+    "kr_name": "메가한카리아스Z ex",
+    "hp": "360",
+    "stage": "2진화",
+    "type_kr": "드래곤",
+    "weak": "--",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물][격투]",
+        "name": "드래곤 어벤저",
+        "dmg": "30×",
+        "text": "자신의 트래시에 있는 [드래곤] 포켓몬의 장수 × 30 데미지를 준다."
+      },
+      {
+        "cost": "[물][격투][무색]",
+        "name": "소닉 에지",
+        "dmg": "240",
+        "text": "이 기술의 데미지는 상대의 배틀 포켓몬에게 걸려 있는 효과를 계산하지 않는다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 99,
+    "no": "099/078",
+    "en_name": "Pokégear 3.0",
+    "jp_name": "ポケギア3.0",
+    "rarity": "SR",
+    "category": "아이템",
+    "type": "",
+    "pcx_id": "29913",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/99.jpg?class=hd",
+    "file": "M7_099.jpg",
+    "kr_name": "포켓기어 3.0",
+    "hp": "",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "자신의 덱을 위에서부터 7장 보고 그 중에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 남은 카드는 덱으로 되돌리고 섞는다."
+  },
+  {
+    "num": 100,
+    "no": "100/078",
+    "en_name": "Bonding Sash",
+    "jp_name": "きずなのタスキ",
+    "rarity": "SR",
+    "category": "포켓몬의 도구",
+    "type": "",
+    "pcx_id": "29914",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/100.jpg?class=hd",
+    "file": "M7_100.jpg",
+    "kr_name": "유대의 띠",
+    "hp": "",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "이 카드를 붙이고 있는 「메가진화 ex」가 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 덱에서 원하는 카드를 1장 선택해서 패로 가져온다. 그리고 덱을 섞는다."
+  },
+  {
+    "num": 101,
+    "no": "101/078",
+    "en_name": "Korrina's Seriousness",
+    "jp_name": "コルニの本気",
+    "rarity": "SR",
+    "category": "서포트",
+    "type": "",
+    "pcx_id": "29915",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/101.jpg?class=hd",
+    "file": "M7_101.jpg",
+    "kr_name": "코르니의 진심",
+    "hp": "",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다."
+  },
+  {
+    "num": 102,
+    "no": "102/078",
+    "en_name": "Crasher Wake's Fervor",
+    "jp_name": "マキシの熱血",
+    "rarity": "SR",
+    "category": "서포트",
+    "type": "",
+    "pcx_id": "29916",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/102.jpg?class=hd",
+    "file": "M7_102.jpg",
+    "kr_name": "맥실러의 열혈",
+    "hp": "",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다."
+  },
+  {
+    "num": 103,
+    "no": "103/078",
+    "en_name": "Reporter",
+    "jp_name": "レポーター",
+    "rarity": "SR",
+    "category": "서포트",
+    "type": "",
+    "pcx_id": "29917",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/103.jpg?class=hd",
+    "file": "M7_103.jpg",
+    "kr_name": "리포터",
+    "hp": "",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "자신의 덱을 2장 뽑는다. 상대의 패를 본다. 상대의 덱을 위에서부터 1장 보고 원래대로 되돌린다."
+  },
+  {
+    "num": 104,
+    "no": "104/078",
+    "en_name": "Fighting Arena",
+    "jp_name": "ファイトアリーナ",
+    "rarity": "SR",
+    "category": "스타디움",
+    "type": "",
+    "pcx_id": "29925",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/104.jpg?class=hd",
+    "file": "M7_104.jpg",
+    "kr_name": "파이팅 아레나",
+    "hp": "",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "서로의 플레이어는 자신의 차례마다 1번, 자신의 포켓몬(「룰을 가진 포켓몬」 제외) 전원의 HP를 각각 「20」 회복해도 좋다."
+  },
+  {
+    "num": 105,
+    "no": "105/078",
+    "en_name": "Telepathic Psychic Energy",
+    "jp_name": "テレパス超エネルギー",
+    "rarity": "SR",
+    "category": "특수 에너지",
+    "type": "psychic",
+    "pcx_id": "29926",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/105.jpg?class=hd",
+    "file": "M7_105.jpg",
+    "kr_name": "텔레패스 초 에너지",
+    "hp": "",
+    "stage": "",
+    "type_kr": "초",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [초] 에너지 1개분으로 작용한다.\n이 카드를 패에서 [초] 포켓몬에게 붙였을 때 자신의 덱에서 [초] 타입 기본 포켓몬을 2장까지 선택해서 벤치로 내보낸다. 그리고 덱을 섞는다."
+  },
+  {
+    "num": 106,
+    "no": "106/078",
+    "en_name": "Shadowy Darkness Energy",
+    "jp_name": "シャドー悪エネルギー",
+    "rarity": "SR",
+    "category": "특수 에너지",
+    "type": "dark",
+    "pcx_id": "29927",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/106.jpg?class=hd",
+    "file": "M7_106.jpg",
+    "kr_name": "섀도 악 에너지",
+    "hp": "",
+    "stage": "",
+    "type_kr": "악",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [악] 에너지 1개분으로 작용한다.\n이 카드를 붙이고 있는 [악] 포켓몬이 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 트래시에서 [악] 포켓몬을 1장 선택해서 상대에게 보여주고 패로 가져온다."
+  },
+  {
+    "num": 107,
+    "no": "107/078",
+    "en_name": "Magnetic Metal Energy",
+    "jp_name": "マグネット鋼エネルギー",
+    "rarity": "SR",
+    "category": "특수 에너지",
+    "type": "steel",
+    "pcx_id": "29928",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/107.jpg?class=hd",
+    "file": "M7_107.jpg",
+    "kr_name": "마그넷 강철 에너지",
+    "hp": "",
+    "stage": "",
+    "type_kr": "강철",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [강철] 에너지 1개분으로 작용한다.\n이 카드를 붙이고 있는 [강철] 포켓몬은 후퇴에 필요한 에너지가 모두 없어진다."
+  },
+  {
+    "num": 108,
+    "no": "108/078",
+    "en_name": "Mega Absol Z ex",
+    "jp_name": "メガアブソルZex",
+    "rarity": "SAR",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29918",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/108.jpg?class=hd",
+    "file": "M7_108.jpg",
+    "kr_name": "메가앱솔Z ex",
+    "hp": "270",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[초][초][무색]",
+        "name": "블러디 피어",
+        "dmg": "160",
+        "text": "다음 상대의 차례에 상대는 패에서 특수 에너지를 꺼내 붙일 수 없으며 스타디움도 낼 수 없다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 109,
+    "no": "109/078",
+    "en_name": "Sigilyph ex",
+    "jp_name": "シンボラーex",
+    "rarity": "SAR",
+    "category": "포켓몬",
+    "type": "psychic",
+    "pcx_id": "29919",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/109.jpg?class=hd",
+    "file": "M7_109.jpg",
+    "kr_name": "심보러 ex",
+    "hp": "210",
+    "stage": "기본",
+    "type_kr": "초",
+    "weak": "[악]×2",
+    "resist": "[격투]－30",
+    "retreat": "1",
+    "ability": [
+      {
+        "name": "메가 프로텍터",
+        "text": "이 포켓몬은 상대의 「메가진화 ex」로부터 기술의 데미지를 받지 않는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[무색][무색][무색]",
+        "name": "파워 사이클론",
+        "dmg": "140",
+        "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 벤치 포켓몬에게 옮겨 붙인다."
+      }
+    ],
+    "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 110,
+    "no": "110/078",
+    "en_name": "Mega Lucario Z ex",
+    "jp_name": "メガルカリオZex",
+    "rarity": "SAR",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29920",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/110.jpg?class=hd",
+    "file": "M7_110.jpg",
+    "kr_name": "메가루카리오Z ex",
+    "hp": "330",
+    "stage": "1진화",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "2",
+    "ability": [
+      {
+        "name": "파동 시커",
+        "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[강철][강철]",
+        "name": "댄싱 피스트",
+        "dmg": "120+",
+        "text": "상대의 배틀 포켓몬이 「포켓몬 ex」라면 120 데미지를 추가한다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 111,
+    "no": "111/078",
+    "en_name": "Mega Garchomp Z ex",
+    "jp_name": "メガガブリアスZex",
+    "rarity": "SAR",
+    "category": "포켓몬",
+    "type": "dragon",
+    "pcx_id": "29921",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/111.jpg?class=hd",
+    "file": "M7_111.jpg",
+    "kr_name": "메가한카리아스Z ex",
+    "hp": "360",
+    "stage": "2진화",
+    "type_kr": "드래곤",
+    "weak": "--",
+    "resist": "--",
+    "retreat": "1",
+    "ability": [],
+    "attacks": [
+      {
+        "cost": "[물][격투]",
+        "name": "드래곤 어벤저",
+        "dmg": "30×",
+        "text": "자신의 트래시에 있는 [드래곤] 포켓몬의 장수 × 30 데미지를 준다."
+      },
+      {
+        "cost": "[물][격투][무색]",
+        "name": "소닉 에지",
+        "dmg": "240",
+        "text": "이 기술의 데미지는 상대의 배틀 포켓몬에게 걸려 있는 효과를 계산하지 않는다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  },
+  {
+    "num": 112,
+    "no": "112/078",
+    "en_name": "Korrina's Seriousness",
+    "jp_name": "コルニの本気",
+    "rarity": "SAR",
+    "category": "서포트",
+    "type": "",
+    "pcx_id": "29922",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/112.jpg?class=hd",
+    "file": "M7_112.jpg",
+    "kr_name": "코르니의 진심",
+    "hp": "",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다."
+  },
+  {
+    "num": 113,
+    "no": "113/078",
+    "en_name": "Crasher Wake's Fervor",
+    "jp_name": "マキシの熱血",
+    "rarity": "SAR",
+    "category": "서포트",
+    "type": "",
+    "pcx_id": "29923",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/113.jpg?class=hd",
+    "file": "M7_113.jpg",
+    "kr_name": "맥실러의 열혈",
+    "hp": "",
+    "stage": "",
+    "type_kr": "",
+    "weak": "",
+    "resist": "",
+    "retreat": "",
+    "ability": [],
+    "attacks": [],
+    "rule": "",
+    "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다."
+  },
+  {
+    "num": 114,
+    "no": "114/078",
+    "en_name": "Mega Lucario Z ex",
+    "jp_name": "メガルカリオZex",
+    "rarity": "MUR",
+    "category": "포켓몬",
+    "type": "steel",
+    "pcx_id": "29924",
+    "jp_img": "",
+    "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/114.jpg?class=hd",
+    "file": "M7_114.jpg",
+    "kr_name": "메가루카리오Z ex",
+    "hp": "330",
+    "stage": "1진화",
+    "type_kr": "강철",
+    "weak": "[불꽃]×2",
+    "resist": "[풀]－30",
+    "retreat": "2",
+    "ability": [
+      {
+        "name": "파동 시커",
+        "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."
+      }
+    ],
+    "attacks": [
+      {
+        "cost": "[강철][강철]",
+        "name": "댄싱 피스트",
+        "dmg": "120+",
+        "text": "상대의 배틀 포켓몬이 「포켓몬 ex」라면 120 데미지를 추가한다."
+      }
+    ],
+    "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
+    "trainer_text": ""
+  }
+]

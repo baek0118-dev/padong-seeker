@@ -1,0 +1,1126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="파동시커 M7">
+<meta name="theme-color" content="#0f1218">
+<title>파동시커 (M7) 전체 114장 한글 번역 도감 · 추천 덱 6종 · 연습실</title>
+<style>
+:root {
+  --bg: #0f1218;
+  --surface: #171c26;
+  --surface2: #1f2634;
+  --border: #2a3346;
+  --text: #eef2f8;
+  --muted: #9aa7bd;
+  --accent: #38bdf8;
+  --mint: #34d399;
+  --gold: #f5c542;
+  --danger: #f87171;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Malgun Gothic', sans-serif;
+  line-height: 1.5;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(15, 18, 24, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  padding: calc(10px + env(safe-area-inset-top)) 18px 10px;
+}
+.top-row {
+  max-width: 1480px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 9px; }
+.brand h1 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+.set-pill {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #fff; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 6px;
+}
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+.tab-btn {
+  border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+  padding: 9px 16px; min-height: 42px; border-radius: 999px;
+  font-size: 14px; font-weight: 700; cursor: pointer; touch-action: manipulation;
+}
+.tab-btn.active {
+  background: linear-gradient(135deg, #0284c7, #4f46e5); color: #fff; border-color: transparent;
+}
+.tab-btn.play-tab.active { background: linear-gradient(135deg, #059669, #0284c7); }
+
+.container { max-width: 1480px; margin: 0 auto; padding: 14px 18px 56px; }
+.notice {
+  background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25);
+  color: #bae6fd; padding: 10px 14px; border-radius: 12px; font-size: 13px; margin-bottom: 14px;
+}
+
+/* Controls */
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+.search-box {
+  flex: 1 1 250px; max-width: 440px; min-height: 44px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  padding: 10px 14px; border-radius: 11px; font-size: 15px; outline: none;
+}
+.search-box:focus { border-color: var(--accent); }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.pill {
+  border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+  padding: 7px 12px; min-height: 36px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 700; cursor: pointer; touch-action: manipulation;
+}
+.pill.active { background: var(--accent); color: #08101c; border-color: var(--accent); }
+.pill.type-pill.active { background: #a78bfa; color: #0b0718; border-color: #a78bfa; }
+
+.meta-bar {
+  display: flex; justify-content: space-between; align-items: center;
+  margin: 10px 0 14px; font-size: 13px; color: var(--muted); flex-wrap: wrap; gap: 8px;
+}
+.toggle-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.mini-btn {
+  background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  padding: 6px 12px; min-height: 34px; border-radius: 8px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+}
+.mini-btn.active { border-color: var(--accent); color: var(--accent); background: var(--surface2); }
+
+/* Gallery Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--card-w, 200px), 1fr));
+  gap: 14px;
+}
+@media (max-width: 700px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+}
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 13px;
+  overflow: hidden; cursor: pointer; transition: transform .14s, border-color .14s;
+  display: flex; flex-direction: column;
+}
+.card:active { transform: scale(0.985); }
+@media (hover: hover) {
+  .card:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 10px 24px rgba(0,0,0,0.45); }
+}
+.card.mur { border-color: rgba(245, 197, 66, 0.8); box-shadow: 0 0 18px rgba(245, 197, 66, 0.2); }
+.card.sar { border-color: rgba(168, 85, 247, 0.65); }
+.card-img-wrap { position: relative; aspect-ratio: 748 / 1044; background: #0b0d12; overflow: hidden; }
+.card-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rarity-tag {
+  position: absolute; top: 7px; right: 7px; font-size: 11px; font-weight: 800;
+  padding: 2px 7px; border-radius: 6px; background: rgba(15, 18, 24, 0.88);
+  color: #e2e8f0; border: 1px solid rgba(255,255,255,0.2);
+}
+.rarity-tag.MUR { background: linear-gradient(135deg, #f59e0b, #fde047); color: #1a1200; border: none; }
+.rarity-tag.SAR { background: linear-gradient(135deg, #ec4899, #8b5cf6, #06b6d4); color: #fff; border: none; }
+.rarity-tag.SR { background: linear-gradient(135deg, #3b82f6, #06b6d4); color: #fff; border: none; }
+.rarity-tag.AR { background: linear-gradient(135deg, #10b981, #14b8a6); color: #052019; border: none; }
+.rarity-tag.RR { background: linear-gradient(135deg, #f97316, #ef4444); color: #fff; border: none; }
+.type-tag {
+  position: absolute; top: 7px; left: 7px; font-size: 10.5px; font-weight: 800;
+  padding: 2px 6px; border-radius: 6px; background: rgba(15, 18, 24, 0.82); color: #e2e8f0;
+}
+.card-info { padding: 9px 10px 10px; display: flex; flex-direction: column; gap: 3px; flex: 1; }
+.card-title { font-size: 14px; font-weight: 800; display: flex; justify-content: space-between; align-items: center; gap: 4px; }
+.card-title span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card-hp { font-size: 11.5px; color: #fca5a5; font-weight: 800; flex-shrink: 0; }
+.card-sub { font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 4px; }
+.card-sub span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card-preview {
+  margin-top: 5px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.08);
+  font-size: 11.5px; line-height: 1.42; color: #cbd5e1;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.card-preview b { color: #fde047; }
+.card-preview .ab-mark { color: #fb7185; font-weight: 800; }
+
+/* Energy badges inside Korean text */
+.en-chip {
+  display: inline-block; font-size: 11px; font-weight: 800; padding: 0 5px;
+  border-radius: 4px; margin-right: 2px; vertical-align: middle;
+}
+.en-풀 { background: #15803d; color: #dcfce7; }
+.en-불꽃 { background: #dc2626; color: #fee2e2; }
+.en-물 { background: #0284c7; color: #e0f2fe; }
+.en-번개 { background: #ca8a04; color: #fef9c3; }
+.en-초 { background: #9333ea; color: #f3e8ff; }
+.en-격투 { background: #c2410c; color: #ffedd5; }
+.en-악 { background: #334155; color: #f1f5f9; border: 1px solid #64748b; }
+.en-강철 { background: #64748b; color: #f8fafc; }
+.en-드래곤 { background: #a16207; color: #fef3c7; }
+.en-무색 { background: #e2e8f0; color: #0f172a; }
+.en-0코스트 { background: #334155; color: #bae6fd; }
+
+/* Card Detail Split Modal (iPad Friendly!) */
+#detailModal {
+  position: fixed; inset: 0; z-index: 150; background: rgba(5, 8, 14, 0.92);
+  display: none; place-items: center; padding: 14px;
+}
+#detailModal.open { display: grid; }
+.detail-box {
+  background: #131926; border: 1px solid #334155; border-radius: 18px;
+  width: min(960px, 96vw); max-height: 92dvh; display: flex; flex-direction: column; overflow: hidden;
+  box-shadow: 0 24px 70px rgba(0,0,0,0.75);
+}
+.detail-top {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 12px 16px; border-bottom: 1px solid var(--border); background: #101520;
+}
+.detail-top h2 { margin: 0; font-size: 17px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.detail-close {
+  background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+  padding: 7px 14px; min-height: 38px; border-radius: 9px; font-weight: 700; cursor: pointer;
+}
+.detail-body {
+  display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: 20px;
+  padding: 18px; overflow-y: auto; -webkit-overflow-scrolling: touch; align-items: start;
+}
+@media (max-width: 760px) {
+  .detail-body { grid-template-columns: 1fr; gap: 14px; padding: 14px; }
+  .detail-img-col img { max-height: 48dvh; width: auto !important; margin: 0 auto; }
+}
+.detail-img-col img {
+  width: 100%; border-radius: 14px; display: block; box-shadow: 0 12px 32px rgba(0,0,0,0.6);
+}
+.detail-tr-col { display: flex; flex-direction: column; gap: 12px; }
+.tr-meta {
+  display: flex; flex-wrap: wrap; gap: 6px; font-size: 12.5px; color: var(--muted);
+}
+.tr-pill {
+  background: var(--surface2); border: 1px solid var(--border); padding: 3px 9px;
+  border-radius: 999px; font-weight: 700; color: var(--text);
+}
+.tr-section {
+  background: #1a2130; border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+}
+.tr-sec-head {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;
+}
+.tr-ab-badge {
+  background: #be123c; color: #fff; font-size: 11px; font-weight: 900; padding: 2px 7px; border-radius: 5px; margin-right: 6px;
+}
+.tr-atk-name { font-size: 15.5px; font-weight: 800; color: #fff; }
+.tr-dmg { font-size: 17px; font-weight: 900; color: #fde047; flex-shrink: 0; }
+.tr-text { font-size: 14px; line-height: 1.65; color: #dbe5f3; white-space: pre-line; margin: 0; }
+.tr-rule {
+  background: rgba(245, 197, 66, 0.1); border: 1px solid rgba(245, 197, 66, 0.35);
+  color: #fef08a; padding: 9px 12px; border-radius: 10px; font-size: 13px; font-weight: 700;
+}
+.tr-stats {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center;
+}
+.tr-stat-box {
+  background: var(--surface2); border-radius: 9px; padding: 8px; font-size: 12.5px;
+}
+.tr-stat-box small { display: block; color: var(--muted); font-size: 11px; margin-bottom: 2px; }
+.detail-foot {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 10px 16px; border-top: 1px solid var(--border); background: #101520;
+}
+.detail-nav-btn {
+  background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+  padding: 9px 18px; min-height: 42px; border-radius: 10px; font-size: 14px; font-weight: 700; cursor: pointer;
+}
+.detail-nav-btn:hover { border-color: var(--accent); }
+
+/* Decks Tab */
+.deck-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.deck-jump button {
+  background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  padding: 8px 13px; min-height: 40px; border-radius: 10px; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.deck-jump button:hover { border-color: var(--accent); color: var(--accent); }
+.deck-section { display: flex; flex-direction: column; gap: 24px; }
+.deck-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+.deck-head { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+.deck-head h2 { margin: 0; font-size: 20px; }
+.deck-badges { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.d-badge {
+  font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+  background: var(--surface2); color: var(--accent); border: 1px solid rgba(56,189,248,0.3);
+}
+.d-badge.win { color: #fde047; border-color: rgba(253,224,71,0.35); }
+.deck-src { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+.strategy-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px;
+}
+@media (max-width: 820px) { .strategy-grid { grid-template-columns: 1fr; } }
+.strat-box {
+  background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 13px 15px;
+}
+.strat-box h3 { margin: 0 0 7px; font-size: 14px; color: var(--accent); }
+.strat-box p { margin: 0; font-size: 13.5px; color: #dbe5f3; line-height: 1.6; }
+.strat-box ul { margin: 0; padding-left: 18px; font-size: 13px; color: #d6dfec; line-height: 1.6; }
+.strat-box li { margin-bottom: 4px; }
+.pros-cons {
+  background: rgba(245, 197, 66, 0.08); border: 1px solid rgba(245, 197, 66, 0.28);
+  color: #fef08a; padding: 9px 13px; border-radius: 10px; font-size: 13px; margin-bottom: 14px;
+}
+.deck-actions-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.btn-practice {
+  background: linear-gradient(135deg, #10b981, #0284c7); color: #fff; border: none;
+  padding: 10px 18px; min-height: 44px; border-radius: 10px; font-size: 14px; font-weight: 800; cursor: pointer;
+}
+.copy-btn {
+  background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+  padding: 10px 14px; min-height: 44px; border-radius: 10px; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.deck-group-title { font-size: 13px; font-weight: 800; color: var(--accent); margin: 14px 0 8px; }
+.deck-visual-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+.d-item {
+  background: #10141d; border: 1px solid var(--border); border-radius: 9px;
+  overflow: hidden; cursor: pointer; position: relative;
+}
+.d-item.m7 { border-color: rgba(245, 197, 66, 0.8); }
+.d-item .d-img { aspect-ratio: 748 / 1044; background: #0a0d13; position: relative; }
+.d-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.qty-badge {
+  position: absolute; bottom: 5px; right: 5px; background: rgba(10, 14, 22, 0.92);
+  color: #fff; font-size: 12px; font-weight: 800; padding: 2px 7px;
+  border-radius: 999px; border: 1px solid rgba(255,255,255,0.28);
+}
+.m7-badge {
+  position: absolute; top: 5px; left: 5px; background: linear-gradient(135deg, #f59e0b, #fde047);
+  color: #181000; font-size: 10px; font-weight: 900; padding: 1px 5px; border-radius: 4px;
+}
+.d-item .d-name {
+  padding: 6px 7px; font-size: 11.5px; font-weight: 700; text-align: center;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+
+/* SOLO PRACTICE SIMULATOR */
+.sim-bar {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px;
+}
+.sim-select {
+  background: var(--surface2); color: var(--text); border: 1px solid var(--border);
+  padding: 9px 12px; min-height: 42px; border-radius: 10px; font-size: 14px; font-weight: 700; min-width: 260px; flex: 1 1 260px;
+}
+.sim-btn {
+  background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+  padding: 8px 13px; min-height: 40px; border-radius: 9px; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.sim-btn.primary { background: linear-gradient(135deg, #10b981, #0284c7); border: none; color: #fff; }
+.sim-btn.warn { border-color: rgba(245,197,66,0.45); color: #fde047; }
+.sim-status {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+  background: #121722; border: 1px solid var(--border); border-radius: 12px;
+  padding: 10px 14px; margin-bottom: 12px; font-size: 13px;
+}
+.sim-checks { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.sim-checks label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font-weight: 700; }
+.turn-pill { background: linear-gradient(135deg, #3b82f6, #8b5cf6); color: #fff; font-weight: 800; padding: 3px 11px; border-radius: 999px; font-size: 13px; }
+.sim-guide {
+  background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: 12px; padding: 10px 16px; margin-bottom: 12px; font-size: 13px; color: #d1fae5;
+}
+.sim-guide ul { margin: 6px 0 0; padding-left: 20px; }
+.sim-log { color: var(--accent); font-size: 12.5px; font-weight: 600; }
+.playmat {
+  background: radial-gradient(ellipse at 50% 35%, #162a3d 0%, #0d1624 72%);
+  border: 1px solid #28415a; border-radius: 18px; padding: 16px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.board-top { display: grid; grid-template-columns: 180px 1fr 195px; gap: 14px; align-items: start; }
+@media(max-width: 900px) { .board-top { grid-template-columns: 1fr; } }
+.zone-box { background: rgba(10, 16, 26, 0.58); border: 1px dashed #35506d; border-radius: 12px; padding: 10px; }
+.zone-label { font-size: 12px; font-weight: 800; color: #8fb4d9; margin-bottom: 8px; display: flex; justify-content: space-between; }
+.prizes-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+.prize-slot {
+  aspect-ratio: 748 / 1044; border-radius: 6px;
+  background: repeating-linear-gradient(45deg, #1b365d, #1b365d 6px, #122645 6px, #122645 12px);
+  border: 1px solid #4c74a8; color: #dbeafe; display: grid; place-items: center;
+  font-size: 11px; font-weight: 800; cursor: pointer;
+}
+.prize-slot.taken { background: rgba(255,255,255,0.03); border-style: dotted; border-color: #26384d; color: #475569; cursor: default; }
+.center-stage { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+.active-slot, .stadium-slot { width: 166px; }
+.slot-card {
+  position: relative; aspect-ratio: 748 / 1044; border-radius: 10px; overflow: hidden;
+  border: 2px solid #38bdf8; background: #0a101b; cursor: pointer;
+}
+.slot-card.empty {
+  border: 2px dashed #35506d; display: grid; place-items: center; color: #64748b;
+  font-size: 12px; text-align: center; padding: 10px; cursor: default;
+}
+.slot-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dmg-pill { position: absolute; top: 6px; right: 6px; background: #ef4444; color: #fff; font-size: 13px; font-weight: 900; padding: 2px 8px; border-radius: 999px; }
+.stack-pill { position: absolute; bottom: 6px; left: 6px; background: rgba(15,23,42,0.92); color: #fde047; font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 6px; }
+.attach-strip { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.attach-chip { background: #1e293b; border: 1px solid #475569; color: #e2e8f0; font-size: 10.5px; padding: 2px 6px; border-radius: 5px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.attach-chip.ene { background: #1e3a5f; border-color: #38bdf8; color: #bae6fd; }
+.piles-col { display: flex; flex-direction: column; gap: 8px; }
+.pile-btn {
+  width: 100%; background: #132236; border: 1px solid #35506d; color: var(--text);
+  border-radius: 10px; padding: 10px 12px; min-height: 42px; cursor: pointer;
+  display: flex; align-items: center; justify-content: space-between; font-weight: 700; font-size: 13px;
+}
+.pile-count { background: var(--accent); color: #061320; font-weight: 900; padding: 2px 8px; border-radius: 999px; font-size: 12px; }
+.bench-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+@media(max-width: 700px) { .bench-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.hand-zone { background: rgba(10, 16, 26, 0.72); border: 1px solid #2b445e; border-radius: 14px; padding: 12px; }
+.hand-row { display: flex; gap: 10px; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 6px; }
+.hand-card { flex: 0 0 130px; background: #101622; border: 1px solid #334155; border-radius: 10px; overflow: hidden; cursor: pointer; }
+.hand-card .hc-img { aspect-ratio: 748 / 1044; background: #090d14; position: relative; }
+.hand-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hand-card .hc-name { padding: 5px 6px; font-size: 11px; font-weight: 700; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Action & List Modals */
+.modal-bg {
+  position: fixed; inset: 0; z-index: 130; background: rgba(4, 7, 13, 0.88);
+  display: none; place-items: center; padding: 16px;
+}
+.modal-bg.open { display: grid; }
+.modal-box {
+  background: #141b27; border: 1px solid #334155; border-radius: 16px;
+  max-width: 960px; width: 100%; max-height: 90dvh; overflow: auto; -webkit-overflow-scrolling: touch; padding: 16px 18px;
+}
+.modal-head {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
+  border-bottom: 1px solid var(--border); padding-bottom: 10px; gap: 8px;
+}
+.modal-head h3 { margin: 0; font-size: 16.5px; }
+.modal-close { background: var(--surface2); border: 1px solid var(--border); color: var(--text); padding: 6px 12px; min-height: 36px; border-radius: 8px; cursor: pointer; font-weight: 700; }
+.action-modal-grid { display: grid; grid-template-columns: 230px 1fr; gap: 16px; align-items: start; }
+@media(max-width: 640px) { .action-modal-grid { grid-template-columns: 1fr; } }
+.action-modal-grid img { width: 100%; border-radius: 10px; display: block; }
+.action-btns { display: flex; flex-direction: column; gap: 8px; }
+.action-btns button {
+  background: var(--surface2); border: 1px solid var(--border); color: var(--text);
+  padding: 10px 14px; min-height: 42px; border-radius: 9px; font-size: 13.5px; font-weight: 700; cursor: pointer; text-align: left;
+}
+.action-btns button.danger { border-color: rgba(248,113,113,0.4); color: #fca5a5; }
+.modal-card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 10px; }
+.mc-item { background: #0d131d; border: 1px solid var(--border); border-radius: 9px; overflow: hidden; }
+.mc-item img { width: 100%; aspect-ratio: 748/1044; object-fit: cover; display: block; cursor: pointer; }
+.mc-item .mc-act { display: flex; gap: 4px; padding: 5px; }
+.mc-item .mc-act button {
+  flex: 1; font-size: 11px; padding: 6px 4px; border-radius: 5px; border: 1px solid #334155;
+  background: #1e293b; color: #e2e8f0; cursor: pointer; font-weight: 700;
+}
+.mc-item .mc-name { font-size: 11px; text-align: center; padding: 4px 5px 0; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top-row">
+    <div class="brand">
+      <span class="set-pill">MEGA M7</span>
+      <h1>파동시커 전체 114장 번역 도감 · 추천 덱 6종</h1>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" id="tabGallery" onclick="switchTab('gallery')">📖 114장 번역 도감</button>
+      <button class="tab-btn" id="tabDecks" onclick="switchTab('decks')">🏆 추천 덱 6종 & 전략</button>
+      <button class="tab-btn play-tab" id="tabPractice" onclick="switchTab('practice')">🎴 혼자 연습실</button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="notice">
+    📱 <b>아이패드 구경 팁:</b> 카드를 탭하면 <b>큰 일러스트 + 전체 한글 번역(특성·기술·효과)</b>이 나란히 열리며, 화면을 <b>좌우로 스와이프</b>해서 114장을 앨범처럼 넘겨볼 수 있습니다! Safari 공유 버튼 → <b>「홈 화면에 추가」</b>를 누르면 앱처럼 전체 화면으로 볼 수 있습니다.
+  </div>
+
+  <!-- 1. GALLERY VIEW -->
+  <section id="viewGallery">
+    <div class="controls">
+      <input class="search-box" id="searchInput" placeholder="카드명·효과 검색 (예: 메가루카리오, 독, 스타디움, 서포트, 114...)">
+      <div class="pills" id="filterPills">
+        <button class="pill active" data-filter="ALL">전체 (114)</button>
+        <button class="pill" data-filter="SECRET">고레어만 (36)</button>
+        <button class="pill" data-filter="MUR">MUR (1)</button>
+        <button class="pill" data-filter="SAR">SAR (6)</button>
+        <button class="pill" data-filter="SR">SR (17)</button>
+        <button class="pill" data-filter="AR">AR (12)</button>
+        <button class="pill" data-filter="RR">RR (8)</button>
+        <button class="pill" data-filter="TRAINER">트레이너스</button>
+        <button class="pill" data-filter="ENERGY">특수 에너지</button>
+      </div>
+    </div>
+    <div class="pills" id="typePills" style="margin-bottom:8px">
+      <button class="pill type-pill active" data-type="ALL">전체 타입</button>
+      <button class="pill type-pill" data-type="풀">🌿 풀</button>
+      <button class="pill type-pill" data-type="불꽃">🔥 불꽃</button>
+      <button class="pill type-pill" data-type="물">💧 물</button>
+      <button class="pill type-pill" data-type="번개">⚡ 번개</button>
+      <button class="pill type-pill" data-type="초">🔮 초</button>
+      <button class="pill type-pill" data-type="격투">🥊 격투</button>
+      <button class="pill type-pill" data-type="악">🌙 악</button>
+      <button class="pill type-pill" data-type="강철">⚙️ 강철</button>
+      <button class="pill type-pill" data-type="드래곤">🐉 드래곤</button>
+      <button class="pill type-pill" data-type="무색">⭐ 무색</button>
+    </div>
+    <div class="meta-bar">
+      <span id="countLabel">총 114장 표시 중</span>
+      <div class="toggle-row">
+        <button class="mini-btn active" id="btnPreviewToggle" onclick="togglePreview()">📝 카드 아래 번역 요약 켜짐</button>
+        <button class="mini-btn" onclick="setSize(160, this)">작게</button>
+        <button class="mini-btn active" onclick="setSize(205, this)">보통</button>
+        <button class="mini-btn" onclick="setSize(270, this)">크게</button>
+      </div>
+    </div>
+    <div class="grid" id="cardGrid"></div>
+  </section>
+
+  <!-- 2. DECKS VIEW -->
+  <section id="viewDecks" class="deck-section hidden"></section>
+
+  <!-- 3. SOLO PRACTICE VIEW -->
+  <section id="viewPractice" class="hidden">
+    <div class="sim-bar">
+      <select class="sim-select" id="simDeckSelect" onchange="startPractice(this.value)"></select>
+      <button class="sim-btn primary" onclick="startPractice(currentDeckId)">🔄 새 게임 (7장·프라이즈 6장)</button>
+      <button class="sim-btn warn" onclick="mulligan()">🔁 멀리건</button>
+      <button class="sim-btn" onclick="nextTurn()">⏭ 다음 턴 (+1장)</button>
+      <button class="sim-btn" onclick="openDeckSearch()">🔍 덱 서치</button>
+      <button class="sim-btn" onclick="shuffleDeck()">🔀 섞기</button>
+      <button class="sim-btn" onclick="toggleGuide()">💡 전략 힌트</button>
+    </div>
+
+    <div class="sim-status">
+      <div class="sim-checks">
+        <span class="turn-pill" id="simTurn">1턴</span>
+        <label><input type="checkbox" id="chkSupporter"> 서포트</label>
+        <label><input type="checkbox" id="chkEnergy"> 에너지</label>
+        <label><input type="checkbox" id="chkRetreat"> 후퇴</label>
+      </div>
+      <div class="sim-log" id="simLog">카드를 탭해 배틀필드·벤치·진화·서치를 연습해 보세요!</div>
+    </div>
+
+    <div class="sim-guide" id="simGuideBox"></div>
+
+    <div class="playmat">
+      <div class="board-top">
+        <div class="zone-box">
+          <div class="zone-label"><span>🏆 프라이즈</span><span id="prizeCount">6장</span></div>
+          <div class="prizes-grid" id="prizesGrid"></div>
+        </div>
+        <div class="center-stage">
+          <div class="active-slot">
+            <div class="zone-label"><span>⚔️ 배틀필드</span><span id="activeSub">비어 있음</span></div>
+            <div id="activeSlot"></div>
+          </div>
+          <div class="stadium-slot">
+            <div class="zone-label"><span>🏟️ 스타디움</span></div>
+            <div id="stadiumSlot"></div>
+          </div>
+        </div>
+        <div class="piles-col">
+          <button class="pile-btn" onclick="drawOne()"><span>🃏 덱 1장 드로우</span><span class="pile-count" id="deckCount">47</span></button>
+          <button class="pile-btn" onclick="openDeckSearch()"><span>🔍 덱 보고 서치</span><span>열기</span></button>
+          <button class="pile-btn" onclick="openTrashModal()"><span>🗑 트래시 확인</span><span class="pile-count" id="trashCount">0</span></button>
+          <button class="pile-btn" onclick="drawN(4)"><span>✨ 4장 드로우</span><span>+4</span></button>
+          <button class="pile-btn" onclick="lillieHand()"><span>🌸 릴리에 (6/8장)</span><span>리셋</span></button>
+        </div>
+      </div>
+
+      <div class="zone-box">
+        <div class="zone-label"><span>🪑 벤치 (최대 5마리)</span><span id="benchCount">0 / 5</span></div>
+        <div class="bench-grid" id="benchGrid"></div>
+      </div>
+
+      <div class="hand-zone">
+        <div class="zone-label"><span>✋ 내 패 (카드를 탭해 내기 · 번역 보기)</span><span id="handCount">7장</span></div>
+        <div class="hand-row" id="handRow"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CARD DETAIL + KOREAN TRANSLATION MODAL -->
+<div id="detailModal" onclick="if(event.target===this) closeDetail()">
+  <div class="detail-box" id="detailBox">
+    <div class="detail-top">
+      <h2 id="detailTitle">카드 정보</h2>
+      <button class="detail-close" onclick="closeDetail()">닫기 ✕</button>
+    </div>
+    <div class="detail-body">
+      <div class="detail-img-col"><img id="detailImg" src="" alt=""></div>
+      <div class="detail-tr-col" id="detailTr"></div>
+    </div>
+    <div class="detail-foot" id="detailFoot">
+      <button class="detail-nav-btn" id="detailPrev" onclick="stepDetail(-1)">‹ 이전 카드</button>
+      <span id="detailCounter" style="font-size:13px;color:var(--muted);font-weight:700"></span>
+      <button class="detail-nav-btn" id="detailNext" onclick="stepDetail(1)">다음 카드 ›</button>
+    </div>
+  </div>
+</div>
+
+<!-- ACTION MODAL (FOR PRACTICE) -->
+<div class="modal-bg" id="actionModal" onclick="if(event.target===this) closeModal('actionModal')">
+  <div class="modal-box" style="max-width:680px">
+    <div class="modal-head">
+      <h3 id="actionModalTitle">카드 행동 선택</h3>
+      <button class="modal-close" onclick="closeModal('actionModal')">닫기</button>
+    </div>
+    <div class="action-modal-grid">
+      <div>
+        <img id="actionModalImg" src="" alt="">
+        <div id="actionModalTr" style="margin-top:8px;font-size:12px;color:#cbd5e1;background:#1a2232;padding:8px 10px;border-radius:8px;display:none"></div>
+      </div>
+      <div class="action-btns" id="actionModalBtns"></div>
+    </div>
+  </div>
+</div>
+
+<!-- DECK SEARCH / TRASH MODAL -->
+<div class="modal-bg" id="listModal" onclick="if(event.target===this) closeModal('listModal')">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="listModalTitle">덱 서치</h3>
+      <div style="display:flex;gap:8px;align-items:center">
+        <input id="listSearchInput" placeholder="카드 이름 필터..." style="background:#0f172a;border:1px solid #334155;color:#fff;padding:7px 10px;border-radius:8px;font-size:14px">
+        <button class="modal-close" onclick="closeModal('listModal')">닫기</button>
+      </div>
+    </div>
+    <div class="modal-card-grid" id="listModalGrid"></div>
+  </div>
+</div>
+
+<script>
+const CARDS = [{"num": 1, "no": "001/078", "en_name": "Bellsprout", "jp_name": "マダツボミ", "rarity": "C", "category": "포켓몬", "type": "grass", "pcx_id": "29815", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050856_P_MADATSUBOMI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/1.jpg?class=hd", "file": "M7_001.jpg", "hp": "60", "jp_id": "50856", "kr_name": "모다피", "stage": "기본", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[풀]", "name": "친구 찾기", "dmg": "", "text": "자신의 덱에서 포켓몬을 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."}], "rule": "", "trainer_text": ""}, {"num": 2, "no": "002/078", "en_name": "Weepinbell", "jp_name": "ウツドン", "rarity": "C", "category": "포켓몬", "type": "grass", "pcx_id": "29816", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050857_P_UTSUDON.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/2.jpg?class=hd", "file": "M7_002.jpg", "hp": "90", "jp_id": "50857", "kr_name": "우츠동", "stage": "1진화", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[풀][풀]", "name": "잎날가르기", "dmg": "60", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 3, "no": "003/078", "en_name": "Victreebel", "jp_name": "ウツボット", "rarity": "U", "category": "포켓몬", "type": "grass", "pcx_id": "29817", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050858_P_UTSUBOTTO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/3.jpg?class=hd", "file": "M7_003.jpg", "hp": "150", "jp_id": "50858", "kr_name": "우츠보트", "stage": "2진화", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "3", "ability": [{"name": "애시드 트랩", "text": "필드에 자신의 스타디움이 나와 있다면 자신의 차례에 1번 사용할 수 있다. 상대의 배틀 포켓몬을 독과 화상으로 만든다."}], "attacks": [{"cost": "[풀][풀][무색]", "name": "리프 드레인", "dmg": "120", "text": "이 포켓몬의 HP를 「30」 회복한다."}], "rule": "", "trainer_text": ""}, {"num": 4, "no": "004/078", "en_name": "Yanma", "jp_name": "ヤンヤンマ", "rarity": "C", "category": "포켓몬", "type": "grass", "pcx_id": "29818", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050859_P_YANYANMA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/4.jpg?class=hd", "file": "M7_004.jpg", "hp": "60", "jp_id": "50859", "kr_name": "왕자리", "stage": "기본", "type_kr": "풀", "weak": "[번개]×2", "resist": "[격투]－30", "retreat": "0", "ability": [], "attacks": [{"cost": "[풀]", "name": "부딪치기", "dmg": "10", "text": ""}, {"cost": "[풀][무색][무색]", "name": "바람일으키기", "dmg": "40", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 5, "no": "005/078", "en_name": "Yanmega", "jp_name": "メガヤンマ", "rarity": "U", "category": "포켓몬", "type": "grass", "pcx_id": "29819", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050860_P_MYANMA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/5.jpg?class=hd", "file": "M7_005.jpg", "hp": "130", "jp_id": "50860", "kr_name": "메가자리", "stage": "1진화", "type_kr": "풀", "weak": "[번개]×2", "resist": "[격투]－30", "retreat": "0", "ability": [], "attacks": [{"cost": "[풀]", "name": "데미지 비트", "dmg": "20×", "text": "상대의 배틀 포켓몬에게 올려져 있는 데미지 카운터의 수 × 20 데미지를 준다."}, {"cost": "[풀][무색][무색][무색]", "name": "벌레의야단법석", "dmg": "140", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 6, "no": "006/078", "en_name": "Treecko", "jp_name": "キモリ", "rarity": "C", "category": "포켓몬", "type": "grass", "pcx_id": "29820", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050861_P_KIMORI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/6.jpg?class=hd", "file": "M7_006.jpg", "hp": "70", "jp_id": "50861", "kr_name": "나무지기", "stage": "기본", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[풀]", "name": "숨기", "dmg": "", "text": "동전을 1번 던져서 앞면이 나오면 다음 상대의 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다."}, {"cost": "[풀]", "name": "풀베기", "dmg": "10", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 7, "no": "007/078", "en_name": "Grovyle", "jp_name": "ジュプトル", "rarity": "C", "category": "포켓몬", "type": "grass", "pcx_id": "29821", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050862_P_JIXYUPUTORU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/7.jpg?class=hd", "file": "M7_007.jpg", "hp": "90", "jp_id": "50862", "kr_name": "나무돌이", "stage": "1진화", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[풀]", "name": "솔라 커터", "dmg": "40", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 8, "no": "008/078", "en_name": "Sceptile ex", "jp_name": "ジュカインex", "rarity": "RR", "category": "포켓몬", "type": "grass", "pcx_id": "29822", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050863_P_JIXYUKAINIEKKUSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/8.jpg?class=hd", "file": "M7_008.jpg", "hp": "310", "jp_id": "50863", "kr_name": "나무킹 ex", "stage": "2진화", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[풀]", "name": "독의 발톱", "dmg": "40", "text": "상대의 배틀 포켓몬을 독으로 만든다."}, {"cost": "[풀][풀]", "name": "어쌔신 블레이드", "dmg": "160+", "text": "상대의 배틀 포켓몬이 받고 있는 특수 상태의 수 × 50 데미지를 추가한다."}], "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.", "trainer_text": ""}, {"num": 9, "no": "009/078", "en_name": "Karrablast", "jp_name": "カブルモ", "rarity": "C", "category": "포켓몬", "type": "grass", "pcx_id": "29823", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050864_P_KABURUMO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/9.jpg?class=hd", "file": "M7_009.jpg", "hp": "70", "jp_id": "50864", "kr_name": "딱정곤", "stage": "기본", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[무색][무색]", "name": "물어뜯기", "dmg": "20", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 10, "no": "010/078", "en_name": "Shelmet", "jp_name": "チョボマキ", "rarity": "C", "category": "포켓몬", "type": "grass", "pcx_id": "29824", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050865_P_CHIXYOBOMAKI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/10.jpg?class=hd", "file": "M7_010.jpg", "hp": "70", "jp_id": "50865", "kr_name": "쪼마리", "stage": "기본", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "3", "ability": [], "attacks": [{"cost": "[무색]", "name": "기습", "dmg": "30", "text": "동전을 1번 던져서 뒷면이 나오면 이 기술은 실패한다."}], "rule": "", "trainer_text": ""}, {"num": 11, "no": "011/078", "en_name": "Accelgor", "jp_name": "アギルダー", "rarity": "U", "category": "포켓몬", "type": "grass", "pcx_id": "29825", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050866_P_AGIRUDA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/11.jpg?class=hd", "file": "M7_011.jpg", "hp": "100", "jp_id": "50866", "kr_name": "어지리더", "stage": "1진화", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[무색][무색]", "name": "은밀 베기", "dmg": "50×", "text": "상대의 필드의 진화 포켓몬의 수 × 50 데미지를 준다."}, {"cost": "[풀][풀]", "name": "파고들기", "dmg": "70", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 12, "no": "012/078", "en_name": "Vulpix", "jp_name": "ロコン", "rarity": "C", "category": "포켓몬", "type": "fire", "pcx_id": "29826", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050867_P_ROKON.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/12.jpg?class=hd", "file": "M7_012.jpg", "hp": "70", "jp_id": "50867", "kr_name": "식스테일", "stage": "기본", "type_kr": "불꽃", "weak": "[물]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[불꽃]", "name": "연속 스텝", "dmg": "20×", "text": "뒷면이 나올 때까지 동전을 던져서 앞면이 나온 수 × 20 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 13, "no": "013/078", "en_name": "Ninetales", "jp_name": "キュウコン", "rarity": "U", "category": "포켓몬", "type": "fire", "pcx_id": "29827", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050868_P_KIXYUUKON.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/13.jpg?class=hd", "file": "M7_013.jpg", "hp": "110", "jp_id": "50868", "kr_name": "나인테일", "stage": "1진화", "type_kr": "불꽃", "weak": "[물]×2", "resist": "--", "retreat": "1", "ability": [{"name": "현혹", "text": "자신의 패가 5장이라면 이 포켓몬이 기절해도 상대는 프라이즈를 가져갈 수 없다."}], "attacks": [{"cost": "[불꽃]", "name": "태워버리기", "dmg": "40", "text": "상대의 배틀 포켓몬을 화상으로 만든다."}], "rule": "", "trainer_text": ""}, {"num": 14, "no": "014/078", "en_name": "Squirtle", "jp_name": "ゼニガメ", "rarity": "C", "category": "포켓몬", "type": "water", "pcx_id": "29828", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050869_P_ZENIGAME.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/14.jpg?class=hd", "file": "M7_014.jpg", "hp": "80", "jp_id": "50869", "kr_name": "꼬부기", "stage": "기본", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[물]", "name": "물 튀기기", "dmg": "", "text": "상대의 포켓몬 1마리에게 10 데미지를 준다. [벤치는 약점·저항력을 계산하지 않는다.]"}], "rule": "", "trainer_text": ""}, {"num": 15, "no": "015/078", "en_name": "Wartortle", "jp_name": "カメール", "rarity": "C", "category": "포켓몬", "type": "water", "pcx_id": "29829", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050870_P_KAMERU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/15.jpg?class=hd", "file": "M7_015.jpg", "hp": "110", "jp_id": "50870", "kr_name": "어니부기", "stage": "1진화", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[물][물]", "name": "거품광선", "dmg": "50", "text": "동전을 1번 던져서 앞면이 나오면 상대의 배틀 포켓몬을 마비로 만든다."}], "rule": "", "trainer_text": ""}, {"num": 16, "no": "016/078", "en_name": "Blastoise", "jp_name": "カメックス", "rarity": "R", "category": "포켓몬", "type": "water", "pcx_id": "29830", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050871_P_KAMEKKUSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/16.jpg?class=hd", "file": "M7_016.jpg", "hp": "170", "jp_id": "50871", "kr_name": "거북왕", "stage": "2진화", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "3", "ability": [{"name": "증수 펌프", "text": "이 포켓몬이 있는 한 자신의 [물] 포켓몬이 사용하는 기술이 상대의 벤치 포켓몬에게 주는 데미지는 「+30」 된다. 이 특성의 효과는 중복되지 않는다."}], "attacks": [{"cost": "[물][물][물]", "name": "헤비 스플래시", "dmg": "140", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 17, "no": "017/078", "en_name": "Wooper", "jp_name": "ウパー", "rarity": "C", "category": "포켓몬", "type": "water", "pcx_id": "29831", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050872_P_UPA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/17.jpg?class=hd", "file": "M7_017.jpg", "hp": "70", "jp_id": "50872", "kr_name": "우파", "stage": "기본", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[물]", "name": "박치기", "dmg": "20", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 18, "no": "018/078", "en_name": "Quagsire", "jp_name": "ヌオー", "rarity": "U", "category": "포켓몬", "type": "water", "pcx_id": "29832", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050873_P_NUO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/18.jpg?class=hd", "file": "M7_018.jpg", "hp": "130", "jp_id": "50873", "kr_name": "누오", "stage": "1진화", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "3", "ability": [], "attacks": [{"cost": "[물]", "name": "열혈 헤드", "dmg": "20+", "text": "원한다면 자신의 패에서 「맥실러의 열혈」을 1장 선택해서 상대에게 보여준다. 그 경우 120 데미지를 추가한다."}], "rule": "", "trainer_text": ""}, {"num": 19, "no": "019/078", "en_name": "Buizel", "jp_name": "ブイゼル", "rarity": "C", "category": "포켓몬", "type": "water", "pcx_id": "29833", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050874_P_BUIZERU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/19.jpg?class=hd", "file": "M7_019.jpg", "hp": "70", "jp_id": "50874", "kr_name": "브이젤", "stage": "기본", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[무색]", "name": "이끌기", "dmg": "", "text": "자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."}, {"cost": "[물]", "name": "물기", "dmg": "10", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 20, "no": "020/078", "en_name": "Floatzel ex", "jp_name": "フローゼルex", "rarity": "RR", "category": "포켓몬", "type": "water", "pcx_id": "29834", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050875_P_FUROZERUIEKKUSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/20.jpg?class=hd", "file": "M7_020.jpg", "hp": "260", "jp_id": "50875", "kr_name": "플로젤 ex", "stage": "1진화", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[물][무색]", "name": "허슬 스크류", "dmg": "40+", "text": "자신의 패에서 「맥실러의 열혈」을 원하는 만큼 상대에게 보여주고 그 장수 × 100 데미지를 추가한다. 그 후 보여준 「맥실러의 열혈」을 덱으로 되돌리고 섞는다."}, {"cost": "[물][무색][무색]", "name": "폭포오르기", "dmg": "150", "text": ""}], "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.", "trainer_text": ""}, {"num": 21, "no": "021/078", "en_name": "Cryogonal", "jp_name": "フリージオ", "rarity": "C", "category": "포켓몬", "type": "water", "pcx_id": "29835", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050876_P_FURIJIO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/21.jpg?class=hd", "file": "M7_021.jpg", "hp": "90", "jp_id": "50876", "kr_name": "프리지오", "stage": "기본", "type_kr": "물", "weak": "[강철]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[물][물]", "name": "싸라기눈", "dmg": "", "text": "상대의 포켓몬 전원에게 각각 20 데미지를 준다. [벤치는 약점·저항력을 계산하지 않는다.]"}], "rule": "", "trainer_text": ""}, {"num": 22, "no": "022/078", "en_name": "Oricorio", "jp_name": "オドリドリ", "rarity": "C", "category": "포켓몬", "type": "electric", "pcx_id": "29836", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050877_P_ODORIDORI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/22.jpg?class=hd", "file": "M7_022.jpg", "hp": "90", "jp_id": "50877", "kr_name": "춤추새", "stage": "기본", "type_kr": "번개", "weak": "[격투]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[무색]", "name": "환영 댄스", "dmg": "", "text": "상대의 패를 보고 그 중에서 기본 포켓몬을 3장까지 선택해서 상대의 벤치로 내보낸다."}, {"cost": "[번개]", "name": "찌릿찌릿", "dmg": "30", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 23, "no": "023/078", "en_name": "Pawmi", "jp_name": "パモ", "rarity": "C", "category": "포켓몬", "type": "electric", "pcx_id": "29837", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050878_P_PAMO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/23.jpg?class=hd", "file": "M7_023.jpg", "hp": "50", "jp_id": "50878", "kr_name": "빠모", "stage": "기본", "type_kr": "번개", "weak": "[격투]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[번개][번개]", "name": "퀵 드로우", "dmg": "30", "text": "자신의 덱을 1장 뽑는다."}], "rule": "", "trainer_text": ""}, {"num": 24, "no": "024/078", "en_name": "Pawmo", "jp_name": "パモット", "rarity": "C", "category": "포켓몬", "type": "electric", "pcx_id": "29838", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050879_P_PAMOTTO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/24.jpg?class=hd", "file": "M7_024.jpg", "hp": "90", "jp_id": "50879", "kr_name": "빠모트", "stage": "1진화", "type_kr": "번개", "weak": "[격투]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[번개][번개]", "name": "어설트 볼트", "dmg": "50+", "text": "상대의 배틀 포켓몬에게 「포켓몬의 도구」가 붙어 있다면 80 데미지를 추가한다."}], "rule": "", "trainer_text": ""}, {"num": 25, "no": "025/078", "en_name": "Pawmot", "jp_name": "パーモット", "rarity": "R", "category": "포켓몬", "type": "electric", "pcx_id": "29839", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050880_P_PAMOTTO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/25.jpg?class=hd", "file": "M7_025.jpg", "hp": "130", "jp_id": "50880", "kr_name": "빠르모트", "stage": "2진화", "type_kr": "번개", "weak": "[격투]×2", "resist": "--", "retreat": "1", "ability": [{"name": "이연격", "text": "이 포켓몬은 기술을 2번 연속해서 사용할 수 있다. (1번째 기술로 상대의 배틀 포켓몬이 기절했다면 다음 배틀 포켓몬이 나온 뒤 2번째 기술을 사용한다.)"}], "attacks": [{"cost": "[번개][번개]", "name": "마하 볼트", "dmg": "100", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 26, "no": "026/078", "en_name": "Natu", "jp_name": "ネイティ", "rarity": "C", "category": "포켓몬", "type": "psychic", "pcx_id": "29840", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050881_P_NEITEI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/26.jpg?class=hd", "file": "M7_026.jpg", "hp": "50", "jp_id": "50881", "kr_name": "네이티", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [], "attacks": [{"cost": "[초]", "name": "무서운 시선", "dmg": "", "text": "다음 상대의 차례에 이 기술을 받은 포켓몬이 사용하는 기술의 데미지는 「-30」 된다."}, {"cost": "[초]", "name": "날갯짓", "dmg": "10", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 27, "no": "027/078", "en_name": "Xatu", "jp_name": "ネイティオ", "rarity": "U", "category": "포켓몬", "type": "psychic", "pcx_id": "29841", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050882_P_NEITEIO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/27.jpg?class=hd", "file": "M7_027.jpg", "hp": "100", "jp_id": "50882", "kr_name": "네이티오", "stage": "1진화", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [{"name": "에너지 리프", "text": "자신의 차례에 이 카드를 패에서 꺼내 진화시켰을 때 1번 사용할 수 있다. 상대의 패를 보고 그 중에서 에너지를 1장 선택해서 상대의 포켓몬에게 붙인다."}], "attacks": [{"cost": "[초][무색]", "name": "사이코키네시스", "dmg": "20+", "text": "상대의 배틀 포켓몬에게 붙어 있는 에너지의 수 × 40 데미지를 추가한다."}], "rule": "", "trainer_text": ""}, {"num": 28, "no": "028/078", "en_name": "Meditite", "jp_name": "アサナン", "rarity": "C", "category": "포켓몬", "type": "psychic", "pcx_id": "29842", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050883_P_ASANAN.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/28.jpg?class=hd", "file": "M7_028.jpg", "hp": "70", "jp_id": "50883", "kr_name": "요가랑", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [], "attacks": [{"cost": "[초]", "name": "촙", "dmg": "20", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 29, "no": "029/078", "en_name": "Medicham", "jp_name": "チャーレム", "rarity": "U", "category": "포켓몬", "type": "psychic", "pcx_id": "29843", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050884_P_CHIXYAREMU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/29.jpg?class=hd", "file": "M7_029.jpg", "hp": "120", "jp_id": "50884", "kr_name": "요가램", "stage": "1진화", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [], "attacks": [{"cost": "[초]", "name": "요가 파워", "dmg": "", "text": "데미지 카운터 3개를 상대의 포켓몬에게 원하는 대로 올린다."}, {"cost": "[무색][무색][무색]", "name": "근성 파이트", "dmg": "140", "text": "이 포켓몬에게도 20 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 30, "no": "030/078", "en_name": "Mega Absol Z ex", "jp_name": "メガアブソルZex", "rarity": "RR", "category": "포켓몬", "type": "psychic", "pcx_id": "29844", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050885_P_MABUSORUZETTOIEKKUSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/30.jpg?class=hd", "file": "M7_030.jpg", "hp": "270", "jp_id": "50885", "kr_name": "메가앱솔Z ex", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [], "attacks": [{"cost": "[초][초][무색]", "name": "블러디 피어", "dmg": "160", "text": "다음 상대의 차례에 상대는 패에서 특수 에너지를 꺼내 붙일 수 없으며 스타디움도 낼 수 없다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 31, "no": "031/078", "en_name": "Sigilyph ex", "jp_name": "シンボラーex", "rarity": "RR", "category": "포켓몬", "type": "psychic", "pcx_id": "29845", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050886_P_SHINBORAIEKKUSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/31.jpg?class=hd", "file": "M7_031.jpg", "hp": "210", "jp_id": "50886", "kr_name": "심보러 ex", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [{"name": "메가 프로텍터", "text": "이 포켓몬은 상대의 「메가진화 ex」로부터 기술의 데미지를 받지 않는다."}], "attacks": [{"cost": "[무색][무색][무색]", "name": "파워 사이클론", "dmg": "140", "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 벤치 포켓몬에게 옮겨 붙인다."}], "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.", "trainer_text": ""}, {"num": 32, "no": "032/078", "en_name": "Meloetta", "jp_name": "メロエッタ", "rarity": "C", "category": "포켓몬", "type": "psychic", "pcx_id": "29846", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050887_P_MEROETTA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/32.jpg?class=hd", "file": "M7_032.jpg", "hp": "90", "jp_id": "50887", "kr_name": "메로엣타", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [], "attacks": [{"cost": "[무색]", "name": "환영 송", "dmg": "", "text": "자신의 덱에서 기본 포켓몬을 3장까지 선택해서 벤치로 내보낸다. 그리고 덱을 섞는다."}, {"cost": "[초][무색]", "name": "현혹하기", "dmg": "30", "text": "상대의 배틀 포켓몬을 혼란으로 만든다."}], "rule": "", "trainer_text": ""}, {"num": 33, "no": "033/078", "en_name": "Oranguru", "jp_name": "ヤレユータン", "rarity": "R", "category": "포켓몬", "type": "psychic", "pcx_id": "29847", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050888_P_YAREYUTAN.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/33.jpg?class=hd", "file": "M7_033.jpg", "hp": "120", "jp_id": "50888", "kr_name": "하랑우탄", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "2", "ability": [], "attacks": [{"cost": "[초]", "name": "때려눕히기", "dmg": "20", "text": ""}, {"cost": "[무색][무색][무색]", "name": "현자의 지령", "dmg": "60×", "text": "자신의 벤치의 「메가진화 ex」의 수 × 60 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 34, "no": "034/078", "en_name": "Hatenna", "jp_name": "ミブリム", "rarity": "C", "category": "포켓몬", "type": "psychic", "pcx_id": "29848", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050889_P_MIBURIMU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/34.jpg?class=hd", "file": "M7_034.jpg", "hp": "60", "jp_id": "50889", "kr_name": "몸지브림", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [], "attacks": [{"cost": "[초]", "name": "미래예지", "dmg": "", "text": "자신 또는 상대의 덱을 위에서부터 3장 보고 원하는 순서대로 바꾸어 덱 위로 되돌린다."}], "rule": "", "trainer_text": ""}, {"num": 35, "no": "035/078", "en_name": "Hattrem", "jp_name": "テブリム", "rarity": "C", "category": "포켓몬", "type": "psychic", "pcx_id": "29849", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050890_P_TEBURIMU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/35.jpg?class=hd", "file": "M7_035.jpg", "hp": "90", "jp_id": "50890", "kr_name": "손지브림", "stage": "1진화", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "2", "ability": [], "attacks": [{"cost": "[초]", "name": "연속 뺨치기", "dmg": "30×", "text": "동전을 2번 던져서 앞면이 나온 수 × 30 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 36, "no": "036/078", "en_name": "Hatterene", "jp_name": "ブリムオン", "rarity": "U", "category": "포켓몬", "type": "psychic", "pcx_id": "29850", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050891_P_BURIMUON.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/36.jpg?class=hd", "file": "M7_036.jpg", "hp": "150", "jp_id": "50891", "kr_name": "브리무음", "stage": "2진화", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "2", "ability": [], "attacks": [{"cost": "[초]", "name": "환상빔", "dmg": "40", "text": "상대의 배틀 포켓몬을 혼란으로 만든다."}, {"cost": "[초][초]", "name": "매직 텐터클", "dmg": "100+", "text": "서로의 덱을 위에서부터 1장씩 트래시하고 그 안에 있는 트레이너스의 장수 × 100 데미지를 추가한다."}], "rule": "", "trainer_text": ""}, {"num": 37, "no": "037/078", "en_name": "Machop", "jp_name": "ワンリキー", "rarity": "C", "category": "포켓몬", "type": "fighting", "pcx_id": "29851", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050892_P_WANRIKI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/37.jpg?class=hd", "file": "M7_037.jpg", "hp": "80", "jp_id": "50892", "kr_name": "알통몬", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[격투]", "name": "때리기", "dmg": "10", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 38, "no": "038/078", "en_name": "Machoke", "jp_name": "ゴーリキー", "rarity": "C", "category": "포켓몬", "type": "fighting", "pcx_id": "29852", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050893_P_GORIKI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/38.jpg?class=hd", "file": "M7_038.jpg", "hp": "110", "jp_id": "50893", "kr_name": "근육몬", "stage": "1진화", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "3", "ability": [], "attacks": [{"cost": "[격투]", "name": "주먹질", "dmg": "30", "text": ""}, {"cost": "[격투][무색][무색]", "name": "들이받기", "dmg": "80", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 39, "no": "039/078", "en_name": "Machamp", "jp_name": "カイリキー", "rarity": "U", "category": "포켓몬", "type": "fighting", "pcx_id": "29853", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050894_P_KAIRIKI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/39.jpg?class=hd", "file": "M7_039.jpg", "hp": "180", "jp_id": "50894", "kr_name": "괴력몬", "stage": "2진화", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "3", "ability": [{"name": "단련된 팔", "text": "이 포켓몬이 사용하는 기술의 데미지는 저항력과 상대의 배틀 포켓몬에게 걸려 있는 효과를 계산하지 않는다."}], "attacks": [{"cost": "[격투][무색][무색][무색]", "name": "근성 파이트", "dmg": "250", "text": "이 포켓몬에게도 20 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 40, "no": "040/078", "en_name": "Hitmontop", "jp_name": "カポエラー", "rarity": "C", "category": "포켓몬", "type": "fighting", "pcx_id": "29854", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050895_P_KAPOERA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/40.jpg?class=hd", "file": "M7_040.jpg", "hp": "100", "jp_id": "50895", "kr_name": "카포에라", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[격투]", "name": "연속 차기", "dmg": "10×", "text": "동전을 3번 던져서 앞면이 나온 수 × 10 데미지를 준다."}, {"cost": "[무색][무색]", "name": "근성 파이트", "dmg": "60", "text": "이 포켓몬에게도 20 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 41, "no": "041/078", "en_name": "Trapinch", "jp_name": "ナックラー", "rarity": "C", "category": "포켓몬", "type": "fighting", "pcx_id": "29855", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050896_P_NAKKURA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/41.jpg?class=hd", "file": "M7_041.jpg", "hp": "70", "jp_id": "50896", "kr_name": "톱치", "stage": "기본", "type_kr": "격투", "weak": "[풀]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[격투][무색]", "name": "산 갉아먹기", "dmg": "20", "text": "상대의 덱을 위에서부터 1장 트래시한다."}], "rule": "", "trainer_text": ""}, {"num": 42, "no": "042/078", "en_name": "Barboach", "jp_name": "ドジョッチ", "rarity": "C", "category": "포켓몬", "type": "fighting", "pcx_id": "29856", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050897_P_DOJIXYOTCHI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/42.jpg?class=hd", "file": "M7_042.jpg", "hp": "60", "jp_id": "50897", "kr_name": "미꾸리", "stage": "기본", "type_kr": "격투", "weak": "[풀]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[격투]", "name": "튀어오르기", "dmg": "20", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 43, "no": "043/078", "en_name": "Whiscash", "jp_name": "ナマズン", "rarity": "U", "category": "포켓몬", "type": "fighting", "pcx_id": "29857", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050898_P_NAMAZUN.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/43.jpg?class=hd", "file": "M7_043.jpg", "hp": "130", "jp_id": "50898", "kr_name": "메깅", "stage": "1진화", "type_kr": "격투", "weak": "[풀]×2", "resist": "--", "retreat": "3", "ability": [], "attacks": [{"cost": "[격투][무색]", "name": "대지 흔들기", "dmg": "180", "text": "필드에 나와 있는 스타디움을 트래시한다. 트래시할 수 없다면 이 기술은 실패한다."}, {"cost": "[격투][무색][무색]", "name": "머드숏", "dmg": "100", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 44, "no": "044/078", "en_name": "Riolu", "jp_name": "リオル", "rarity": "C", "category": "포켓몬", "type": "fighting", "pcx_id": "29858", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050899_P_RIORU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/44.jpg?class=hd", "file": "M7_044.jpg", "hp": "80", "jp_id": "50899", "kr_name": "리오르", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[무색][무색]", "name": "뒷발차기", "dmg": "30", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 45, "no": "045/078", "en_name": "Throh", "jp_name": "ナゲキ", "rarity": "C", "category": "포켓몬", "type": "fighting", "pcx_id": "29859", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050900_P_NAGEKI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/45.jpg?class=hd", "file": "M7_045.jpg", "hp": "130", "jp_id": "50900", "kr_name": "던지미", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "3", "ability": [], "attacks": [{"cost": "[격투]", "name": "배대뒤치기", "dmg": "20", "text": "상대의 배틀 포켓몬을 벤치 포켓몬과 교체한다. [배틀필드로 내보낼 포켓몬은 상대가 선택한다.]"}, {"cost": "[무색][무색][무색]", "name": "근성 파이트", "dmg": "110", "text": "이 포켓몬에게도 20 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 46, "no": "046/078", "en_name": "Hawlucha", "jp_name": "ルチャブル", "rarity": "U", "category": "포켓몬", "type": "fighting", "pcx_id": "29860", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050901_P_RUCHIXYABURU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/46.jpg?class=hd", "file": "M7_046.jpg", "hp": "80", "jp_id": "50901", "kr_name": "루차불", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "1", "ability": [{"name": "넘치는 응원", "text": "이 포켓몬이 있는 한 자신의 포켓몬은 기술 「근성 파이트」를 사용하기 위한 에너지가 [무색] 에너지 1개만큼 적어진다."}], "attacks": [{"cost": "[격투][무색]", "name": "밀치기", "dmg": "40", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 47, "no": "047/078", "en_name": "Falinks", "jp_name": "タイレーツ", "rarity": "U", "category": "포켓몬", "type": "fighting", "pcx_id": "29861", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050902_P_TAIRETSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/47.jpg?class=hd", "file": "M7_047.jpg", "hp": "90", "jp_id": "50902", "kr_name": "대여르", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "1", "ability": [{"name": "단결의 진", "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 이름에 「대여르」가 붙은 자신의 벤치 포켓몬 전원에게 덱에서 「기본 [격투] 에너지」를 1장씩 붙인다. 그리고 덱을 섞는다."}], "attacks": [{"cost": "[격투][격투][격투]", "name": "스트롱 어택", "dmg": "120", "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 트래시한다."}], "rule": "", "trainer_text": ""}, {"num": 48, "no": "048/078", "en_name": "Kubfu", "jp_name": "ダクマ", "rarity": "C", "category": "포켓몬", "type": "fighting", "pcx_id": "29862", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050903_P_DAKUMA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/48.jpg?class=hd", "file": "M7_048.jpg", "hp": "80", "jp_id": "50903", "kr_name": "치고마", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[격투][무색]", "name": "잽", "dmg": "50", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 49, "no": "049/078", "en_name": "Single Strike Urshifu", "jp_name": "いちげきウーラオス", "rarity": "R", "category": "포켓몬", "type": "fighting", "pcx_id": "29863", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050904_P_ICHIGEKIURAOSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/49.jpg?class=hd", "file": "M7_049.jpg", "hp": "140", "jp_id": "50904", "kr_name": "일격 우라오스", "stage": "1진화", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[격투][격투][무색]", "name": "암흑강타", "dmg": "120+", "text": "원한다면 이 포켓몬에게 붙어 있는 [악] 에너지를 1개 선택해서 트래시한다. 그 경우 140 데미지를 추가한다."}], "rule": "", "trainer_text": ""}, {"num": 50, "no": "050/078", "en_name": "Rapid Strike Urshifu", "jp_name": "れんげきウーラオス", "rarity": "R", "category": "포켓몬", "type": "fighting", "pcx_id": "29864", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050905_P_RENGEKIURAOSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/50.jpg?class=hd", "file": "M7_050.jpg", "hp": "140", "jp_id": "50905", "kr_name": "연격 우라오스", "stage": "1진화", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[격투][격투][무색]", "name": "수류연타", "dmg": "120", "text": "원한다면 이 포켓몬에게 붙어 있는 [물] 에너지를 1개 선택해서 트래시한다. 그 경우 상대의 벤치 포켓몬 전원에게도 각각 40 데미지를 준다. [벤치는 약점·저항력을 계산하지 않는다.]"}], "rule": "", "trainer_text": ""}, {"num": 51, "no": "051/078", "en_name": "Inkay", "jp_name": "マーイーカ", "rarity": "C", "category": "포켓몬", "type": "dark", "pcx_id": "29865", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050906_P_MAIKA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/51.jpg?class=hd", "file": "M7_051.jpg", "hp": "60", "jp_id": "50906", "kr_name": "오케이징", "stage": "기본", "type_kr": "악", "weak": "[풀]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[무색]", "name": "쪼기", "dmg": "10", "text": ""}, {"cost": "[무색][무색]", "name": "몸통박치기", "dmg": "20", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 52, "no": "052/078", "en_name": "Malamar", "jp_name": "カラマネロ", "rarity": "U", "category": "포켓몬", "type": "dark", "pcx_id": "29866", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050907_P_KARAMANERO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/52.jpg?class=hd", "file": "M7_052.jpg", "hp": "110", "jp_id": "50907", "kr_name": "칼라마네로", "stage": "1진화", "type_kr": "악", "weak": "[풀]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[무색]", "name": "스킬 컨트롤", "dmg": "", "text": "상대의 배틀필드의 「메가진화 ex」가 가진 기술을 1개 선택해서 이 기술로서 사용한다."}, {"cost": "[무색][무색][무색]", "name": "후려치기", "dmg": "80", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 53, "no": "053/078", "en_name": "Glimmet", "jp_name": "キラーメ", "rarity": "C", "category": "포켓몬", "type": "dark", "pcx_id": "29867", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050908_P_KIRAME.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/53.jpg?class=hd", "file": "M7_053.jpg", "hp": "70", "jp_id": "50908", "kr_name": "초롱순", "stage": "기본", "type_kr": "악", "weak": "[격투]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[악]", "name": "독 날리기", "dmg": "10", "text": "상대의 배틀 포켓몬을 독으로 만든다."}], "rule": "", "trainer_text": ""}, {"num": 54, "no": "054/078", "en_name": "Mega Glimmora ex", "jp_name": "メガキラフロルex", "rarity": "RR", "category": "포켓몬", "type": "dark", "pcx_id": "29868", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050909_P_MKIRAFURORUIEKKUSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/54.jpg?class=hd", "file": "M7_054.jpg", "hp": "320", "jp_id": "50909", "kr_name": "메가킬라플로르 ex", "stage": "1진화", "type_kr": "악", "weak": "[격투]×2", "resist": "--", "retreat": "3", "ability": [], "attacks": [{"cost": "[악][악]", "name": "톡식 젬", "dmg": "", "text": "상대의 포켓몬 2마리에게 각각 남은 HP가 「60」이 되도록 데미지 카운터를 올린다."}, {"cost": "[악][악][무색]", "name": "대회전", "dmg": "250", "text": "다음 자신의 차례에 이 포켓몬은 기술을 사용할 수 없다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 55, "no": "055/078", "en_name": "Ting-Lu", "jp_name": "ディンルー", "rarity": "R", "category": "포켓몬", "type": "dark", "pcx_id": "29869", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050910_P_DEINRU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/55.jpg?class=hd", "file": "M7_055.jpg", "hp": "140", "jp_id": "50910", "kr_name": "딩루", "stage": "기본", "type_kr": "악", "weak": "[풀]×2", "resist": "--", "retreat": "4", "ability": [], "attacks": [{"cost": "[악][악][무색]", "name": "짓누르기", "dmg": "80", "text": ""}, {"cost": "[악][악][악][무색]", "name": "헤비봄버", "dmg": "250-", "text": "상대의 배틀 포켓몬의 후퇴에 필요한 에너지의 수 × 50 데미지만큼 이 기술의 데미지는 작아진다."}], "rule": "", "trainer_text": ""}, {"num": 56, "no": "056/078", "en_name": "Mawile", "jp_name": "クチート", "rarity": "U", "category": "포켓몬", "type": "steel", "pcx_id": "29870", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050911_P_KUCHITO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/56.jpg?class=hd", "file": "M7_056.jpg", "hp": "90", "jp_id": "50911", "kr_name": "입치트", "stage": "기본", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "1", "ability": [], "attacks": [{"cost": "[강철][강철][강철]", "name": "커다란 턱", "dmg": "30×", "text": "상대의 패의 장수 × 30 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 57, "no": "057/078", "en_name": "Mega Lucario Z ex", "jp_name": "メガルカリオZex", "rarity": "RR", "category": "포켓몬", "type": "steel", "pcx_id": "29871", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050912_P_MRUKARIOZETTOIEKKUSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/57.jpg?class=hd", "file": "M7_057.jpg", "hp": "330", "jp_id": "50912", "kr_name": "메가루카리오Z ex", "stage": "1진화", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "2", "ability": [{"name": "파동 시커", "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."}], "attacks": [{"cost": "[강철][강철]", "name": "댄싱 피스트", "dmg": "120+", "text": "상대의 배틀 포켓몬이 「포켓몬 ex」라면 120 데미지를 추가한다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 58, "no": "058/078", "en_name": "Escavalier", "jp_name": "シュバルゴ", "rarity": "U", "category": "포켓몬", "type": "steel", "pcx_id": "29872", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050913_P_SHIXYUBARUGO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/58.jpg?class=hd", "file": "M7_058.jpg", "hp": "120", "jp_id": "50913", "kr_name": "슈바르고", "stage": "1진화", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "2", "ability": [], "attacks": [{"cost": "[무색][무색]", "name": "기병 찌르기", "dmg": "50×", "text": "상대의 필드의 기본 포켓몬의 수 × 50 데미지를 준다."}, {"cost": "[강철][강철][무색]", "name": "아이언 랜스", "dmg": "120", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 59, "no": "059/078", "en_name": "Togedemaru ex", "jp_name": "トゲデマルex", "rarity": "RR", "category": "포켓몬", "type": "steel", "pcx_id": "29873", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050914_P_TOGEDEMARUIEKKUSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/59.jpg?class=hd", "file": "M7_059.jpg", "hp": "170", "jp_id": "50914", "kr_name": "토게데마루 ex", "stage": "기본", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "1", "ability": [{"name": "더블 타입", "text": "이 포켓몬은 필드에 있는 한 [번개]와 [강철]의 2가지 타입이 된다."}], "attacks": [{"cost": "[강철][강철][무색]", "name": "전력 니들", "dmg": "180", "text": "다음 자신의 차례에 이 포켓몬의 「전력 니들」의 데미지는 「60」이 된다."}], "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.", "trainer_text": ""}, {"num": 60, "no": "060/078", "en_name": "Varoom", "jp_name": "ブロロン", "rarity": "C", "category": "포켓몬", "type": "steel", "pcx_id": "29874", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050915_P_BURORON.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/60.jpg?class=hd", "file": "M7_060.jpg", "hp": "80", "jp_id": "50915", "kr_name": "부르롱", "stage": "기본", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "2", "ability": [], "attacks": [{"cost": "[강철]", "name": "밟기", "dmg": "20", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 61, "no": "061/078", "en_name": "Revavroom", "jp_name": "ブロロローム", "rarity": "R", "category": "포켓몬", "type": "steel", "pcx_id": "29875", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050916_P_BUROROROMU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/61.jpg?class=hd", "file": "M7_061.jpg", "hp": "140", "jp_id": "50916", "kr_name": "부르르룸", "stage": "1진화", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "2", "ability": [], "attacks": [{"cost": "[강철]", "name": "가스로 감싸기", "dmg": "30", "text": ""}, {"cost": "[강철][강철][강철]", "name": "롱 드라이브", "dmg": "100", "text": "이 포켓몬에게 붙어 있는 에너지를 모두 트래시하고 상대의 벤치 포켓몬 1마리에게도 100 데미지를 준다. [벤치는 약점·저항력을 계산하지 않는다.]"}], "rule": "", "trainer_text": ""}, {"num": 62, "no": "062/078", "en_name": "Orthworm", "jp_name": "ミミズズ", "rarity": "C", "category": "포켓몬", "type": "steel", "pcx_id": "29876", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050917_P_MIMIZUZU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/62.jpg?class=hd", "file": "M7_062.jpg", "hp": "150", "jp_id": "50917", "kr_name": "꿈트렁", "stage": "기본", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "4", "ability": [], "attacks": [{"cost": "[강철]", "name": "파고들어 보급", "dmg": "", "text": "이 포켓몬을 벤치 포켓몬과 교체한다. 그 후 자신의 트래시에서 「기본 [강철] 에너지」를 1장 선택해서 이 포켓몬에게 붙인다."}, {"cost": "[강철][강철][강철]", "name": "스매시 헤드", "dmg": "130", "text": "이 포켓몬에게 붙어 있는 에너지를 2개 선택해서 트래시한다."}], "rule": "", "trainer_text": ""}, {"num": 63, "no": "063/078", "en_name": "Vibrava", "jp_name": "ビブラーバ", "rarity": "C", "category": "포켓몬", "type": "dragon", "pcx_id": "29877", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050918_P_BIBURABA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/63.jpg?class=hd", "file": "M7_063.jpg", "hp": "90", "jp_id": "50918", "kr_name": "비브라바", "stage": "1진화", "type_kr": "드래곤", "weak": "--", "resist": "--", "retreat": "1", "ability": [{"name": "떨리는 날개", "text": "이 카드가 패에 있다면 자신의 차례에 1번 사용할 수 있으며, 사용했다면 이 카드를 트래시한다. 자신의 덱을 위에서부터 1장 보고 원래대로 되돌린다."}], "attacks": [{"cost": "[풀][격투]", "name": "모래 튀기기", "dmg": "60", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 64, "no": "064/078", "en_name": "Flygon", "jp_name": "フライゴン", "rarity": "U", "category": "포켓몬", "type": "dragon", "pcx_id": "29878", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050919_P_FURAIGON.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/64.jpg?class=hd", "file": "M7_064.jpg", "hp": "150", "jp_id": "50919", "kr_name": "플라이곤", "stage": "2진화", "type_kr": "드래곤", "weak": "--", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[풀][격투]", "name": "데저트 윈드", "dmg": "90", "text": "원한다면 상대의 배틀 포켓몬에게 붙어 있는 에너지를 2개 선택해서 상대의 덱으로 되돌리고 섞는다."}, {"cost": "[풀][격투][무색]", "name": "스피드 비행", "dmg": "150", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 65, "no": "065/078", "en_name": "Gible", "jp_name": "フカマル", "rarity": "C", "category": "포켓몬", "type": "dragon", "pcx_id": "29879", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050920_P_FUKAMARU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/65.jpg?class=hd", "file": "M7_065.jpg", "hp": "70", "jp_id": "50920", "kr_name": "딥상어동", "stage": "기본", "type_kr": "드래곤", "weak": "--", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[물][격투]", "name": "용의파동", "dmg": "40", "text": "자신의 덱을 위에서부터 1장 트래시한다."}], "rule": "", "trainer_text": ""}, {"num": 66, "no": "066/078", "en_name": "Gabite", "jp_name": "ガバイト", "rarity": "C", "category": "포켓몬", "type": "dragon", "pcx_id": "29880", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050921_P_GABAITO.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/66.jpg?class=hd", "file": "M7_066.jpg", "hp": "100", "jp_id": "50921", "kr_name": "한바이트", "stage": "1진화", "type_kr": "드래곤", "weak": "--", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[물][격투]", "name": "용의파동", "dmg": "90", "text": "자신의 덱을 위에서부터 2장 트래시한다."}], "rule": "", "trainer_text": ""}, {"num": 67, "no": "067/078", "en_name": "Mega Garchomp Z ex", "jp_name": "メガガブリアスZex", "rarity": "RR", "category": "포켓몬", "type": "dragon", "pcx_id": "29881", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050922_P_MGABURIASUZETTOIEKKUSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/67.jpg?class=hd", "file": "M7_067.jpg", "hp": "360", "jp_id": "50922", "kr_name": "메가한카리아스Z ex", "stage": "2진화", "type_kr": "드래곤", "weak": "--", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[물][격투]", "name": "드래곤 어벤저", "dmg": "30×", "text": "자신의 트래시에 있는 [드래곤] 포켓몬의 장수 × 30 데미지를 준다."}, {"cost": "[물][격투][무색]", "name": "소닉 에지", "dmg": "240", "text": "이 기술의 데미지는 상대의 배틀 포켓몬에게 걸려 있는 효과를 계산하지 않는다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 68, "no": "068/078", "en_name": "Drampa", "jp_name": "ジジーロン", "rarity": "U", "category": "포켓몬", "type": "dragon", "pcx_id": "29882", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050923_P_JIJIRON.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/68.jpg?class=hd", "file": "M7_068.jpg", "hp": "130", "jp_id": "50923", "kr_name": "할비롱", "stage": "기본", "type_kr": "드래곤", "weak": "--", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[격투]", "name": "힘의 숨결", "dmg": "30", "text": "자신의 덱에서 기본 에너지를 1장 선택해서 자신의 [드래곤] 포켓몬에게 붙인다. 그리고 덱을 섞는다."}, {"cost": "[물][격투][무색]", "name": "저력", "dmg": "150", "text": "다음 자신의 차례에 이 포켓몬은 기술을 사용할 수 없다."}], "rule": "", "trainer_text": ""}, {"num": 69, "no": "069/078", "en_name": "Meowth", "jp_name": "ニャース", "rarity": "C", "category": "포켓몬", "type": "none", "pcx_id": "29883", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050924_P_NIXYASU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/69.jpg?class=hd", "file": "M7_069.jpg", "hp": "80", "jp_id": "50924", "kr_name": "나옹", "stage": "기본", "type_kr": "무색", "weak": "[격투]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[무색]", "name": "고양이돈받기", "dmg": "10", "text": "자신의 덱을 1장 뽑는다."}, {"cost": "[무색][무색][무색]", "name": "할퀴기", "dmg": "40", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 70, "no": "070/078", "en_name": "Persian", "jp_name": "ペルシアン", "rarity": "U", "category": "포켓몬", "type": "none", "pcx_id": "29884", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050925_P_PERUSHIAN.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/70.jpg?class=hd", "file": "M7_070.jpg", "hp": "100", "jp_id": "50925", "kr_name": "페르시온", "stage": "1진화", "type_kr": "무색", "weak": "[격투]×2", "resist": "--", "retreat": "1", "ability": [{"name": "큰돈 작은돈", "text": "자신의 필드에 기술 「고양이돈받기」를 가진 포켓몬이 2마리 이상 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱을 2장 뽑는다."}], "attacks": [{"cost": "[무색][무색][무색]", "name": "욕심쟁이 슬래시", "dmg": "20×", "text": "자신의 패의 장수 × 20 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 71, "no": "071/078", "en_name": "Kecleon", "jp_name": "カクレオン", "rarity": "U", "category": "포켓몬", "type": "none", "pcx_id": "29885", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050926_P_KAKUREON.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/71.jpg?class=hd", "file": "M7_071.jpg", "hp": "80", "jp_id": "50926", "kr_name": "켈리몬", "stage": "기본", "type_kr": "무색", "weak": "[격투]×2", "resist": "--", "retreat": "1", "ability": [{"name": "싱크로 보디", "text": "이 포켓몬은 필드에 있는 한 원래 타입에 더해 자신의 벤치 포켓몬 전원과 같은 타입도 가진다. (2종류 이상의 타입의 포켓몬이 있다면 각각의 타입도 가진다.)"}], "attacks": [{"cost": "[무색][무색][무색]", "name": "덮치기", "dmg": "60+", "text": "동전을 1번 던져서 앞면이 나오면 60 데미지를 추가한다."}], "rule": "", "trainer_text": ""}, {"num": 72, "no": "072/078", "en_name": "Munchlax", "jp_name": "ゴンベ", "rarity": "C", "category": "포켓몬", "type": "none", "pcx_id": "29886", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050927_P_GONBE.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/72.jpg?class=hd", "file": "M7_072.jpg", "hp": "60", "jp_id": "50927", "kr_name": "먹고자", "stage": "기본", "type_kr": "무색", "weak": "[격투]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[0코스트]", "name": "쿵쿵 행진", "dmg": "", "text": "자신의 덱에서 후퇴에 필요한 에너지가 4개인 포켓몬을 3장까지 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."}], "rule": "", "trainer_text": ""}, {"num": 73, "no": "073/078", "en_name": "Regigigas", "jp_name": "レジギガス", "rarity": "R", "category": "포켓몬", "type": "none", "pcx_id": "29887", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050928_P_REJIGIGASU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/73.jpg?class=hd", "file": "M7_073.jpg", "hp": "160", "jp_id": "50928", "kr_name": "레지기가스", "stage": "기본", "type_kr": "무색", "weak": "[격투]×2", "resist": "--", "retreat": "4", "ability": [], "attacks": [{"cost": "[무색][무색][무색]", "name": "파괴의 철퇴", "dmg": "120+", "text": "원한다면 자신의 덱을 위에서부터 10장까지 트래시하고 그 장수 × 10 데미지를 추가한다."}], "rule": "", "trainer_text": ""}, {"num": 74, "no": "074/078", "en_name": "Bonding Sash", "jp_name": "きずなのタスキ", "rarity": "U", "category": "포켓몬의 도구", "type": "", "pcx_id": "29888", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050929_T_KIZUNANOTASUKI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/74.jpg?class=hd", "file": "M7_074.jpg", "hp": "", "jp_id": "50929", "kr_name": "유대의 띠", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "이 카드를 붙이고 있는 「메가진화 ex」가 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 덱에서 원하는 카드를 1장 선택해서 패로 가져온다. 그리고 덱을 섞는다."}, {"num": 75, "no": "075/078", "en_name": "Korrina's Seriousness", "jp_name": "コルニの本気", "rarity": "U", "category": "서포트", "type": "", "pcx_id": "29889", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050930_T_KORUNINOHONKI.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/75.jpg?class=hd", "file": "M7_075.jpg", "hp": "", "jp_id": "50930", "kr_name": "코르니의 진심", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다."}, {"num": 76, "no": "076/078", "en_name": "Crasher Wake's Fervor", "jp_name": "マキシの熱血", "rarity": "U", "category": "서포트", "type": "", "pcx_id": "29890", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050931_T_MAKISHINONEKKETSU.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/76.jpg?class=hd", "file": "M7_076.jpg", "hp": "", "jp_id": "50931", "kr_name": "맥실러의 열혈", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다."}, {"num": 77, "no": "077/078", "en_name": "Reporter", "jp_name": "レポーター", "rarity": "U", "category": "서포트", "type": "", "pcx_id": "29891", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050932_T_REPOTA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/77.jpg?class=hd", "file": "M7_077.jpg", "hp": "", "jp_id": "50932", "kr_name": "리포터", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "자신의 덱을 2장 뽑는다. 상대의 패를 본다. 상대의 덱을 위에서부터 1장 보고 원래대로 되돌린다."}, {"num": 78, "no": "078/078", "en_name": "Fighting Arena", "jp_name": "ファイトアリーナ", "rarity": "U", "category": "스타디움", "type": "", "pcx_id": "29892", "jp_img": "https://www.pokemon-card.com/assets/images/card_images/large/M7/050933_T_FUAITOARINA.jpg", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/78.jpg?class=hd", "file": "M7_078.jpg", "hp": "", "jp_id": "50933", "kr_name": "파이팅 아레나", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "서로의 플레이어는 자신의 차례마다 1번, 자신의 포켓몬(「룰을 가진 포켓몬」 제외) 전원의 HP를 각각 「20」 회복해도 좋다."}, {"num": 79, "no": "079/078", "en_name": "Bellsprout", "jp_name": "マダツボミ", "rarity": "AR", "category": "포켓몬", "type": "grass", "pcx_id": "29893", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/79.jpg?class=hd", "file": "M7_079.jpg", "kr_name": "모다피", "hp": "60", "stage": "기본", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[풀]", "name": "친구 찾기", "dmg": "", "text": "자신의 덱에서 포켓몬을 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."}], "rule": "", "trainer_text": ""}, {"num": 80, "no": "080/078", "en_name": "Ninetales", "jp_name": "キュウコン", "rarity": "AR", "category": "포켓몬", "type": "fire", "pcx_id": "29894", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/80.jpg?class=hd", "file": "M7_080.jpg", "kr_name": "나인테일", "hp": "110", "stage": "1진화", "type_kr": "불꽃", "weak": "[물]×2", "resist": "--", "retreat": "1", "ability": [{"name": "현혹", "text": "자신의 패가 5장이라면 이 포켓몬이 기절해도 상대는 프라이즈를 가져갈 수 없다."}], "attacks": [{"cost": "[불꽃]", "name": "태워버리기", "dmg": "40", "text": "상대의 배틀 포켓몬을 화상으로 만든다."}], "rule": "", "trainer_text": ""}, {"num": 81, "no": "081/078", "en_name": "Blastoise", "jp_name": "カメックス", "rarity": "AR", "category": "포켓몬", "type": "water", "pcx_id": "29895", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/81.jpg?class=hd", "file": "M7_081.jpg", "kr_name": "거북왕", "hp": "170", "stage": "2진화", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "3", "ability": [{"name": "증수 펌프", "text": "이 포켓몬이 있는 한 자신의 [물] 포켓몬이 사용하는 기술이 상대의 벤치 포켓몬에게 주는 데미지는 「+30」 된다. 이 특성의 효과는 중복되지 않는다."}], "attacks": [{"cost": "[물][물][물]", "name": "헤비 스플래시", "dmg": "140", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 82, "no": "082/078", "en_name": "Buizel", "jp_name": "ブイゼル", "rarity": "AR", "category": "포켓몬", "type": "water", "pcx_id": "29896", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/82.jpg?class=hd", "file": "M7_082.jpg", "kr_name": "브이젤", "hp": "70", "stage": "기본", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[무색]", "name": "이끌기", "dmg": "", "text": "자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."}, {"cost": "[물]", "name": "물기", "dmg": "10", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 83, "no": "083/078", "en_name": "Oranguru", "jp_name": "ヤレユータン", "rarity": "AR", "category": "포켓몬", "type": "psychic", "pcx_id": "29897", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/83.jpg?class=hd", "file": "M7_083.jpg", "kr_name": "하랑우탄", "hp": "120", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "2", "ability": [], "attacks": [{"cost": "[초]", "name": "때려눕히기", "dmg": "20", "text": ""}, {"cost": "[무색][무색][무색]", "name": "현자의 지령", "dmg": "60×", "text": "자신의 벤치의 「메가진화 ex」의 수 × 60 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 84, "no": "084/078", "en_name": "Hatterene", "jp_name": "ブリムオン", "rarity": "AR", "category": "포켓몬", "type": "psychic", "pcx_id": "29898", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/84.jpg?class=hd", "file": "M7_084.jpg", "kr_name": "브리무음", "hp": "150", "stage": "2진화", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "2", "ability": [], "attacks": [{"cost": "[초]", "name": "환상빔", "dmg": "40", "text": "상대의 배틀 포켓몬을 혼란으로 만든다."}, {"cost": "[초][초]", "name": "매직 텐터클", "dmg": "100+", "text": "서로의 덱을 위에서부터 1장씩 트래시하고 그 안에 있는 트레이너스의 장수 × 100 데미지를 추가한다."}], "rule": "", "trainer_text": ""}, {"num": 85, "no": "085/078", "en_name": "Riolu", "jp_name": "リオル", "rarity": "AR", "category": "포켓몬", "type": "fighting", "pcx_id": "29899", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/85.jpg?class=hd", "file": "M7_085.jpg", "kr_name": "리오르", "hp": "80", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[무색][무색]", "name": "뒷발차기", "dmg": "30", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 86, "no": "086/078", "en_name": "Hawlucha", "jp_name": "ルチャブル", "rarity": "AR", "category": "포켓몬", "type": "fighting", "pcx_id": "29900", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/86.jpg?class=hd", "file": "M7_086.jpg", "kr_name": "루차불", "hp": "80", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "1", "ability": [{"name": "넘치는 응원", "text": "이 포켓몬이 있는 한 자신의 포켓몬은 기술 「근성 파이트」를 사용하기 위한 에너지가 [무색] 에너지 1개만큼 적어진다."}], "attacks": [{"cost": "[격투][무색]", "name": "밀치기", "dmg": "40", "text": ""}], "rule": "", "trainer_text": ""}, {"num": 87, "no": "087/078", "en_name": "Falinks", "jp_name": "タイレーツ", "rarity": "AR", "category": "포켓몬", "type": "fighting", "pcx_id": "29901", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/87.jpg?class=hd", "file": "M7_087.jpg", "kr_name": "대여르", "hp": "90", "stage": "기본", "type_kr": "격투", "weak": "[초]×2", "resist": "--", "retreat": "1", "ability": [{"name": "단결의 진", "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 이름에 「대여르」가 붙은 자신의 벤치 포켓몬 전원에게 덱에서 「기본 [격투] 에너지」를 1장씩 붙인다. 그리고 덱을 섞는다."}], "attacks": [{"cost": "[격투][격투][격투]", "name": "스트롱 어택", "dmg": "120", "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 트래시한다."}], "rule": "", "trainer_text": ""}, {"num": 88, "no": "088/078", "en_name": "Glimmet", "jp_name": "キラーメ", "rarity": "AR", "category": "포켓몬", "type": "dark", "pcx_id": "29902", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/88.jpg?class=hd", "file": "M7_088.jpg", "kr_name": "초롱순", "hp": "70", "stage": "기본", "type_kr": "악", "weak": "[격투]×2", "resist": "--", "retreat": "2", "ability": [], "attacks": [{"cost": "[악]", "name": "독 날리기", "dmg": "10", "text": "상대의 배틀 포켓몬을 독으로 만든다."}], "rule": "", "trainer_text": ""}, {"num": 89, "no": "089/078", "en_name": "Persian", "jp_name": "ペルシアン", "rarity": "AR", "category": "포켓몬", "type": "none", "pcx_id": "29903", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/89.jpg?class=hd", "file": "M7_089.jpg", "kr_name": "페르시온", "hp": "100", "stage": "1진화", "type_kr": "무색", "weak": "[격투]×2", "resist": "--", "retreat": "1", "ability": [{"name": "큰돈 작은돈", "text": "자신의 필드에 기술 「고양이돈받기」를 가진 포켓몬이 2마리 이상 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱을 2장 뽑는다."}], "attacks": [{"cost": "[무색][무색][무색]", "name": "욕심쟁이 슬래시", "dmg": "20×", "text": "자신의 패의 장수 × 20 데미지를 준다."}], "rule": "", "trainer_text": ""}, {"num": 90, "no": "090/078", "en_name": "Regigigas", "jp_name": "レジギガス", "rarity": "AR", "category": "포켓몬", "type": "none", "pcx_id": "29904", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/90.jpg?class=hd", "file": "M7_090.jpg", "kr_name": "레지기가스", "hp": "160", "stage": "기본", "type_kr": "무색", "weak": "[격투]×2", "resist": "--", "retreat": "4", "ability": [], "attacks": [{"cost": "[무색][무색][무색]", "name": "파괴의 철퇴", "dmg": "120+", "text": "원한다면 자신의 덱을 위에서부터 10장까지 트래시하고 그 장수 × 10 데미지를 추가한다."}], "rule": "", "trainer_text": ""}, {"num": 91, "no": "091/078", "en_name": "Sceptile ex", "jp_name": "ジュカインex", "rarity": "SR", "category": "포켓몬", "type": "grass", "pcx_id": "29905", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/91.jpg?class=hd", "file": "M7_091.jpg", "kr_name": "나무킹 ex", "hp": "310", "stage": "2진화", "type_kr": "풀", "weak": "[불꽃]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[풀]", "name": "독의 발톱", "dmg": "40", "text": "상대의 배틀 포켓몬을 독으로 만든다."}, {"cost": "[풀][풀]", "name": "어쌔신 블레이드", "dmg": "160+", "text": "상대의 배틀 포켓몬이 받고 있는 특수 상태의 수 × 50 데미지를 추가한다."}], "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.", "trainer_text": ""}, {"num": 92, "no": "092/078", "en_name": "Floatzel ex", "jp_name": "フローゼルex", "rarity": "SR", "category": "포켓몬", "type": "water", "pcx_id": "29906", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/92.jpg?class=hd", "file": "M7_092.jpg", "kr_name": "플로젤 ex", "hp": "260", "stage": "1진화", "type_kr": "물", "weak": "[번개]×2", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[물][무색]", "name": "허슬 스크류", "dmg": "40+", "text": "자신의 패에서 「맥실러의 열혈」을 원하는 만큼 상대에게 보여주고 그 장수 × 100 데미지를 추가한다. 그 후 보여준 「맥실러의 열혈」을 덱으로 되돌리고 섞는다."}, {"cost": "[물][무색][무색]", "name": "폭포오르기", "dmg": "150", "text": ""}], "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.", "trainer_text": ""}, {"num": 93, "no": "093/078", "en_name": "Mega Absol Z ex", "jp_name": "メガアブソルZex", "rarity": "SR", "category": "포켓몬", "type": "psychic", "pcx_id": "29907", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/93.jpg?class=hd", "file": "M7_093.jpg", "kr_name": "메가앱솔Z ex", "hp": "270", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [], "attacks": [{"cost": "[초][초][무색]", "name": "블러디 피어", "dmg": "160", "text": "다음 상대의 차례에 상대는 패에서 특수 에너지를 꺼내 붙일 수 없으며 스타디움도 낼 수 없다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 94, "no": "094/078", "en_name": "Sigilyph ex", "jp_name": "シンボラーex", "rarity": "SR", "category": "포켓몬", "type": "psychic", "pcx_id": "29908", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/94.jpg?class=hd", "file": "M7_094.jpg", "kr_name": "심보러 ex", "hp": "210", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [{"name": "메가 프로텍터", "text": "이 포켓몬은 상대의 「메가진화 ex」로부터 기술의 데미지를 받지 않는다."}], "attacks": [{"cost": "[무색][무색][무색]", "name": "파워 사이클론", "dmg": "140", "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 벤치 포켓몬에게 옮겨 붙인다."}], "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.", "trainer_text": ""}, {"num": 95, "no": "095/078", "en_name": "Mega Glimmora ex", "jp_name": "メガキラフロルex", "rarity": "SR", "category": "포켓몬", "type": "dark", "pcx_id": "29909", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/95.jpg?class=hd", "file": "M7_095.jpg", "kr_name": "메가킬라플로르 ex", "hp": "320", "stage": "1진화", "type_kr": "악", "weak": "[격투]×2", "resist": "--", "retreat": "3", "ability": [], "attacks": [{"cost": "[악][악]", "name": "톡식 젬", "dmg": "", "text": "상대의 포켓몬 2마리에게 각각 남은 HP가 「60」이 되도록 데미지 카운터를 올린다."}, {"cost": "[악][악][무색]", "name": "대회전", "dmg": "250", "text": "다음 자신의 차례에 이 포켓몬은 기술을 사용할 수 없다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 96, "no": "096/078", "en_name": "Mega Lucario Z ex", "jp_name": "メガルカリオZex", "rarity": "SR", "category": "포켓몬", "type": "steel", "pcx_id": "29910", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/96.jpg?class=hd", "file": "M7_096.jpg", "kr_name": "메가루카리오Z ex", "hp": "330", "stage": "1진화", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "2", "ability": [{"name": "파동 시커", "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."}], "attacks": [{"cost": "[강철][강철]", "name": "댄싱 피스트", "dmg": "120+", "text": "상대의 배틀 포켓몬이 「포켓몬 ex」라면 120 데미지를 추가한다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 97, "no": "097/078", "en_name": "Togedemaru ex", "jp_name": "トゲデマルex", "rarity": "SR", "category": "포켓몬", "type": "steel", "pcx_id": "29911", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/97.jpg?class=hd", "file": "M7_097.jpg", "kr_name": "토게데마루 ex", "hp": "170", "stage": "기본", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "1", "ability": [{"name": "더블 타입", "text": "이 포켓몬은 필드에 있는 한 [번개]와 [강철]의 2가지 타입이 된다."}], "attacks": [{"cost": "[강철][강철][무색]", "name": "전력 니들", "dmg": "180", "text": "다음 자신의 차례에 이 포켓몬의 「전력 니들」의 데미지는 「60」이 된다."}], "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.", "trainer_text": ""}, {"num": 98, "no": "098/078", "en_name": "Mega Garchomp Z ex", "jp_name": "メガガブリアスZex", "rarity": "SR", "category": "포켓몬", "type": "dragon", "pcx_id": "29912", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/98.jpg?class=hd", "file": "M7_098.jpg", "kr_name": "메가한카리아스Z ex", "hp": "360", "stage": "2진화", "type_kr": "드래곤", "weak": "--", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[물][격투]", "name": "드래곤 어벤저", "dmg": "30×", "text": "자신의 트래시에 있는 [드래곤] 포켓몬의 장수 × 30 데미지를 준다."}, {"cost": "[물][격투][무색]", "name": "소닉 에지", "dmg": "240", "text": "이 기술의 데미지는 상대의 배틀 포켓몬에게 걸려 있는 효과를 계산하지 않는다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 99, "no": "099/078", "en_name": "Pokégear 3.0", "jp_name": "ポケギア3.0", "rarity": "SR", "category": "아이템", "type": "", "pcx_id": "29913", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/99.jpg?class=hd", "file": "M7_099.jpg", "kr_name": "포켓기어 3.0", "hp": "", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "자신의 덱을 위에서부터 7장 보고 그 중에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 남은 카드는 덱으로 되돌리고 섞는다."}, {"num": 100, "no": "100/078", "en_name": "Bonding Sash", "jp_name": "きずなのタスキ", "rarity": "SR", "category": "포켓몬의 도구", "type": "", "pcx_id": "29914", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/100.jpg?class=hd", "file": "M7_100.jpg", "kr_name": "유대의 띠", "hp": "", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "이 카드를 붙이고 있는 「메가진화 ex」가 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 덱에서 원하는 카드를 1장 선택해서 패로 가져온다. 그리고 덱을 섞는다."}, {"num": 101, "no": "101/078", "en_name": "Korrina's Seriousness", "jp_name": "コルニの本気", "rarity": "SR", "category": "서포트", "type": "", "pcx_id": "29915", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/101.jpg?class=hd", "file": "M7_101.jpg", "kr_name": "코르니의 진심", "hp": "", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다."}, {"num": 102, "no": "102/078", "en_name": "Crasher Wake's Fervor", "jp_name": "マキシの熱血", "rarity": "SR", "category": "서포트", "type": "", "pcx_id": "29916", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/102.jpg?class=hd", "file": "M7_102.jpg", "kr_name": "맥실러의 열혈", "hp": "", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다."}, {"num": 103, "no": "103/078", "en_name": "Reporter", "jp_name": "レポーター", "rarity": "SR", "category": "서포트", "type": "", "pcx_id": "29917", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/103.jpg?class=hd", "file": "M7_103.jpg", "kr_name": "리포터", "hp": "", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "자신의 덱을 2장 뽑는다. 상대의 패를 본다. 상대의 덱을 위에서부터 1장 보고 원래대로 되돌린다."}, {"num": 104, "no": "104/078", "en_name": "Fighting Arena", "jp_name": "ファイトアリーナ", "rarity": "SR", "category": "스타디움", "type": "", "pcx_id": "29925", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/104.jpg?class=hd", "file": "M7_104.jpg", "kr_name": "파이팅 아레나", "hp": "", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "서로의 플레이어는 자신의 차례마다 1번, 자신의 포켓몬(「룰을 가진 포켓몬」 제외) 전원의 HP를 각각 「20」 회복해도 좋다."}, {"num": 105, "no": "105/078", "en_name": "Telepathic Psychic Energy", "jp_name": "テレパス超エネルギー", "rarity": "SR", "category": "특수 에너지", "type": "psychic", "pcx_id": "29926", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/105.jpg?class=hd", "file": "M7_105.jpg", "kr_name": "텔레패스 초 에너지", "hp": "", "stage": "", "type_kr": "초", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [초] 에너지 1개분으로 작용한다.\n이 카드를 패에서 [초] 포켓몬에게 붙였을 때 자신의 덱에서 [초] 타입 기본 포켓몬을 2장까지 선택해서 벤치로 내보낸다. 그리고 덱을 섞는다."}, {"num": 106, "no": "106/078", "en_name": "Shadowy Darkness Energy", "jp_name": "シャドー悪エネルギー", "rarity": "SR", "category": "특수 에너지", "type": "dark", "pcx_id": "29927", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/106.jpg?class=hd", "file": "M7_106.jpg", "kr_name": "섀도 악 에너지", "hp": "", "stage": "", "type_kr": "악", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [악] 에너지 1개분으로 작용한다.\n이 카드를 붙이고 있는 [악] 포켓몬이 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 트래시에서 [악] 포켓몬을 1장 선택해서 상대에게 보여주고 패로 가져온다."}, {"num": 107, "no": "107/078", "en_name": "Magnetic Metal Energy", "jp_name": "マグネット鋼エネルギー", "rarity": "SR", "category": "특수 에너지", "type": "steel", "pcx_id": "29928", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/107.jpg?class=hd", "file": "M7_107.jpg", "kr_name": "마그넷 강철 에너지", "hp": "", "stage": "", "type_kr": "강철", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [강철] 에너지 1개분으로 작용한다.\n이 카드를 붙이고 있는 [강철] 포켓몬은 후퇴에 필요한 에너지가 모두 없어진다."}, {"num": 108, "no": "108/078", "en_name": "Mega Absol Z ex", "jp_name": "メガアブソルZex", "rarity": "SAR", "category": "포켓몬", "type": "psychic", "pcx_id": "29918", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/108.jpg?class=hd", "file": "M7_108.jpg", "kr_name": "메가앱솔Z ex", "hp": "270", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [], "attacks": [{"cost": "[초][초][무색]", "name": "블러디 피어", "dmg": "160", "text": "다음 상대의 차례에 상대는 패에서 특수 에너지를 꺼내 붙일 수 없으며 스타디움도 낼 수 없다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 109, "no": "109/078", "en_name": "Sigilyph ex", "jp_name": "シンボラーex", "rarity": "SAR", "category": "포켓몬", "type": "psychic", "pcx_id": "29919", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/109.jpg?class=hd", "file": "M7_109.jpg", "kr_name": "심보러 ex", "hp": "210", "stage": "기본", "type_kr": "초", "weak": "[악]×2", "resist": "[격투]－30", "retreat": "1", "ability": [{"name": "메가 프로텍터", "text": "이 포켓몬은 상대의 「메가진화 ex」로부터 기술의 데미지를 받지 않는다."}], "attacks": [{"cost": "[무색][무색][무색]", "name": "파워 사이클론", "dmg": "140", "text": "이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 벤치 포켓몬에게 옮겨 붙인다."}], "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.", "trainer_text": ""}, {"num": 110, "no": "110/078", "en_name": "Mega Lucario Z ex", "jp_name": "メガルカリオZex", "rarity": "SAR", "category": "포켓몬", "type": "steel", "pcx_id": "29920", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/110.jpg?class=hd", "file": "M7_110.jpg", "kr_name": "메가루카리오Z ex", "hp": "330", "stage": "1진화", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "2", "ability": [{"name": "파동 시커", "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."}], "attacks": [{"cost": "[강철][강철]", "name": "댄싱 피스트", "dmg": "120+", "text": "상대의 배틀 포켓몬이 「포켓몬 ex」라면 120 데미지를 추가한다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 111, "no": "111/078", "en_name": "Mega Garchomp Z ex", "jp_name": "メガガブリアスZex", "rarity": "SAR", "category": "포켓몬", "type": "dragon", "pcx_id": "29921", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/111.jpg?class=hd", "file": "M7_111.jpg", "kr_name": "메가한카리아스Z ex", "hp": "360", "stage": "2진화", "type_kr": "드래곤", "weak": "--", "resist": "--", "retreat": "1", "ability": [], "attacks": [{"cost": "[물][격투]", "name": "드래곤 어벤저", "dmg": "30×", "text": "자신의 트래시에 있는 [드래곤] 포켓몬의 장수 × 30 데미지를 준다."}, {"cost": "[물][격투][무색]", "name": "소닉 에지", "dmg": "240", "text": "이 기술의 데미지는 상대의 배틀 포켓몬에게 걸려 있는 효과를 계산하지 않는다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}, {"num": 112, "no": "112/078", "en_name": "Korrina's Seriousness", "jp_name": "コルニの本気", "rarity": "SAR", "category": "서포트", "type": "", "pcx_id": "29922", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/112.jpg?class=hd", "file": "M7_112.jpg", "kr_name": "코르니의 진심", "hp": "", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다."}, {"num": 113, "no": "113/078", "en_name": "Crasher Wake's Fervor", "jp_name": "マキシの熱血", "rarity": "SAR", "category": "서포트", "type": "", "pcx_id": "29923", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/113.jpg?class=hd", "file": "M7_113.jpg", "kr_name": "맥실러의 열혈", "hp": "", "stage": "", "type_kr": "", "weak": "", "resist": "", "retreat": "", "ability": [], "attacks": [], "rule": "", "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다."}, {"num": 114, "no": "114/078", "en_name": "Mega Lucario Z ex", "jp_name": "メガルカリオZex", "rarity": "MUR", "category": "포켓몬", "type": "steel", "pcx_id": "29924", "jp_img": "", "pcx_img": "https://pokecardex-scans.b-cdn.net/sets_jp/M7/114.jpg?class=hd", "file": "M7_114.jpg", "kr_name": "메가루카리오Z ex", "hp": "330", "stage": "1진화", "type_kr": "강철", "weak": "[불꽃]×2", "resist": "[풀]－30", "retreat": "2", "ability": [{"name": "파동 시커", "text": "이 포켓몬이 배틀필드에 있다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다."}], "attacks": [{"cost": "[강철][강철]", "name": "댄싱 피스트", "dmg": "120+", "text": "상대의 배틀 포켓몬이 「포켓몬 ex」라면 120 데미지를 추가한다."}], "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.", "trainer_text": ""}];
+const CARD_BY_NUM = Object.fromEntries(CARDS.map(c => [c.num, c]));
+const DECKS = [{"id": "lucario-metang", "title": "1. 메가루카리오Z ex × 메타탱/성호의 메타그로스 ex", "badge": "시티리그 · 짐배틀 주류", "type_tag": "강철 · 안정 서치/가속형", "source_note": "일본 시티리그 우승 · 상위 입상 주류 구축 기반", "strategy_core": "배틀필드의 〈메가루카리오Z ex〉가 특성 「파동 시커」로 매 턴 원하는 서포트를 100% 찾아오면서, 〈메탕구〉와 〈성호의 메타그로스 ex〉로 강철 에너지를 끊임없이 가속해 「댄싱 피스트」(상대가 포켓몬 ex면 240 데미지)를 매 턴 안정적으로 때려 넣는 왕도 미드레인지 덱입니다.", "combos": ["파동 시커 → 로켓단의 람다: 매 턴 원하는 트레이너스(절친 포핀·히어로 망토·그래비티 마운틴·밤의 들것)로 즉시 변환", "게노세크트 ex 〈메탈 시그널〉: 덱에서 강철 진화 포켓몬(메가루카리오Z ex·메탕구·메타그로스 ex)을 한꺼번에 확보", "타점 보정 킬각: 댄싱 피스트(240) + 그래비티 마운틴(-30 HP) + 태권왕의 수련(+40) = 실질 310 라인까지 돌파", "프라이즈 3장 방어: 히어로 망토(HP 330→430)로 버틴 뒤 〈민진의 헤아림〉으로 패 회수해 상대의 3장 회수를 차단"], "practice_plan": ["1턴: 절친 포핀·웅의 스카우트로 리오르 1~2 + 메탕 2~3 전개, 게노세크트 ex 준비", "2턴: 게노세크트 ex로 메가루카리오Z ex & 메탕구 진화 → 배틀필드 〈파동 시커〉 발동 → 메탕구로 강철 2개 부착 후 240 공격 개시", "중후반: 보스의 지령·저지맨·태권왕의 수련을 〈파동 시커〉로 정확히 꺼내 쓰며 마무리"], "pros_cons": "장점: 말림이 극도로 적고 어떤 상황에도 해답 서포트를 꺼낼 수 있음 / 주의: 불꽃 약점(×2) 및 메가진화 ex 기절 시 프라이즈 3장 리스크 관리 필수", "groups": [{"name": "포켓몬 (19)", "items": [{"name": "메가루카리오Z ex", "qty": 3, "is_m7": true, "cat": "pokemon", "img": "img/M7_057.jpg", "m7_num": 57}, {"name": "리오르", "qty": 3, "is_m7": true, "cat": "pokemon", "img": "img/M7_044.jpg", "m7_num": 44}, {"name": "메탕", "qty": 4, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026003057.webp", "m7_num": 0}, {"name": "메탕구", "qty": 4, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026003092.webp", "m7_num": 0}, {"name": "성호의 메탕", "qty": 2, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2025003019.webp", "m7_num": 0}, {"name": "성호의 메타그로스 ex", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2025015245.webp", "m7_num": 0}, {"name": "게노세크트 ex", "qty": 2, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026001512.webp", "m7_num": 0}]}, {"name": "아이템 · 도구 (12)", "items": [{"name": "절친 포핀", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/SVP000000148.webp", "m7_num": 0}, {"name": "하이퍼볼", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/BS2026011030.webp", "m7_num": 0}, {"name": "에너지 리사이클", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/BS2026002102.webp", "m7_num": 0}, {"name": "밤의 들것", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/SVP000000178.webp", "m7_num": 0}, {"name": "히어로 망토", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/BS2026001692.webp", "m7_num": 0}, {"name": "풍선", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/MP000000023.webp", "m7_num": 0}]}, {"name": "서포트 (12)", "items": [{"name": "로켓단의 람다", "qty": 3, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026001700.webp", "m7_num": 0}, {"name": "웅의 스카우트", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026009057.webp", "m7_num": 0}, {"name": "보스의 지령", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000069.webp", "m7_num": 0}, {"name": "릴리에의 결심", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000007.webp", "m7_num": 0}, {"name": "민진의 헤아림", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000038.webp", "m7_num": 0}, {"name": "저지맨", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026011038.webp", "m7_num": 0}, {"name": "태권왕의 수련", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026001732.webp", "m7_num": 0}]}, {"name": "스타디움 (2)", "items": [{"name": "그래비티 마운틴", "qty": 2, "is_m7": false, "cat": "stadium", "img": "img/std/BS2025015182.webp", "m7_num": 0}]}, {"name": "에너지 (15)", "items": [{"name": "기본 강철 에너지", "qty": 15, "is_m7": false, "cat": "energy", "img": "img/std/BS2026006176.webp", "m7_num": 0}]}], "total": 60}, {"id": "lucario-excadrill", "title": "2. 메가루카리오Z ex × 메가몰드류 ex (프레셔스캐리 축)", "badge": "짐배틀 우승 · 고속 전개", "type_tag": "강철 · 로켓단의 리시버 축", "source_note": "일본 카드러시/짐배틀 우승 입상 리스트 기반", "strategy_core": "〈로켓단의 리시버〉 4장 → 〈로켓단의 람다〉 → ACE SPEC 〈프레셔스캐리〉로 첫 턴에 벤치를 한 방에 꽉 채우는 고속 전개형 강철 덱입니다. 초반은 〈메가루카리오Z ex〉로 서포트를 조달하고, 중후반 대형 ex 싸움에서는 〈메가몰드류 ex〉 + 신규 서포트 〈코르니의 진심〉으로 초고화력 역전을 노립니다.", "combos": ["1턴 풀 전개 루트: 로켓단의 리시버(4장) 또는 포켓기어3.0 → 로켓단의 람다 → 프레셔스캐리로 리오르·두더류·메탕·게노세크트 ex 즉시 배치", "파동 시커 + 코르니의 진심(M7 075): 상대가 가져간 프라이즈 1장당 메가진화 ex 데미지 +20! 후반에 파동 시커로 정확히 꺼내 300+ 원킬", "다채로운 1장 테크 서포트: 지프·민진의 헤아림·저지맨·보스의 지령을 1~2장씩 넣고 파동 시커로 필요할 때 호출"], "practice_plan": ["1턴: 리시버→람다→프레셔스캐리로 벤치 5칸을 첫 턴에 완성하는 감각을 익히세요.", "2턴: 게노세크트 ex로 메탕구 + 메가루카리오Z ex + 메가몰드류 ex를 동시에 찾아 진화", "중후반: 메탕구로 에너지를 몰아주고 코르니의 진심·보스의 지령으로 프라이즈 역전"], "pros_cons": "장점: 1턴 벤치 완성 속도와 후반 최대 화력이 매우 높음 / 주의: 프레셔스캐리가 프라이즈에 들어간 판의 대처(웅의 스카우트·절친 포핀) 연습 필요", "groups": [{"name": "포켓몬 (19)", "items": [{"name": "메가루카리오Z ex", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_057.jpg", "m7_num": 57}, {"name": "리오르", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_044.jpg", "m7_num": 44}, {"name": "메가몰드류 ex", "qty": 2, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026004101.webp", "m7_num": 0}, {"name": "두더류", "qty": 2, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026004044.webp", "m7_num": 0}, {"name": "메탕구", "qty": 4, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026003092.webp", "m7_num": 0}, {"name": "메탕", "qty": 4, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026003057.webp", "m7_num": 0}, {"name": "메타그로스", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026003059.webp", "m7_num": 0}, {"name": "게노세크트 ex", "qty": 2, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026001512.webp", "m7_num": 0}]}, {"name": "아이템 · 도구 (12)", "items": [{"name": "로켓단의 리시버", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/BS2026001639.webp", "m7_num": 0}, {"name": "포켓기어3.0", "qty": 2, "is_m7": false, "cat": "item", "img": "img/std/BS2026011027.webp", "m7_num": 0}, {"name": "절친 포핀", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/SVP000000148.webp", "m7_num": 0}, {"name": "프레셔스캐리", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/BS2026001671.webp", "m7_num": 0}, {"name": "에너지 리사이클", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/BS2026002102.webp", "m7_num": 0}, {"name": "스페셜 레드카드", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/MP000000067.webp", "m7_num": 0}, {"name": "밤의 들것", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/SVP000000178.webp", "m7_num": 0}, {"name": "풍선", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/MP000000023.webp", "m7_num": 0}]}, {"name": "서포트 (14)", "items": [{"name": "로켓단의 람다", "qty": 4, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026001700.webp", "m7_num": 0}, {"name": "보스의 지령", "qty": 3, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000069.webp", "m7_num": 0}, {"name": "웅의 스카우트", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026009057.webp", "m7_num": 0}, {"name": "저지맨", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026011038.webp", "m7_num": 0}, {"name": "코르니의 진심", "qty": 1, "is_m7": true, "cat": "supporter", "img": "img/M7_075.jpg", "m7_num": 75}, {"name": "지프", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026003111.webp", "m7_num": 0}, {"name": "민진의 헤아림", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000038.webp", "m7_num": 0}]}, {"name": "스타디움 (1)", "items": [{"name": "그래비티 마운틴", "qty": 1, "is_m7": false, "cat": "stadium", "img": "img/std/BS2025015182.webp", "m7_num": 0}]}, {"name": "에너지 (14)", "items": [{"name": "기본 강철 에너지", "qty": 14, "is_m7": false, "cat": "energy", "img": "img/std/BS2026006176.webp", "m7_num": 0}]}], "total": 60}, {"id": "garchomp-dragapult", "title": "3. 메가한카리아스Z ex × 드래펄트 ex", "badge": "시티리그 상위 입상", "type_tag": "드래곤 · 트래시 일격필살형", "source_note": "일본 시티리그 · 짐배틀 상위 입상 리스트 기반", "strategy_core": "트래시에 쌓인 드래곤 포켓몬 장수 × 30 데미지를 주는 〈메가한카리아스Z ex〉의 「드래곤 어벤저」가 핵심입니다. 패에서 스스로 트래시되는 신규 〈비브라바〉(특성 「떨리는 날개」)와 〈드래런치〉 드로우 엔진으로 덱을 고속 압축해 330~360 원킬 화력을 만들어냅니다.", "combos": ["비브라바(M7 063) 〈떨리는 날개〉: 진화할 필요 없이 패에서 특성으로 바로 트래시 → 드래곤 어벤저 데미지 +30 무료 적립 + 덱 탑 확인!", "원킬 라인 계산: 트래시 드래곤 11장 = 330 데미지(드래펄트 ex 원킬), 12장 = 360 데미지(메가진화 ex 원킬)", "네오 어퍼 에너지(ACE SPEC): 2진화 포켓몬(메가한카리아스Z ex / 드래펄트 ex)에게 붙이면 모든 타입 에너지 2개분 → 단 1장으로 기술 즉시 발사!", "소닉 에지(240): 상대 배틀 포켓몬의 효과(예: 심보러 ex의 메가 프로텍터 등)를 무시하고 관통 타격 가능!"], "practice_plan": ["1턴: 절친 포핀·포켓패드로 딥상어동 2 + 드라꼰 2~3 전개, 릴리에의 결심·탐험가의 선도로 초반 손패 순환", "2턴: 드래런치 여러 마리로 드로우하면서 하이퍼볼·무쿠·비브라바로 트래시에 드래곤 포켓몬 8~10장 이상 축적", "중후반: 트래시 장수를 확인하며 메가한카리아스Z ex 원킬 & 드래펄트 ex 벤치 데미지 분산으로 승리"], "pros_cons": "장점: 약점이 없고 HP 360 초고내구 + 2에너지 360+ 원킬 폭발력 / 주의: 2진화 라인이 많아 초반 드래런치 세팅이 핵심", "groups": [{"name": "포켓몬 (26)", "items": [{"name": "메가한카리아스Z ex", "qty": 3, "is_m7": true, "cat": "pokemon", "img": "img/M7_067.jpg", "m7_num": 67}, {"name": "한바이트", "qty": 3, "is_m7": true, "cat": "pokemon", "img": "img/M7_066.jpg", "m7_num": 66}, {"name": "딥상어동", "qty": 4, "is_m7": true, "cat": "pokemon", "img": "img/M7_065.jpg", "m7_num": 65}, {"name": "비브라바", "qty": 4, "is_m7": true, "cat": "pokemon", "img": "img/M7_063.jpg", "m7_num": 63}, {"name": "드래런치", "qty": 4, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026001547.webp", "m7_num": 0}, {"name": "드라꼰", "qty": 4, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026001546.webp", "m7_num": 0}, {"name": "드래펄트 ex", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026001548.webp", "m7_num": 0}, {"name": "싸리용", "qty": 3, "is_m7": false, "cat": "pokemon", "img": "img/std/SVP000000147.webp", "m7_num": 0}]}, {"name": "아이템 · 도구 (15)", "items": [{"name": "절친 포핀", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/SVP000000148.webp", "m7_num": 0}, {"name": "포켓패드", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/MP000000080.webp", "m7_num": 0}, {"name": "하이퍼볼", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/BS2026011030.webp", "m7_num": 0}, {"name": "이상한사탕", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/BS2026011026.webp", "m7_num": 0}, {"name": "스페셜 레드카드", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/MP000000067.webp", "m7_num": 0}, {"name": "풍선", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/MP000000023.webp", "m7_num": 0}]}, {"name": "서포트 (10)", "items": [{"name": "릴리에의 결심", "qty": 4, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000007.webp", "m7_num": 0}, {"name": "무쿠", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026004117.webp", "m7_num": 0}, {"name": "탐험가의 선도", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026001731.webp", "m7_num": 0}, {"name": "보스의 지령", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000069.webp", "m7_num": 0}, {"name": "하솔", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026001735.webp", "m7_num": 0}]}, {"name": "스타디움 (2)", "items": [{"name": "프리즘타워", "qty": 2, "is_m7": false, "cat": "stadium", "img": "img/std/BS2026003113.webp", "m7_num": 0}]}, {"name": "에너지 (7)", "items": [{"name": "네오 어퍼 에너지", "qty": 1, "is_m7": false, "cat": "energy", "img": "img/std/BS2024004071.webp", "m7_num": 0}, {"name": "기본 물 에너지", "qty": 3, "is_m7": false, "cat": "energy", "img": "img/std/BS2026006171.webp", "m7_num": 0}, {"name": "기본 격투 에너지", "qty": 3, "is_m7": false, "cat": "energy", "img": "img/std/BS2026006174.webp", "m7_num": 0}]}], "total": 60}, {"id": "absol-control", "title": "4. 메가앱솔Z ex × 메가루카리오Z ex 컨트롤 락", "badge": "짐배틀 우승 · 메타 저격", "type_tag": "초·강철 BOX · 특수에너지/스타디움 봉쇄", "source_note": "일본 짐배틀 우승 메가앱솔Z BOX 리스트 기반", "strategy_core": "〈메가앱솔Z ex〉의 「블러디 피어」(160 데미지 + 다음 상대 턴 패에서 특수 에너지 부착 및 스타디움 사용 금지)로 상대의 핵심 전개를 틀어막고, 〈메가루카리오Z ex〉의 「파동 시커」로 매 턴 상대에게 가장 아픈 방해·회복 서포트를 골라 꺼내는 지능형 컨트롤 BOX 덱입니다.", "combos": ["블러디 피어 + 전설의 용암동굴 락: 까다로운 스타디움을 깔아 둔 채 블러디 피어를 쓰면 상대가 스타디움을 교체할 수 없어 완벽히 묶임", "텔레패스 초 에너지 전개: 패에서 붙이자마자 덱에서 초 기본 포켓몬(메가앱솔Z ex·릴리에의 삐삐 ex 등) 2마리를 벤치에 즉시 소환", "마그넷 강철 에너지 + 라티아스 ex: 후퇴 코스트 0 체제를 만들어 배틀필드 〈파동 시커〉 사용 후 즉시 메가앱솔Z ex로 교대 공격", "회복·재활용 루프: 히어로 망토 + 민진의 헤아림 + AZ의 평온으로 데미지를 무효화하며 장기전 우위"], "practice_plan": ["1턴: 텔레패스 초 에너지로 벤치에 메가앱솔Z ex 전개, 리오르·라티아스 ex 배치", "2턴: 원더패치/에너지 부착으로 메가앱솔Z ex 기동 → 전설의 용암동굴 + 블러디 피어로 락 시작", "중후반: 메가루카리오Z ex로 저지맨·코르니의 진심·보스의 지령·AZ의 평온을 꺼내며 상대 숨통을 조임"], "pros_cons": "장점: 특수 에너지/스타디움 의존도가 높은 메타 덱을 완벽하게 카운터 / 주의: 매 턴 상황에 맞는 서포트 선택 판단력이 중요", "groups": [{"name": "포켓몬 (14)", "items": [{"name": "메가앱솔Z ex", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_030.jpg", "m7_num": 30}, {"name": "메가루카리오Z ex", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_057.jpg", "m7_num": 57}, {"name": "리오르", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_044.jpg", "m7_num": 44}, {"name": "메가캥카 ex", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2025010089.webp", "m7_num": 0}, {"name": "라티아스 ex", "qty": 2, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026001312.webp", "m7_num": 0}, {"name": "릴리에의 삐삐 ex", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026001765.webp", "m7_num": 0}, {"name": "뽀뽀라", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2024016018.webp", "m7_num": 0}, {"name": "루리리", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026005086.webp", "m7_num": 0}, {"name": "보르쥐", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/MP000000066.webp", "m7_num": 0}, {"name": "이야후 ex", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2024019103.webp", "m7_num": 0}]}, {"name": "아이템 · 도구 (13)", "items": [{"name": "하이퍼볼", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/BS2026011030.webp", "m7_num": 0}, {"name": "포켓몬 교체", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/BS2026011028.webp", "m7_num": 0}, {"name": "원더패치", "qty": 2, "is_m7": false, "cat": "item", "img": "img/std/BS2026002103.webp", "m7_num": 0}, {"name": "절친 포핀", "qty": 2, "is_m7": false, "cat": "item", "img": "img/std/SVP000000148.webp", "m7_num": 0}, {"name": "히어로 망토", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/BS2026001692.webp", "m7_num": 0}]}, {"name": "서포트 (18)", "items": [{"name": "릴리에의 결심", "qty": 4, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000007.webp", "m7_num": 0}, {"name": "보스의 지령", "qty": 3, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000069.webp", "m7_num": 0}, {"name": "코르니의 진심", "qty": 2, "is_m7": true, "cat": "supporter", "img": "img/M7_075.jpg", "m7_num": 75}, {"name": "투희", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000024.webp", "m7_num": 0}, {"name": "저지맨", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026011038.webp", "m7_num": 0}, {"name": "로켓단의 람다", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026001700.webp", "m7_num": 0}, {"name": "민진의 헤아림", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000038.webp", "m7_num": 0}, {"name": "유카리", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026002116.webp", "m7_num": 0}, {"name": "서퍼", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026001711.webp", "m7_num": 0}, {"name": "AZ의 평온", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026003118.webp", "m7_num": 0}]}, {"name": "스타디움 (2)", "items": [{"name": "전설의 용암동굴", "qty": 2, "is_m7": false, "cat": "stadium", "img": "img/std/BS2026005073.webp", "m7_num": 0}]}, {"name": "에너지 (13)", "items": [{"name": "기본 초 에너지", "qty": 4, "is_m7": false, "cat": "energy", "img": "img/std/BS2026006173.webp", "m7_num": 0}, {"name": "텔레패스 초 에너지", "qty": 4, "is_m7": false, "cat": "energy", "img": "img/std/BS2026002079.webp", "m7_num": 105}, {"name": "마그넷 강철 에너지", "qty": 4, "is_m7": false, "cat": "energy", "img": "img/std/BS2026003083.webp", "m7_num": 107}, {"name": "미스트 에너지", "qty": 1, "is_m7": false, "cat": "energy", "img": "img/std/BS2024005071.webp", "m7_num": 0}]}], "total": 60}, {"id": "sceptile-victreebel", "title": "5. 나무킹 ex × 우츠보트 (독·화상 고속진화)", "badge": "공식 짐배틀 우승 코드", "type_tag": "풀 타입 · 특수 상태 원킬 콤보", "source_note": "일본 카드라보 시즈오카점 짐배틀 우승 공식 덱코드: ppyMER-CdLrJ6-MMpUMy", "strategy_core": "파동시커 신규 〈우츠보트〉의 특성 「애시드 트랩」(자신의 스타디움이 있으면 상대 배틀 포켓몬을 독+화상)으로 특수 상태 2개를 단번에 걸고, 〈나무킹 ex〉의 「어쌔신 블레이드」(160 + 특수 상태 수 × 50)로 **단 2에너지에 260~310+ 데미지**를 꽂아 넣는 콤보 덱입니다!", "combos": ["활력의 숲(4장) 고속 2진화: 낸 첫 턴에도 풀 포켓몬을 바로 진화 가능 → 모다피→우츠동→우츠보트 & 나무지기→나무돌이→나무킹 ex를 초고속 완성!", "애시드 트랩 + 어쌔신 블레이드: 우츠보트로 독+화상(2개) → 어쌔신 블레이드 260 + 포켓몬 체크(독10+화상20) = 실질 290 데미지!", "데인저러스 광선(ACE SPEC) 피니시: 혼란까지 추가(특수 상태 3개)하면 160 + 150 = **310 + 독/화상 30 = 340**으로 메가진화 ex도 원킬!", "오거폰 벽록의 가면 ex + 에너지 갈아 달기: 패에서 풀 에너지를 붙이며 드로우한 뒤 나무킹 ex로 옮겨 2에너지 공격을 매 턴 유지"], "practice_plan": ["1턴: 곤충채집세트·포켓패드·빛나로 나무지기·모다피·오거폰 전개 (+ 꼬몽울로 상대 아이템 락도 가능)", "2턴: 활력의 숲 전개 → 우츠보트 + 나무킹 ex 동시 완성 → 애시드 트랩(독·화상) 후 어쌔신 블레이드 260+ 폭딜!", "중후반: 밤의 들것·에너지 갈아 달기로 나무킹 ex 2호기를 이어가고, 데인저러스 광선으로 대형 ex 원킬"], "pros_cons": "장점: 2에너지 초고효율 300+ 폭딜 & 비룰 포켓몬(우츠보트) 보조 / 주의: 상대가 스타디움을 치우면 애시드 트랩이 막히므로 활력의 숲 4장 관리 중요", "groups": [{"name": "포켓몬 (19)", "items": [{"name": "나무킹 ex", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_008.jpg", "m7_num": 8}, {"name": "나무돌이", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_007.jpg", "m7_num": 7}, {"name": "나무지기", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_006.jpg", "m7_num": 6}, {"name": "우츠보트", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_003.jpg", "m7_num": 3}, {"name": "우츠동", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_002.jpg", "m7_num": 2}, {"name": "모다피", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_001.jpg", "m7_num": 1}, {"name": "꼬몽울", "qty": 2, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2025015196.webp", "m7_num": 0}, {"name": "오거폰 벽록의 가면 ex", "qty": 3, "is_m7": false, "cat": "pokemon", "img": "img/std/SVP000000090.webp", "m7_num": 0}, {"name": "이야후 ex", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2024019103.webp", "m7_num": 0}, {"name": "나옹 ex", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026002114.webp", "m7_num": 0}]}, {"name": "아이템 · 도구 (20)", "items": [{"name": "곤충채집세트", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/SVP000000091.webp", "m7_num": 0}, {"name": "포켓패드", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/MP000000080.webp", "m7_num": 0}, {"name": "하이퍼볼", "qty": 2, "is_m7": false, "cat": "item", "img": "img/std/BS2026011030.webp", "m7_num": 0}, {"name": "에너지 갈아 달기", "qty": 3, "is_m7": false, "cat": "item", "img": "img/std/BS2026004104.webp", "m7_num": 0}, {"name": "다크벨", "qty": 2, "is_m7": false, "cat": "item", "img": "img/std/BS2026004102.webp", "m7_num": 0}, {"name": "밤의 들것", "qty": 2, "is_m7": false, "cat": "item", "img": "img/std/SVP000000178.webp", "m7_num": 0}, {"name": "스페셜 레드카드", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/MP000000067.webp", "m7_num": 0}, {"name": "데인저러스 광선", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/BS2026001636.webp", "m7_num": 0}, {"name": "풍선", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/MP000000023.webp", "m7_num": 0}]}, {"name": "서포트 (9)", "items": [{"name": "릴리에의 결심", "qty": 4, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000007.webp", "m7_num": 0}, {"name": "빛나", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000057.webp", "m7_num": 0}, {"name": "보스의 지령", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000069.webp", "m7_num": 0}, {"name": "피아나의 신뢰", "qty": 1, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026005112.webp", "m7_num": 0}]}, {"name": "스타디움 (4)", "items": [{"name": "활력의 숲", "qty": 4, "is_m7": false, "cat": "stadium", "img": "img/std/BS2026002110.webp", "m7_num": 0}]}, {"name": "에너지 (8)", "items": [{"name": "기본 풀 에너지", "qty": 8, "is_m7": false, "cat": "energy", "img": "img/std/BS2026006169.webp", "m7_num": 0}]}], "total": 60}, {"id": "floatzel-quagsire", "title": "6. 플로젤 ex × 누오 (맥실러의 열혈 폭딜 축)", "badge": "공식 짐배틀 우승 코드", "type_tag": "물 타입 · 패 공개 초고화력 콤보", "source_note": "일본 분쿄도 쇼난점 짐배틀 우승 공식 덱코드: MyXMyM-hqISno-RSp2RR", "strategy_core": "파동시커 신규 〈플로젤 ex〉의 「허슬 스크류」(40 + 패의 「맥실러의 열혈」 공개 장수 × 100)와 〈누오〉의 「열혈 헤드」(1에너지 140)가 핵심입니다. 〈노고고치〉·〈성한〉·〈포켓기어3.0〉으로 패에 「맥실러의 열혈」을 2~4장 모아 **2에너지로 240~440 데미지**를 터뜨리는 유쾌하고 강력한 원킬 덱입니다!", "combos": ["허슬 스크류 초폭딜: 패에 맥실러의 열혈 2장 = 240 / 3장 = **340** / 4장 = **440** 데미지! (보여준 뒤 덱으로 돌아가므로 매 턴 재활용 가능)", "누오(M7 018) 비룰 서브 어태커: 패에 맥실러의 열혈 1장만 보여줘도 1에너지 140 데미지(돌아가지도 않음!)로 프라이즈 1장 교환에 최강", "노고고치 + 성한 + 포켓기어3.0: 덱으로 돌아간 맥실러의 열혈을 노고고치 3장 드로우와 포켓기어3.0으로 다시 패에 빠르게 모음", "맥실러의 열혈 자체 효과: 데미지가 쌓인 물 포켓몬을 덱으로 회수하는 수비 카드로도 겸용 가능 + 파도타기 비치로 무료 후퇴"], "practice_plan": ["1턴: 절친 포핀·포켓패드로 브이젤 2 + 우파 1~2 + 노고치 2 전개 (후공이면 브이젤 「이끌기」로 서포트 서치 가능)", "2턴: 노고고치·릴리에의 결심·성한·포켓기어3.0으로 패에 〈맥실러의 열혈〉 2~3장 확보 → 플로젤 ex 「허슬 스크류」로 단숨에 240~340 원킬!", "중후반: 덱에 돌아간 맥실러의 열혈을 다시 뽑아 올리며 히어로 망토 플로젤 ex(HP 360)와 누오로 사이드 레이스 승리"], "pros_cons": "장점: 2에너지 최대 440 데미지 원킬 & 덱 구축 난이도가 낮아 입문·연습에 최고 / 주의: 상대의 저지맨(패 간섭) 대비 노고고치를 벤치에 상시 대기시킬 것", "groups": [{"name": "포켓몬 (18)", "items": [{"name": "플로젤 ex", "qty": 3, "is_m7": true, "cat": "pokemon", "img": "img/M7_020.jpg", "m7_num": 20}, {"name": "브이젤", "qty": 3, "is_m7": true, "cat": "pokemon", "img": "img/M7_019.jpg", "m7_num": 19}, {"name": "누오", "qty": 2, "is_m7": true, "cat": "pokemon", "img": "img/M7_018.jpg", "m7_num": 18}, {"name": "우파", "qty": 3, "is_m7": true, "cat": "pokemon", "img": "img/M7_017.jpg", "m7_num": 17}, {"name": "노고고치", "qty": 2, "is_m7": false, "cat": "pokemon", "img": "img/std/MP000000021.webp", "m7_num": 0}, {"name": "노고치", "qty": 2, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026001574.webp", "m7_num": 0}, {"name": "루리리", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026005086.webp", "m7_num": 0}, {"name": "이야후 ex", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2024019103.webp", "m7_num": 0}, {"name": "나옹 ex", "qty": 1, "is_m7": false, "cat": "pokemon", "img": "img/std/BS2026002114.webp", "m7_num": 0}]}, {"name": "아이템 · 도구 (17)", "items": [{"name": "절친 포핀", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/SVP000000148.webp", "m7_num": 0}, {"name": "포켓패드", "qty": 4, "is_m7": false, "cat": "item", "img": "img/std/MP000000080.webp", "m7_num": 0}, {"name": "하이퍼볼", "qty": 3, "is_m7": false, "cat": "item", "img": "img/std/BS2026011030.webp", "m7_num": 0}, {"name": "포켓기어3.0", "qty": 2, "is_m7": false, "cat": "item", "img": "img/std/BS2026011027.webp", "m7_num": 0}, {"name": "밤의 들것", "qty": 2, "is_m7": false, "cat": "item", "img": "img/std/SVP000000178.webp", "m7_num": 0}, {"name": "스페셜 레드카드", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/MP000000067.webp", "m7_num": 0}, {"name": "히어로 망토", "qty": 1, "is_m7": false, "cat": "item", "img": "img/std/BS2026001692.webp", "m7_num": 0}]}, {"name": "서포트 (13)", "items": [{"name": "릴리에의 결심", "qty": 4, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000007.webp", "m7_num": 0}, {"name": "맥실러의 열혈", "qty": 4, "is_m7": true, "cat": "supporter", "img": "img/M7_076.jpg", "m7_num": 76}, {"name": "성한", "qty": 3, "is_m7": false, "cat": "supporter", "img": "img/std/BS2026005111.webp", "m7_num": 0}, {"name": "보스의 지령", "qty": 2, "is_m7": false, "cat": "supporter", "img": "img/std/MP000000069.webp", "m7_num": 0}]}, {"name": "스타디움 (2)", "items": [{"name": "파도타기 비치", "qty": 2, "is_m7": false, "cat": "stadium", "img": "img/std/BS2026003112.webp", "m7_num": 0}]}, {"name": "에너지 (10)", "items": [{"name": "기본 물 에너지", "qty": 7, "is_m7": false, "cat": "energy", "img": "img/std/BS2026006171.webp", "m7_num": 0}, {"name": "버블 물 에너지", "qty": 3, "is_m7": false, "cat": "energy", "img": "img/std/BS2026003082.webp", "m7_num": 0}]}], "total": 60}];
+
+let activeFilter = 'ALL';
+let activeType = 'ALL';
+let showPreview = true;
+let filteredCards = CARDS;
+let detailList = [];
+let detailIdx = 0;
+
+function formatEnergyTags(str) {
+  if (!str) return '';
+  return str.replace(/\[(풀|불꽃|물|번개|초|격투|악|강철|드래곤|무색|0코스트)\]/g,
+    (_, t) => `<span class="en-chip en-${t}">${t}</span>`);
+}
+
+function cardSummaryLine(c) {
+  if (c.trainer_text) return c.trainer_text;
+  const parts = [];
+  if (c.ability && c.ability.length) {
+    parts.push(`<span class="ab-mark">[특성]</span> <b>${c.ability[0].name}</b>: ${c.ability[0].text}`);
+  }
+  if (c.attacks && c.attacks.length) {
+    const a = c.attacks[c.attacks.length - 1];
+    parts.push(`<b>${a.name}</b>${a.dmg ? ' (' + a.dmg + ')' : ''}${a.text ? ' — ' + a.text : ''}`);
+  }
+  return parts.join(' / ');
+}
+
+function switchTab(tab) {
+  document.getElementById('viewGallery').classList.toggle('hidden', tab !== 'gallery');
+  document.getElementById('viewDecks').classList.toggle('hidden', tab !== 'decks');
+  document.getElementById('viewPractice').classList.toggle('hidden', tab !== 'practice');
+  document.getElementById('tabGallery').classList.toggle('active', tab === 'gallery');
+  document.getElementById('tabDecks').classList.toggle('active', tab === 'decks');
+  document.getElementById('tabPractice').classList.toggle('active', tab === 'practice');
+  if (tab === 'practice' && !simState.initialized) startPractice(DECKS[0].id);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function setSize(px, btn) {
+  document.getElementById('cardGrid').style.setProperty('--card-w', px + 'px');
+  btn.parentElement.querySelectorAll('.mini-btn:not(#btnPreviewToggle)').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+function togglePreview() {
+  showPreview = !showPreview;
+  const b = document.getElementById('btnPreviewToggle');
+  b.classList.toggle('active', showPreview);
+  b.textContent = showPreview ? '📝 카드 아래 번역 요약 켜짐' : '📝 카드 아래 번역 요약 꺼짐';
+  renderGallery();
+}
+
+function renderGallery() {
+  const q = document.getElementById('searchInput').value.trim().toLowerCase().replace(/\s+/g, '');
+  filteredCards = CARDS.filter(c => {
+    if (activeFilter === 'SECRET' && c.num <= 78) return false;
+    else if (['MUR','SAR','SR','AR','RR'].includes(activeFilter) && c.rarity !== activeFilter) return false;
+    else if (activeFilter === 'TRAINER' && !['포켓몬의 도구','아이템','서포트','스타디움','트레이너스'].includes(c.category)) return false;
+    else if (activeFilter === 'ENERGY' && c.category !== '특수 에너지') return false;
+
+    if (activeType !== 'ALL' && c.type_kr !== activeType) return false;
+
+    if (!q) return true;
+    const textBlob = [
+      c.kr_name, c.jp_name, c.en_name, c.no, c.rarity, c.category, c.type_kr, c.stage,
+      c.trainer_text || '',
+      ...(c.ability || []).map(a => a.name + a.text),
+      ...(c.attacks || []).map(a => a.name + a.text + a.dmg),
+    ].join(' ').toLowerCase().replace(/\s+/g, '');
+    return textBlob.includes(q);
+  });
+
+  document.getElementById('countLabel').textContent = `총 ${filteredCards.length}장 표시 중`;
+  document.getElementById('cardGrid').innerHTML = filteredCards.map((c, idx) => `
+    <div class="card ${c.rarity.toLowerCase()}" onclick="openGalleryDetail(${idx})">
+      <div class="card-img-wrap">
+        <img loading="lazy" src="img/${c.file}" alt="${c.kr_name}">
+        ${c.type_kr ? `<span class="type-tag">${c.type_kr}</span>` : ''}
+        <span class="rarity-tag ${c.rarity}">${c.rarity || '-'}</span>
+      </div>
+      <div class="card-info">
+        <div class="card-title">
+          <span>${c.kr_name}</span>
+          ${c.hp ? `<span class="card-hp">HP ${c.hp}</span>` : ''}
+        </div>
+        <div class="card-sub">
+          <span>${c.stage || c.category} · ${c.jp_name || c.en_name}</span>
+          <span>${c.no}</span>
+        </div>
+        ${showPreview ? `<div class="card-preview">${cardSummaryLine(c)}</div>` : ''}
+      </div>
+    </div>
+  `).join('');
+}
+
+document.getElementById('searchInput').addEventListener('input', renderGallery);
+document.getElementById('filterPills').addEventListener('click', e => {
+  const btn = e.target.closest('.pill');
+  if (!btn) return;
+  activeFilter = btn.dataset.filter;
+  document.querySelectorAll('#filterPills .pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderGallery();
+});
+document.getElementById('typePills').addEventListener('click', e => {
+  const btn = e.target.closest('.pill');
+  if (!btn) return;
+  activeType = btn.dataset.type;
+  document.querySelectorAll('#typePills .pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderGallery();
+});
+
+/* ================= CARD DETAIL + TRANSLATION VIEWER ================= */
+function openGalleryDetail(idx) {
+  detailList = filteredCards.map(c => ({ type: 'm7', card: c }));
+  detailIdx = idx;
+  renderDetailModal();
+}
+
+function openCardDetailByImg(img, name, sub, m7Num) {
+  if (m7Num && CARD_BY_NUM[m7Num]) {
+    detailList = [{ type: 'm7', card: CARD_BY_NUM[m7Num], overrideImg: img }];
+  } else {
+    detailList = [{ type: 'plain', img, name, sub }];
+  }
+  detailIdx = 0;
+  renderDetailModal();
+}
+
+function renderDetailModal() {
+  const item = detailList[detailIdx];
+  const trCol = document.getElementById('detailTr');
+  if (item.type === 'm7') {
+    const c = item.card;
+    document.getElementById('detailTitle').innerHTML = `${c.kr_name} <span class="rarity-tag ${c.rarity}" style="position:static">${c.rarity || '-'}</span>`;
+    document.getElementById('detailImg').src = item.overrideImg || ('img/' + c.file);
+
+    let html = `
+      <div class="tr-meta">
+        <span class="tr-pill">${c.no}</span>
+        ${c.stage ? `<span class="tr-pill">${c.stage}</span>` : `<span class="tr-pill">${c.category}</span>`}
+        ${c.type_kr ? `<span class="tr-pill">${formatEnergyTags('[' + c.type_kr + ']')} 타입</span>` : ''}
+        ${c.hp ? `<span class="tr-pill" style="color:#fca5a5">HP ${c.hp}</span>` : ''}
+        <span class="tr-pill" style="color:var(--muted)">${c.jp_name} / ${c.en_name}</span>
+      </div>
+    `;
+
+    if (c.ability && c.ability.length) {
+      c.ability.forEach(ab => {
+        html += `
+          <div class="tr-section" style="border-color:rgba(244,63,94,0.4)">
+            <div class="tr-sec-head">
+              <div><span class="tr-ab-badge">특성</span><span class="tr-atk-name">${ab.name}</span></div>
+            </div>
+            <p class="tr-text">${formatEnergyTags(ab.text)}</p>
+          </div>
+        `;
+      });
+    }
+
+    if (c.attacks && c.attacks.length) {
+      c.attacks.forEach(atk => {
+        html += `
+          <div class="tr-section">
+            <div class="tr-sec-head">
+              <div>${formatEnergyTags(atk.cost)} <span class="tr-atk-name">${atk.name}</span></div>
+              ${atk.dmg ? `<span class="tr-dmg">${atk.dmg}</span>` : ''}
+            </div>
+            ${atk.text ? `<p class="tr-text">${formatEnergyTags(atk.text)}</p>` : `<p class="tr-text" style="color:var(--muted)">추가 효과 없음</p>`}
+          </div>
+        `;
+      });
+    }
+
+    if (c.trainer_text) {
+      html += `
+        <div class="tr-section" style="border-color:rgba(56,189,248,0.4)">
+          <div class="tr-sec-head"><span class="tr-atk-name">${c.category} 효과</span></div>
+          <p class="tr-text">${formatEnergyTags(c.trainer_text)}</p>
+        </div>
+      `;
+    }
+
+    if (c.rule) {
+      html += `<div class="tr-rule">⚠️ ${c.rule}</div>`;
+    }
+
+    if (c.hp) {
+      html += `
+        <div class="tr-stats">
+          <div class="tr-stat-box"><small>약점</small><b>${formatEnergyTags(c.weak || '--')}</b></div>
+          <div class="tr-stat-box"><small>저항력</small><b>${formatEnergyTags(c.resist || '--')}</b></div>
+          <div class="tr-stat-box"><small>후퇴 비용</small><b>${c.retreat !== '' ? c.retreat + '개' : '--'}</b></div>
+        </div>
+      `;
+    }
+    trCol.innerHTML = html;
+  } else {
+    document.getElementById('detailTitle').textContent = item.name;
+    document.getElementById('detailImg').src = item.img;
+    trCol.innerHTML = `<div class="tr-section"><p class="tr-text">${item.sub || '한국판 공식 카드 이미지입니다.'}</p></div>`;
+  }
+
+  const multi = detailList.length > 1;
+  document.getElementById('detailFoot').style.display = multi ? 'flex' : 'none';
+  if (multi) {
+    document.getElementById('detailCounter').textContent = `${detailIdx + 1} / ${detailList.length} (좌우 스와이프 가능)`;
+  }
+  document.getElementById('detailModal').classList.add('open');
+}
+
+function stepDetail(delta) {
+  if (detailList.length <= 1) return;
+  detailIdx = (detailIdx + delta + detailList.length) % detailList.length;
+  renderDetailModal();
+}
+function closeDetail() { document.getElementById('detailModal').classList.remove('open'); }
+
+// iPad touch swipe in detail modal
+let touchStartX = 0;
+document.getElementById('detailBox').addEventListener('touchstart', e => {
+  touchStartX = e.changedTouches[0].screenX;
+}, { passive: true });
+document.getElementById('detailBox').addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].screenX - touchStartX;
+  if (Math.abs(dx) > 55) stepDetail(dx < 0 ? 1 : -1);
+}, { passive: true });
+
+/* ================= DECKS TAB ================= */
+function renderDecks() {
+  const root = document.getElementById('viewDecks');
+  const jump = `<div class="deck-jump">${DECKS.map(d => `<button onclick="document.getElementById('deck-${d.id}').scrollIntoView({behavior:'smooth'})">${d.title}</button>`).join('')}</div>`;
+  root.innerHTML = jump + DECKS.map((d, di) => `
+    <article class="deck-card" id="deck-${d.id}">
+      <div class="deck-head">
+        <h2>${d.title}</h2>
+        <div class="deck-badges">
+          <span class="d-badge win">${d.badge}</span>
+          <span class="d-badge">${d.type_tag}</span>
+          <span class="d-badge">${d.total}장</span>
+        </div>
+      </div>
+      <div class="deck-src">📌 ${d.source_note}</div>
+
+      <div class="strategy-grid">
+        <div class="strat-box">
+          <h3>🎯 핵심 전략</h3>
+          <p>${d.strategy_core}</p>
+        </div>
+        <div class="strat-box">
+          <h3>🔥 주요 콤보 · 시너지</h3>
+          <ul>${d.combos.map(c => `<li>${c}</li>`).join('')}</ul>
+        </div>
+      </div>
+
+      <div class="strat-box" style="margin-bottom:12px">
+        <h3>📋 턴별 운영 플랜 (연습 가이드)</h3>
+        <ul>${d.practice_plan.map(t => `<li>${t}</li>`).join('')}</ul>
+      </div>
+
+      <div class="pros-cons">⚖️ ${d.pros_cons}</div>
+
+      <div class="deck-actions-row">
+        <button class="btn-practice" onclick="launchPractice('${d.id}')">▶ 이 덱으로 혼자 연습하기</button>
+        <button class="copy-btn" onclick="copyDeck(${di}, this)">📋 60장 텍스트 복사</button>
+      </div>
+
+      ${d.groups.map(g => `
+        <div class="deck-group-title">${g.name}</div>
+        <div class="deck-visual-grid">
+          ${g.items.map(it => `
+            <div class="d-item ${it.is_m7 ? 'm7' : ''}" onclick="openCardDetailByImg('${it.img}', '${it.name} ×${it.qty}', '${it.is_m7 ? '파동시커(M7) 신규 카드' : '한국판 공식 카드 (H·I·J)'}', ${it.m7_num || 0})">
+              <div class="d-img">
+                <img loading="lazy" src="${it.img}" alt="${it.name}">
+                ${it.is_m7 ? `<span class="m7-badge">M7 번역</span>` : ''}
+                <span class="qty-badge">×${it.qty}</span>
+              </div>
+              <div class="d-name">${it.name}</div>
+            </div>
+          `).join('')}
+        </div>
+      `).join('')}
+    </article>
+  `).join('');
+}
+
+function copyDeck(di, btn) {
+  const d = DECKS[di];
+  const lines = [d.title, d.source_note, ''];
+  d.groups.forEach(g => {
+    lines.push(`[${g.name}]`);
+    g.items.forEach(it => lines.push(`- ${it.name} ×${it.qty}${it.is_m7 ? ' (M7)' : ''}`));
+    lines.push('');
+  });
+  navigator.clipboard.writeText(lines.join('\n')).then(() => {
+    const orig = btn.textContent;
+    btn.textContent = '✅ 복사 완료!';
+    setTimeout(() => btn.textContent = orig, 1600);
+  });
+}
+
+/* ================= SOLO PRACTICE SIMULATOR ================= */
+let currentDeckId = DECKS[0].id;
+let uidSeq = 1;
+const simState = {
+  initialized: false, turn: 1, deck: [], hand: [], prizes: [], trash: [],
+  active: null, bench: [null, null, null, null, null], stadium: null, showGuide: true,
+};
+
+function initSimSelect() {
+  document.getElementById('simDeckSelect').innerHTML = DECKS.map(d => `<option value="${d.id}">${d.title}</option>`).join('');
+}
+function launchPractice(deckId) {
+  currentDeckId = deckId;
+  document.getElementById('simDeckSelect').value = deckId;
+  switchTab('practice');
+  startPractice(deckId);
+}
+function expandDeck(deckObj) {
+  const arr = [];
+  deckObj.groups.forEach(g => g.items.forEach(it => {
+    for (let i = 0; i < it.qty; i++) arr.push({ uid: uidSeq++, name: it.name, img: it.img, cat: it.cat, is_m7: it.is_m7, m7_num: it.m7_num });
+  }));
+  return shuffleArr(arr);
+}
+function shuffleArr(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+function startPractice(deckId) {
+  currentDeckId = deckId;
+  document.getElementById('simDeckSelect').value = deckId;
+  const deckObj = DECKS.find(d => d.id === deckId) || DECKS[0];
+  const full = expandDeck(deckObj);
+  simState.initialized = true; simState.turn = 1;
+  simState.hand = full.splice(0, 7); simState.prizes = full.splice(0, 6); simState.deck = full;
+  simState.trash = []; simState.active = null; simState.bench = [null, null, null, null, null]; simState.stadium = null;
+  resetTurnChecks();
+  setLog(`「${deckObj.title}」 60장 세팅 완료!`);
+  renderSimGuide(deckObj); renderBoard();
+}
+function mulligan() { startPractice(currentDeckId); setLog('멀리건! 60장을 다시 섞고 새 7장을 뽑았습니다.'); }
+function resetTurnChecks() {
+  document.getElementById('chkSupporter').checked = false;
+  document.getElementById('chkEnergy').checked = false;
+  document.getElementById('chkRetreat').checked = false;
+}
+function nextTurn() {
+  simState.turn += 1; resetTurnChecks();
+  if (simState.deck.length) {
+    const c = simState.deck.shift(); simState.hand.push(c);
+    setLog(`${simState.turn}턴 드로우: 「${c.name}」`);
+  }
+  renderBoard();
+}
+function drawOne() { if (!simState.deck.length) return; const c = simState.deck.shift(); simState.hand.push(c); setLog(`드로우: 「${c.name}」`); renderBoard(); }
+function drawN(n) { for (let i = 0; i < n && simState.deck.length; i++) simState.hand.push(simState.deck.shift()); setLog(`${n}장 드로우!`); renderBoard(); }
+function lillieHand() {
+  const count = simState.prizes.filter(Boolean).length === 6 ? 8 : 6;
+  simState.deck = shuffleArr(simState.deck.concat(simState.hand)); simState.hand = [];
+  for (let i = 0; i < count && simState.deck.length; i++) simState.hand.push(simState.deck.shift());
+  document.getElementById('chkSupporter').checked = true;
+  setLog(`릴리에의 결심! ${count}장 드로우`); renderBoard();
+}
+function shuffleDeck() { simState.deck = shuffleArr(simState.deck); setLog('덱 셔플 완료'); renderBoard(); }
+function toggleGuide() { simState.showGuide = !simState.showGuide; document.getElementById('simGuideBox').classList.toggle('hidden', !simState.showGuide); }
+function renderSimGuide(deckObj) {
+  const box = document.getElementById('simGuideBox');
+  box.innerHTML = `<b>💡 ${deckObj.title} — 핵심 전략</b><div style="margin-top:4px">${deckObj.strategy_core}</div><ul>${deckObj.practice_plan.map(p => `<li>${p}</li>`).join('')}</ul>`;
+  box.classList.toggle('hidden', !simState.showGuide);
+}
+function setLog(msg) { document.getElementById('simLog').textContent = msg; }
+function takePrize(idx) {
+  const c = simState.prizes[idx]; if (!c) return;
+  simState.prizes[idx] = null; simState.hand.push(c);
+  setLog(`프라이즈 획득: 「${c.name}」`); renderBoard();
+}
+function renderPokemonSlot(slot, zoneType, benchIdx) {
+  if (!slot) return `<div class="slot-card empty">${zoneType === 'active' ? '배틀필드' : `벤치 ${benchIdx + 1}`}</div>`;
+  const chips = slot.attached.map(a => `<span class="attach-chip ${a.cat === 'energy' ? 'ene' : ''}">${a.name}</span>`).join('');
+  return `<div class="slot-card" onclick="openBoardAction('${zoneType}', ${benchIdx})"><img src="${slot.card.img}" alt="${slot.card.name}">${slot.dmg > 0 ? `<span class="dmg-pill">-${slot.dmg}</span>` : ''}${slot.attached.length ? `<span class="stack-pill">📎 ${slot.attached.length}</span>` : ''}</div>${chips ? `<div class="attach-strip">${chips}</div>` : ''}`;
+}
+function renderBoard() {
+  document.getElementById('simTurn').textContent = `${simState.turn}턴`;
+  document.getElementById('prizeCount').textContent = `${simState.prizes.filter(Boolean).length}장`;
+  document.getElementById('deckCount').textContent = simState.deck.length;
+  document.getElementById('trashCount').textContent = simState.trash.length;
+  document.getElementById('handCount').textContent = `${simState.hand.length}장`;
+  document.getElementById('benchCount').textContent = `${simState.bench.filter(Boolean).length} / 5`;
+  document.getElementById('activeSub').textContent = simState.active ? simState.active.card.name : '비어 있음';
+  document.getElementById('prizesGrid').innerHTML = simState.prizes.map((p, i) => p ? `<div class="prize-slot" onclick="takePrize(${i})">프라이즈<br>#${i + 1}</div>` : `<div class="prize-slot taken">획득됨</div>`).join('');
+  document.getElementById('activeSlot').innerHTML = renderPokemonSlot(simState.active, 'active', -1);
+  document.getElementById('stadiumSlot').innerHTML = simState.stadium ? `<div class="slot-card" style="border-color:#a78bfa" onclick="openStadiumAction()"><img src="${simState.stadium.img}"></div>` : `<div class="slot-card empty">스타디움 없음</div>`;
+  document.getElementById('benchGrid').innerHTML = simState.bench.map((b, i) => `<div>${renderPokemonSlot(b, 'bench', i)}</div>`).join('');
+  document.getElementById('handRow').innerHTML = simState.hand.length ? simState.hand.map((c, i) => `<div class="hand-card" onclick="openHandAction(${i})"><div class="hc-img"><img src="${c.img}" alt="${c.name}">${c.is_m7 ? '<span class="m7-badge">M7</span>' : ''}</div><div class="hc-name">${c.name}</div></div>`).join('') : '<div style="color:#64748b;padding:20px;font-size:13px">패가 비어 있습니다.</div>';
+}
+function fillActionTr(c) {
+  const el = document.getElementById('actionModalTr');
+  if (c.m7_num && CARD_BY_NUM[c.m7_num]) {
+    el.innerHTML = cardSummaryLine(CARD_BY_NUM[c.m7_num]);
+    el.style.display = 'block';
+  } else {
+    el.style.display = 'none';
+  }
+}
+function openHandAction(handIdx) {
+  const c = simState.hand[handIdx]; if (!c) return;
+  document.getElementById('actionModalTitle').textContent = `${c.name} (내 패)`;
+  document.getElementById('actionModalImg').src = c.img;
+  fillActionTr(c);
+  const btns = [];
+  if (!simState.active) btns.push(`<button onclick="handToActive(${handIdx})">⚔️ 배틀필드에 내기</button>`);
+  else {
+    btns.push(`<button onclick="evolveSlot(${handIdx}, 'active', -1)">✨ 배틀 포켓몬 위에 진화</button>`);
+    btns.push(`<button onclick="attachToSlot(${handIdx}, 'active', -1)">⚡ 배틀 포켓몬에 에너지/도구 붙이기</button>`);
+  }
+  const fb = simState.bench.findIndex(x => x === null);
+  if (fb !== -1) btns.push(`<button onclick="handToBench(${handIdx}, ${fb})">🪑 벤치 ${fb + 1}번에 내기</button>`);
+  simState.bench.forEach((b, bi) => {
+    if (b) {
+      btns.push(`<button onclick="evolveSlot(${handIdx}, 'bench', ${bi})">✨ 벤치 ${bi + 1}(${b.card.name}) 진화</button>`);
+      btns.push(`<button onclick="attachToSlot(${handIdx}, 'bench', ${bi})">⚡ 벤치 ${bi + 1}(${b.card.name})에 붙이기</button>`);
+    }
+  });
+  btns.push(`<button onclick="handToStadium(${handIdx})">🏟️ 스타디움에 놓기</button>`);
+  btns.push(`<button onclick="handToTrash(${handIdx})">🗑 사용 후 트래시</button>`);
+  btns.push(`<button onclick="handToDeck(${handIdx})">🃏 덱에 넣고 섞기</button>`);
+  btns.push(`<button onclick="closeModal('actionModal'); openCardDetailByImg('${c.img}', '${c.name}', '', ${c.m7_num || 0})">🔍 큰 그림 + 전체 번역 보기</button>`);
+  document.getElementById('actionModalBtns').innerHTML = btns.join('');
+  openModal('actionModal');
+}
+function handToActive(i) { const [c] = simState.hand.splice(i, 1); simState.active = { card: c, attached: [], dmg: 0 }; setLog(`「${c.name}」 배틀필드 배치`); closeModal('actionModal'); renderBoard(); }
+function handToBench(i, bi) { const [c] = simState.hand.splice(i, 1); simState.bench[bi] = { card: c, attached: [], dmg: 0 }; setLog(`「${c.name}」 벤치 ${bi + 1} 배치`); closeModal('actionModal'); renderBoard(); }
+function evolveSlot(i, zone, bi) { const [c] = simState.hand.splice(i, 1); const s = zone === 'active' ? simState.active : simState.bench[bi]; s.attached.unshift(s.card); s.card = c; setLog(`진화: 「${c.name}」`); closeModal('actionModal'); renderBoard(); }
+function attachToSlot(i, zone, bi) { const [c] = simState.hand.splice(i, 1); const s = zone === 'active' ? simState.active : simState.bench[bi]; s.attached.push(c); if (c.cat === 'energy') document.getElementById('chkEnergy').checked = true; setLog(`「${c.name}」 부착`); closeModal('actionModal'); renderBoard(); }
+function handToStadium(i) { const [c] = simState.hand.splice(i, 1); if (simState.stadium) simState.trash.push(simState.stadium); simState.stadium = c; setLog(`스타디움 「${c.name}」`); closeModal('actionModal'); renderBoard(); }
+function handToTrash(i) { const [c] = simState.hand.splice(i, 1); simState.trash.push(c); if (c.cat === 'supporter') document.getElementById('chkSupporter').checked = true; setLog(`「${c.name}」 트래시`); closeModal('actionModal'); renderBoard(); }
+function handToDeck(i) { const [c] = simState.hand.splice(i, 1); simState.deck.push(c); simState.deck = shuffleArr(simState.deck); setLog(`「${c.name}」 덱에 되돌림`); closeModal('actionModal'); renderBoard(); }
+function openBoardAction(zone, bi) {
+  const slot = zone === 'active' ? simState.active : simState.bench[bi]; if (!slot) return;
+  document.getElementById('actionModalTitle').textContent = `${slot.card.name} (${zone === 'active' ? '배틀필드' : '벤치 ' + (bi + 1)})`;
+  document.getElementById('actionModalImg').src = slot.card.img;
+  fillActionTr(slot.card);
+  const btns = [];
+  if (zone === 'bench') btns.push(`<button onclick="swapWithActive(${bi})">⚔️ 배틀필드와 교대</button>`);
+  else simState.bench.forEach((b, idx) => { if (b) btns.push(`<button onclick="swapWithActive(${idx})">🔄 벤치 ${idx + 1}(${b.card.name})와 교대</button>`); });
+  btns.push(`<button onclick="modDmg('${zone}', ${bi}, 10)">💥 데미지 +10 (현재 ${slot.dmg})</button>`);
+  btns.push(`<button onclick="modDmg('${zone}', ${bi}, 50)">💥 데미지 +50</button>`);
+  btns.push(`<button onclick="modDmg('${zone}', ${bi}, -30)">💚 회복 -30</button>`);
+  btns.push(`<button onclick="returnSlotToHand('${zone}', ${bi})">✋ 패로 회수</button>`);
+  btns.push(`<button onclick="returnSlotToDeck('${zone}', ${bi})">🃏 덱에 넣고 섞기</button>`);
+  btns.push(`<button class="danger" onclick="koSlot('${zone}', ${bi})">💀 기절 / 트래시</button>`);
+  slot.attached.forEach((a, ai) => btns.push(`<button onclick="detachCard('${zone}', ${bi}, ${ai})">📎 [${a.name}] 트래시</button>`));
+  btns.push(`<button onclick="closeModal('actionModal'); openCardDetailByImg('${slot.card.img}', '${slot.card.name}', '', ${slot.card.m7_num || 0})">🔍 큰 그림 + 전체 번역 보기</button>`);
+  document.getElementById('actionModalBtns').innerHTML = btns.join('');
+  openModal('actionModal');
+}
+function swapWithActive(bi) { const t = simState.active; simState.active = simState.bench[bi]; simState.bench[bi] = t; closeModal('actionModal'); renderBoard(); }
+function modDmg(zone, bi, d) { const s = zone === 'active' ? simState.active : simState.bench[bi]; s.dmg = Math.max(0, s.dmg + d); closeModal('actionModal'); renderBoard(); }
+function returnSlotToHand(zone, bi) { const s = zone === 'active' ? simState.active : simState.bench[bi]; simState.hand.push(s.card, ...s.attached); if (zone === 'active') simState.active = null; else simState.bench[bi] = null; closeModal('actionModal'); renderBoard(); }
+function returnSlotToDeck(zone, bi) { const s = zone === 'active' ? simState.active : simState.bench[bi]; simState.deck.push(s.card, ...s.attached); simState.deck = shuffleArr(simState.deck); if (zone === 'active') simState.active = null; else simState.bench[bi] = null; closeModal('actionModal'); renderBoard(); }
+function koSlot(zone, bi) { const s = zone === 'active' ? simState.active : simState.bench[bi]; simState.trash.push(s.card, ...s.attached); if (zone === 'active') simState.active = null; else simState.bench[bi] = null; closeModal('actionModal'); renderBoard(); }
+function detachCard(zone, bi, ai) { const s = zone === 'active' ? simState.active : simState.bench[bi]; const [c] = s.attached.splice(ai, 1); simState.trash.push(c); closeModal('actionModal'); renderBoard(); }
+function openStadiumAction() {
+  const c = simState.stadium; if (!c) return;
+  document.getElementById('actionModalTitle').textContent = `${c.name} (스타디움)`;
+  document.getElementById('actionModalImg').src = c.img;
+  fillActionTr(c);
+  document.getElementById('actionModalBtns').innerHTML = `
+    <button onclick="simState.trash.push(simState.stadium); simState.stadium=null; closeModal('actionModal'); renderBoard();">🗑 스타디움 트래시</button>
+    <button onclick="closeModal('actionModal'); openCardDetailByImg('${c.img}', '${c.name}', '', ${c.m7_num || 0})">🔍 크게 보기</button>`;
+  openModal('actionModal');
+}
+
+let listModalMode = 'deck';
+function openDeckSearch() { listModalMode = 'deck'; document.getElementById('listSearchInput').value = ''; renderListModal(); openModal('listModal'); }
+function openTrashModal() { listModalMode = 'trash'; document.getElementById('listSearchInput').value = ''; renderListModal(); openModal('listModal'); }
+document.getElementById('listSearchInput').addEventListener('input', renderListModal);
+function renderListModal() {
+  const q = document.getElementById('listSearchInput').value.trim().toLowerCase();
+  const src = listModalMode === 'deck' ? simState.deck : simState.trash;
+  document.getElementById('listModalTitle').textContent = listModalMode === 'deck' ? `🔍 덱 서치 (남은 ${simState.deck.length}장)` : `🗑 트래시 (${simState.trash.length}장)`;
+  const items = src.map((c, idx) => ({ c, idx })).filter(({ c }) => !q || c.name.toLowerCase().includes(q));
+  document.getElementById('listModalGrid').innerHTML = items.length ? items.map(({ c, idx }) => `
+    <div class="mc-item">
+      <img src="${c.img}" alt="${c.name}" onclick="openCardDetailByImg('${c.img}', '${c.name}', '', ${c.m7_num || 0})">
+      <div class="mc-name">${c.name}</div>
+      <div class="mc-act">
+        <button onclick="pickFromList(${idx}, 'hand')">패로</button>
+        ${listModalMode === 'deck' ? `<button onclick="pickFromList(${idx}, 'bench')">벤치</button><button onclick="pickFromList(${idx}, 'trash')">트래시</button>` : `<button onclick="pickFromList(${idx}, 'deck')">덱으로</button>`}
+      </div>
+    </div>`).join('') : '<div style="color:#64748b;padding:20px">카드가 없습니다.</div>';
+}
+function pickFromList(idx, dest) {
+  const src = listModalMode === 'deck' ? simState.deck : simState.trash;
+  const [c] = src.splice(idx, 1); if (!c) return;
+  if (dest === 'hand') simState.hand.push(c);
+  else if (dest === 'bench') { const bi = simState.bench.findIndex(x => x === null); if (bi !== -1) simState.bench[bi] = { card: c, attached: [], dmg: 0 }; else simState.hand.push(c); }
+  else if (dest === 'trash') simState.trash.push(c);
+  else if (dest === 'deck') { simState.deck.push(c); simState.deck = shuffleArr(simState.deck); }
+  if (listModalMode === 'deck') simState.deck = shuffleArr(simState.deck);
+  renderListModal(); renderBoard();
+}
+
+function openModal(id) { document.getElementById(id).classList.add('open'); }
+function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+document.addEventListener('keydown', e => {
+  if (document.getElementById('detailModal').classList.contains('open')) {
+    if (e.key === 'Escape') closeDetail();
+    else if (e.key === 'ArrowLeft') stepDetail(-1);
+    else if (e.key === 'ArrowRight') stepDetail(1);
+  } else if (e.key === 'Escape') {
+    closeModal('actionModal'); closeModal('listModal');
+  }
+});
+
+initSimSelect();
+renderGallery();
+renderDecks();
+</script>
+</body>
+</html>
