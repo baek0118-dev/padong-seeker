@@ -29,7 +29,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_001.webp"
   },
   {
     "num": 2,
@@ -61,7 +62,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_002.webp"
   },
   {
     "num": 3,
@@ -98,7 +100,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_003.webp"
   },
   {
     "num": 4,
@@ -136,7 +139,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_004.webp"
   },
   {
     "num": 5,
@@ -174,7 +178,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_005.webp"
   },
   {
     "num": 6,
@@ -212,7 +217,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_006.webp"
   },
   {
     "num": 7,
@@ -244,7 +250,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_007.webp"
   },
   {
     "num": 8,
@@ -282,7 +289,8 @@
       }
     ],
     "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_008.webp"
   },
   {
     "num": 9,
@@ -314,7 +322,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_009.webp"
   },
   {
     "num": 10,
@@ -346,7 +355,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_010.webp"
   },
   {
     "num": 11,
@@ -384,7 +394,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_011.webp"
   },
   {
     "num": 12,
@@ -416,7 +427,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_012.webp"
   },
   {
     "num": 13,
@@ -453,7 +465,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_013.webp"
   },
   {
     "num": 14,
@@ -485,7 +498,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_014.webp"
   },
   {
     "num": 15,
@@ -517,7 +531,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_015.webp"
   },
   {
     "num": 16,
@@ -554,7 +569,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_016.webp"
   },
   {
     "num": 17,
@@ -586,7 +602,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_017.webp"
   },
   {
     "num": 18,
@@ -618,7 +635,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_018.webp"
   },
   {
     "num": 19,
@@ -656,7 +674,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_019.webp"
   },
   {
     "num": 20,
@@ -694,7 +713,8 @@
       }
     ],
     "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_020.webp"
   },
   {
     "num": 21,
@@ -726,7 +746,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_021.webp"
   },
   {
     "num": 22,
@@ -764,7 +785,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_022.webp"
   },
   {
     "num": 23,
@@ -796,7 +818,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_023.webp"
   },
   {
     "num": 24,
@@ -828,7 +851,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_024.webp"
   },
   {
     "num": 25,
@@ -865,7 +889,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_025.webp"
   },
   {
     "num": 26,
@@ -903,7 +928,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_026.webp"
   },
   {
     "num": 27,
@@ -940,7 +966,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_027.webp"
   },
   {
     "num": 28,
@@ -972,7 +999,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_028.webp"
   },
   {
     "num": 29,
@@ -1010,7 +1038,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_029.webp"
   },
   {
     "num": 30,
@@ -1042,7 +1071,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_030.webp"
   },
   {
     "num": 31,
@@ -1079,7 +1109,8 @@
       }
     ],
     "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_031.webp"
   },
   {
     "num": 32,
@@ -1117,7 +1148,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_032.webp"
   },
   {
     "num": 33,
@@ -1155,7 +1187,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_033.webp"
   },
   {
     "num": 34,
@@ -1187,7 +1220,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_034.webp"
   },
   {
     "num": 35,
@@ -1219,7 +1253,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_035.webp"
   },
   {
     "num": 36,
@@ -1257,7 +1292,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_036.webp"
   },
   {
     "num": 37,
@@ -1289,7 +1325,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_037.webp"
   },
   {
     "num": 38,
@@ -1327,7 +1364,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_038.webp"
   },
   {
     "num": 39,
@@ -1364,7 +1402,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_039.webp"
   },
   {
     "num": 40,
@@ -1402,7 +1441,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_040.webp"
   },
   {
     "num": 41,
@@ -1434,7 +1474,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_041.webp"
   },
   {
     "num": 42,
@@ -1466,7 +1507,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_042.webp"
   },
   {
     "num": 43,
@@ -1504,7 +1546,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_043.webp"
   },
   {
     "num": 44,
@@ -1536,7 +1579,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_044.webp"
   },
   {
     "num": 45,
@@ -1574,7 +1618,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_045.webp"
   },
   {
     "num": 46,
@@ -1611,7 +1656,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_046.webp"
   },
   {
     "num": 47,
@@ -1648,7 +1694,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_047.webp"
   },
   {
     "num": 48,
@@ -1680,7 +1727,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_048.webp"
   },
   {
     "num": 49,
@@ -1712,7 +1760,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_049.webp"
   },
   {
     "num": 50,
@@ -1744,7 +1793,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_050.webp"
   },
   {
     "num": 51,
@@ -1782,7 +1832,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_051.webp"
   },
   {
     "num": 52,
@@ -1820,7 +1871,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_052.webp"
   },
   {
     "num": 53,
@@ -1852,7 +1904,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_053.webp"
   },
   {
     "num": 54,
@@ -1890,7 +1943,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_054.webp"
   },
   {
     "num": 55,
@@ -1928,7 +1982,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_055.webp"
   },
   {
     "num": 56,
@@ -1960,7 +2015,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_056.webp"
   },
   {
     "num": 57,
@@ -1997,7 +2053,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_057.webp"
   },
   {
     "num": 58,
@@ -2035,7 +2092,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_058.webp"
   },
   {
     "num": 59,
@@ -2072,7 +2130,8 @@
       }
     ],
     "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_059.webp"
   },
   {
     "num": 60,
@@ -2104,7 +2163,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_060.webp"
   },
   {
     "num": 61,
@@ -2142,7 +2202,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_061.webp"
   },
   {
     "num": 62,
@@ -2180,7 +2241,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_062.webp"
   },
   {
     "num": 63,
@@ -2217,7 +2279,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_063.webp"
   },
   {
     "num": 64,
@@ -2255,7 +2318,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_064.webp"
   },
   {
     "num": 65,
@@ -2287,7 +2351,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_065.webp"
   },
   {
     "num": 66,
@@ -2319,7 +2384,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_066.webp"
   },
   {
     "num": 67,
@@ -2357,7 +2423,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_067.webp"
   },
   {
     "num": 68,
@@ -2395,7 +2462,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_068.webp"
   },
   {
     "num": 69,
@@ -2433,7 +2501,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_069.webp"
   },
   {
     "num": 70,
@@ -2470,7 +2539,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_070.webp"
   },
   {
     "num": 71,
@@ -2507,7 +2577,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_071.webp"
   },
   {
     "num": 72,
@@ -2539,7 +2610,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_072.webp"
   },
   {
     "num": 73,
@@ -2571,7 +2643,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_073.webp"
   },
   {
     "num": 74,
@@ -2596,7 +2669,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "이 카드를 붙이고 있는 「메가진화 ex」가 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 덱에서 원하는 카드를 1장 선택해서 패로 가져온다. 그리고 덱을 섞는다."
+    "trainer_text": "이 카드를 붙이고 있는 「메가진화 ex」가 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 덱에서 원하는 카드를 1장 선택해서 패로 가져온다. 그리고 덱을 섞는다.",
+    "ko_file": "ko/M7_074.webp"
   },
   {
     "num": 75,
@@ -2621,7 +2695,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다."
+    "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다.",
+    "ko_file": "ko/M7_075.webp"
   },
   {
     "num": 76,
@@ -2646,7 +2721,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다."
+    "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다.",
+    "ko_file": "ko/M7_076.webp"
   },
   {
     "num": 77,
@@ -2671,7 +2747,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "자신의 덱을 2장 뽑는다. 상대의 패를 본다. 상대의 덱을 위에서부터 1장 보고 원래대로 되돌린다."
+    "trainer_text": "자신의 덱을 2장 뽑는다. 상대의 패를 본다. 상대의 덱을 위에서부터 1장 보고 원래대로 되돌린다.",
+    "ko_file": "ko/M7_077.webp"
   },
   {
     "num": 78,
@@ -2696,7 +2773,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "서로의 플레이어는 자신의 차례마다 1번, 자신의 포켓몬(「룰을 가진 포켓몬」 제외) 전원의 HP를 각각 「20」 회복해도 좋다."
+    "trainer_text": "서로의 플레이어는 자신의 차례마다 1번, 자신의 포켓몬(「룰을 가진 포켓몬」 제외) 전원의 HP를 각각 「20」 회복해도 좋다.",
+    "ko_file": "ko/M7_078.webp"
   },
   {
     "num": 79,
@@ -2727,7 +2805,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_079.webp"
   },
   {
     "num": 80,
@@ -2763,7 +2842,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_080.webp"
   },
   {
     "num": 81,
@@ -2799,7 +2879,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_081.webp"
   },
   {
     "num": 82,
@@ -2836,7 +2917,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_082.webp"
   },
   {
     "num": 83,
@@ -2873,7 +2955,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_083.webp"
   },
   {
     "num": 84,
@@ -2910,7 +2993,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_084.webp"
   },
   {
     "num": 85,
@@ -2941,7 +3025,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_085.webp"
   },
   {
     "num": 86,
@@ -2977,7 +3062,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_086.webp"
   },
   {
     "num": 87,
@@ -3013,7 +3099,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_087.webp"
   },
   {
     "num": 88,
@@ -3044,7 +3131,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_088.webp"
   },
   {
     "num": 89,
@@ -3080,7 +3168,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_089.webp"
   },
   {
     "num": 90,
@@ -3111,7 +3200,8 @@
       }
     ],
     "rule": "",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_090.webp"
   },
   {
     "num": 91,
@@ -3148,7 +3238,8 @@
       }
     ],
     "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_091.webp"
   },
   {
     "num": 92,
@@ -3185,7 +3276,8 @@
       }
     ],
     "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_092.webp"
   },
   {
     "num": 93,
@@ -3216,7 +3308,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_093.webp"
   },
   {
     "num": 94,
@@ -3252,7 +3345,8 @@
       }
     ],
     "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_094.webp"
   },
   {
     "num": 95,
@@ -3289,7 +3383,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_095.webp"
   },
   {
     "num": 96,
@@ -3325,7 +3420,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_096.webp"
   },
   {
     "num": 97,
@@ -3361,7 +3457,8 @@
       }
     ],
     "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_097.webp"
   },
   {
     "num": 98,
@@ -3398,7 +3495,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_098.webp"
   },
   {
     "num": 99,
@@ -3422,7 +3520,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "자신의 덱을 위에서부터 7장 보고 그 중에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 남은 카드는 덱으로 되돌리고 섞는다."
+    "trainer_text": "자신의 덱을 위에서부터 7장 보고 그 중에서 서포트를 1장 선택해서 상대에게 보여주고 패로 가져온다. 남은 카드는 덱으로 되돌리고 섞는다.",
+    "ko_file": "ko/M7_099.webp"
   },
   {
     "num": 100,
@@ -3446,7 +3545,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "이 카드를 붙이고 있는 「메가진화 ex」가 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 덱에서 원하는 카드를 1장 선택해서 패로 가져온다. 그리고 덱을 섞는다."
+    "trainer_text": "이 카드를 붙이고 있는 「메가진화 ex」가 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 덱에서 원하는 카드를 1장 선택해서 패로 가져온다. 그리고 덱을 섞는다.",
+    "ko_file": "ko/M7_100.webp"
   },
   {
     "num": 101,
@@ -3470,7 +3570,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다."
+    "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다.",
+    "ko_file": "ko/M7_101.webp"
   },
   {
     "num": 102,
@@ -3494,7 +3595,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다."
+    "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다.",
+    "ko_file": "ko/M7_102.webp"
   },
   {
     "num": 103,
@@ -3518,7 +3620,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "자신의 덱을 2장 뽑는다. 상대의 패를 본다. 상대의 덱을 위에서부터 1장 보고 원래대로 되돌린다."
+    "trainer_text": "자신의 덱을 2장 뽑는다. 상대의 패를 본다. 상대의 덱을 위에서부터 1장 보고 원래대로 되돌린다.",
+    "ko_file": "ko/M7_103.webp"
   },
   {
     "num": 104,
@@ -3542,7 +3645,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "서로의 플레이어는 자신의 차례마다 1번, 자신의 포켓몬(「룰을 가진 포켓몬」 제외) 전원의 HP를 각각 「20」 회복해도 좋다."
+    "trainer_text": "서로의 플레이어는 자신의 차례마다 1번, 자신의 포켓몬(「룰을 가진 포켓몬」 제외) 전원의 HP를 각각 「20」 회복해도 좋다.",
+    "ko_file": "ko/M7_104.webp"
   },
   {
     "num": 105,
@@ -3566,7 +3670,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [초] 에너지 1개분으로 작용한다.\n이 카드를 패에서 [초] 포켓몬에게 붙였을 때 자신의 덱에서 [초] 타입 기본 포켓몬을 2장까지 선택해서 벤치로 내보낸다. 그리고 덱을 섞는다."
+    "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [초] 에너지 1개분으로 작용한다.\n이 카드를 패에서 [초] 포켓몬에게 붙였을 때 자신의 덱에서 [초] 타입 기본 포켓몬을 2장까지 선택해서 벤치로 내보낸다. 그리고 덱을 섞는다.",
+    "ko_file": "ko/M7_105.webp"
   },
   {
     "num": 106,
@@ -3590,7 +3695,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [악] 에너지 1개분으로 작용한다.\n이 카드를 붙이고 있는 [악] 포켓몬이 상대 포켓몬의 기술 데미지를 받아 기절했을 때, 자신의 트래시에서 [악] 포켓몬을 1장 선택해서 상대에게 보여주고 패로 가져온다."
+    "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [악] 에너지 1개분으로 작용한다.\n이 카드를 붙이고 있는 [악] 포켓몬은 벤치에 있는 한 상대의 기술의 데미지를 받지 않는다.",
+    "ko_file": "ko/M7_106.webp"
   },
   {
     "num": 107,
@@ -3614,7 +3720,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [강철] 에너지 1개분으로 작용한다.\n이 카드를 붙이고 있는 [강철] 포켓몬은 후퇴에 필요한 에너지가 모두 없어진다."
+    "trainer_text": "이 카드는 포켓몬에게 붙어 있는 한 [강철] 에너지 1개분으로 작용한다.\n이 카드를 붙이고 있는 [강철] 포켓몬은 후퇴에 필요한 에너지가 모두 없어진다.",
+    "ko_file": "ko/M7_107.webp"
   },
   {
     "num": 108,
@@ -3645,7 +3752,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_108.webp"
   },
   {
     "num": 109,
@@ -3681,7 +3789,8 @@
       }
     ],
     "rule": "포켓몬 ex가 기절한 경우 상대는 프라이즈를 2장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_109.webp"
   },
   {
     "num": 110,
@@ -3717,7 +3826,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_110.webp"
   },
   {
     "num": 111,
@@ -3754,7 +3864,8 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_111.webp"
   },
   {
     "num": 112,
@@ -3778,7 +3889,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다."
+    "trainer_text": "이 차례에 자신의 「메가진화 ex」가 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지는 상대가 이미 가져간 프라이즈 1장당 「+20」 된다.",
+    "ko_file": "ko/M7_112.webp"
   },
   {
     "num": 113,
@@ -3802,7 +3914,8 @@
     "ability": [],
     "attacks": [],
     "rule": "",
-    "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다."
+    "trainer_text": "자신의 필드의 [물] 포켓몬을 1마리 선택해서 그 포켓몬과 붙어 있는 모든 카드를 덱으로 되돌리고 섞는다.",
+    "ko_file": "ko/M7_113.webp"
   },
   {
     "num": 114,
@@ -3838,6 +3951,7 @@
       }
     ],
     "rule": "메가진화 ex가 기절한 경우 상대는 프라이즈를 3장 가져간다.",
-    "trainer_text": ""
+    "trainer_text": "",
+    "ko_file": "ko/M7_114.webp"
   }
 ]
